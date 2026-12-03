@@ -16,8 +16,8 @@ const caseStudies = [
     titleBn: "ই-কমার্স রেভিনিউ বৃদ্ধি",
     client: "Fashion Retailer - StyleMart BD",
     clientBn: "ফ্যাশন রিটেইলার - স্টাইলমার্ট বিডি",
-    description: "Transformed a struggling e-commerce store into a market leader with 450% revenue growth through strategic multi-channel advertising campaigns and conversion optimization.",
-    descriptionBn: "কৌশলগত মাল্টি-চ্যানেল বিজ্ঞাপন ক্যাম্পেইন এবং কনভার্সন অপ্টিমাইজেশনের মাধ্যমে একটি সংগ্রামরত ই-কমার্স স্টোরকে ৪৫০% রেভিনিউ বৃদ্ধি সহ মার্কেট লিডারে রূপান্তরিত করা হয়েছে।",
+    description: "Scaled an e-commerce store into a high-growth retail brand with 450% revenue growth through strategic multi-channel advertising campaigns and conversion optimization.",
+    descriptionBn: "কৌশলগত মাল্টি-চ্যানেল বিজ্ঞাপন ক্যাম্পেইন এবং কনভার্সন অপ্টিমাইজেশনের মাধ্যমে একটি ই-কমার্স স্টোরকে ৪৫০% রেভিনিউ বৃদ্ধি সহ উচ্চ-প্রবৃদ্ধির রিটেইল ব্র্যান্ডে রূপান্তরিত করা হয়েছে।",
     image: "/images/case-studies/ecommerce-growth.webp",
     results: [
       { label: "Revenue Increase", labelBn: "রেভিনিউ বৃদ্ধি", value: "+450%" },
@@ -134,15 +134,15 @@ const caseStudies = [
     }
   },
   {
-    title: "Local Business SEO Domination",
-    titleBn: "লোকাল বিজনেস SEO আধিপত্য",
+    title: "Local Business SEO Growth Strategy",
+    titleBn: "লোকাল বিজনেস SEO গ্রোথ কৌশল",
     client: "Restaurant Chain - Taste of Bengal",
     clientBn: "রেস্টুরেন্ট চেইন - টেস্ট অফ বেঙ্গল",
-    description: "Established complete local search dominance across 15 locations, achieving top 3 rankings for 50+ local keywords and driving 200% increase in foot traffic.",
-    descriptionBn: "১৫টি লোকেশন জুড়ে সম্পূর্ণ লোকাল সার্চ আধিপত্য প্রতিষ্ঠা করা হয়েছে, ৫০+ লোকাল কীওয়ার্ডে টপ ৩ র‌্যাংকিং অর্জন এবং ফুট ট্রাফিক ২০০% বৃদ্ধি করা হয়েছে।",
+    description: "Strengthened local search visibility across 15 locations, achieving first-page rankings for 50+ local keywords and driving 200% increase in foot traffic.",
+    descriptionBn: "১৫টি লোকেশন জুড়ে শক্তিশালী লোকাল সার্চ ভিজিবিলিটি প্রতিষ্ঠা করা হয়েছে, ৫০+ লোকাল কীওয়ার্ডে প্রথম পেজ র‌্যাংকিং অর্জন এবং ফুট ট্রাফিক ২০০% বৃদ্ধি করা হয়েছে।",
     image: "/images/case-studies/local-seo.webp",
     results: [
-      { label: "Keyword Rankings", labelBn: "কীওয়ার্ড র‌্যাংকিং", value: "Top 3" },
+      { label: "Keyword Rankings", labelBn: "কীওয়ার্ড র‌্যাংকিং", value: "Page 1" },
       { label: "Foot Traffic", labelBn: "ফুট ট্রাফিক", value: "+200%" },
     ],
     category: "SEO",
@@ -187,7 +187,7 @@ const caseStudies = [
       title: "Results Achieved",
       titleBn: "অর্জিত ফলাফল",
       metrics: [
-        { label: "Keyword Rankings", labelBn: "কীওয়ার্ড র‌্যাংকিং", value: "50+ Top 3", description: "Local keywords in top positions", descriptionBn: "শীর্ষ অবস্থানে লোকাল কীওয়ার্ড" },
+        { label: "Keyword Rankings", labelBn: "কীওয়ার্ড র‌্যাংকিং", value: "50+ Page 1", description: "Local keywords on page one", descriptionBn: "প্রথম পেজে লোকাল কীওয়ার্ড" },
         { label: "Foot Traffic", labelBn: "ফুট ট্রাফিক", value: "+200%", description: "Increase in store visits", descriptionBn: "স্টোর ভিজিটে বৃদ্ধি" },
         { label: "Online Orders", labelBn: "অনলাইন অর্ডার", value: "+320%", description: "Increase in digital orders", descriptionBn: "ডিজিটাল অর্ডারে বৃদ্ধি" },
         { label: "Google Reviews", labelBn: "গুগল রিভিউ", value: "4.8★", description: "Average rating across all locations", descriptionBn: "সব লোকেশনে গড় রেটিং" }
@@ -273,9 +273,12 @@ export function CaseStudiesPreview() {
                     decoding="async"
                     className="object-cover w-full h-full group-hover:scale-110 transition-transform duration-700 ease-out"
                   />
-                  <div className="absolute top-2.5 left-2.5 sm:top-4 sm:left-4 z-10">
+                  <div className="absolute top-2.5 left-2.5 right-2.5 sm:top-4 sm:left-4 sm:right-4 z-10 flex flex-wrap items-center justify-between gap-1.5">
                     <span className="inline-flex items-center rounded-full bg-slate-900/85 backdrop-blur-md px-2 py-0.5 sm:px-3 sm:py-1 text-[10px] sm:text-xs font-semibold text-white border border-white/15 shadow-md">
                       {isEnglish ? study.category : study.categoryBn}
+                    </span>
+                    <span className="inline-flex items-center rounded-full bg-amber-500/90 text-slate-950 px-2 py-0.5 sm:px-2.5 sm:py-1 text-[9px] sm:text-[11px] font-bold shadow-md">
+                      {isEnglish ? "Illustrative example" : "উদাহরণস্বরূপ প্রজেক্ট"}
                     </span>
                   </div>
                   <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-60 group-hover:opacity-30 transition-opacity duration-300" />
@@ -327,9 +330,14 @@ export function CaseStudiesPreview() {
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-background via-background/50 to-transparent" />
                 <div className="absolute bottom-6 left-6 right-6">
-                  <span className="inline-flex items-center rounded-full gradient-primary text-white px-4 py-1.5 text-sm font-medium mb-3">
-                    {isEnglish ? selectedStudy.category : selectedStudy.categoryBn}
-                  </span>
+                  <div className="flex flex-wrap items-center gap-2 mb-3">
+                    <span className="inline-flex items-center rounded-full gradient-primary text-white px-4 py-1.5 text-sm font-medium">
+                      {isEnglish ? selectedStudy.category : selectedStudy.categoryBn}
+                    </span>
+                    <span className="inline-flex items-center rounded-full bg-amber-500 text-slate-950 px-3 py-1 text-xs font-bold">
+                      {isEnglish ? "Illustrative example" : "উদাহরণস্বরূপ প্রজেক্ট"}
+                    </span>
+                  </div>
                   <DialogHeader>
                     <DialogTitle className="text-3xl font-bold text-foreground">
                       {isEnglish ? selectedStudy.title : selectedStudy.titleBn}

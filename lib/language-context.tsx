@@ -40,7 +40,7 @@ export const translations: Translations = {
   adReach: { en: "Ad Reach", bn: "বিজ্ঞাপন রিচ" },
   
   // Dynamic Hero Text Options
-  dataDrivenMarketing: { en: "Data-Driven Marketing", bn: "ডেটা-চালিত মার্কেটিং" },
+  dataDrivenMarketing: { en: "Data-Driven Digital Marketing", bn: "ডেটা-চালিত ডিজিটাল মার্কেটিং" },
   seoOptimization: { en: "SEO Optimization", bn: "এসইও অপটিমাইজেশন" },
   paidAds: { en: "Paid Ads", bn: "পেইড বিজ্ঞাপন" },
   socialMedia: { en: "Social Media", bn: "সোশ্যাল মিডিয়া" },
@@ -65,12 +65,12 @@ export const translations: Translations = {
   digitalMarketingStrategy: { en: "Digital Marketing Strategy", bn: "ডিজিটাল মার্কেটিং কৌশল" },
   contentVideoProduction: { en: "Content & Video Production", bn: "কন্টেন্ট ও ভিডিও প্রোডাকশন" },
   aiAutomationService: { en: "AI Automation", bn: "এআই অটোমেশন" },
-  webAppDevelopment: { en: "Web App Development", bn: "ওয়েব অ্যাপ ডেভেলপমেন্ট" },
-  businessAutomation: { en: "Business & Workflow Automation", bn: "বিজনেস ও ওয়ার্কফ্লো অটোমেশন" },
-  aiAgentDevelopment: { en: "AI Agent Development", bn: "এআই এজেন্ট ডেভেলপমেন্ট" },
+  webAppDevelopment: { en: "Web App & Software Development", bn: "ওয়েব অ্যাপ ও সফটওয়্যার ডেভেলপমেন্ট" },
+  businessAutomation: { en: "Business Process Automation", bn: "বিজনেস প্রসেস অটোমেশন" },
+  aiAgentDevelopment: { en: "AI Agent Build", bn: "এআই এজেন্ট বিল্ড" },
   leadGenerationCampaigns: { en: "Lead Generation Campaigns", bn: "লিড জেনারেশন ক্যাম্পেইন" },
-  ecommerceAdvertising: { en: "E-commerce Advertising", bn: "ই-কমার্স অ্যাডভার্টাইজিং" },
-  analyticsConversionTracking: { en: "Analytics & Conversion Tracking", bn: "অ্যানালিটিক্স ও কনভার্সন ট্র্যাকিং" },
+  ecommerceAdvertising: { en: "E-commerce Ads Scaling", bn: "ই-কমার্স অ্যাডস স্কেলিং" },
+  analyticsConversionTracking: { en: "Marketing Analytics & Tracking", bn: "মার্কেটিং অ্যানালিটিক্স ও ট্র্যাকিং" },
   
   // Why Choose Us
   whyChooseUs: { en: "Why Choose Us", bn: "কেন আমাদের বেছে নেবেন" },
@@ -82,7 +82,7 @@ export const translations: Translations = {
   dataDrivenApproach: { en: "Data-Driven Approach", bn: "ডেটা-চালিত পদ্ধতি" },
   experiencedTeam: { en: "Experienced Team", bn: "অভিজ্ঞ টিম" },
   provenResults: { en: "Proven Results", bn: "প্রমাণিত ফলাফল" },
-  support24_7: { en: "24/7 Support", bn: "২৪/৭ সাপোর্ট" },
+  support24_7: { en: "Dedicated Support", bn: "নিবেদিত সাপোর্ট" },
   whatYouGet: { en: "What You Get", bn: "আপনি যা পাবেন" },
   
   // Case Studies
@@ -149,10 +149,10 @@ export const translations: Translations = {
   businessHours: { en: "Business Hours", bn: "ব্যবসায়িক সময়" },
   followUs: { en: "Follow Us", bn: "আমাদের ফলো করুন" },
   fastestResponse: { en: "Fastest Response", bn: "দ্রুততম প্রতিক্রিয়া" },
-  instantSupport: { en: "Get instant support on WhatsApp", bn: "হোয়াটসঅ্যাপে তাৎক্ষণিক সাপোর্ট পান" },
-  chatOnWhatsApp: { en: "Chat on WhatsApp Now", bn: "এখনই হোয়াটসঅ্যাপে চ্যাট করুন" },
+  instantSupport: { en: "Message us directly on Signal", bn: "সিগন্যালে সরাসরি মেসেজ করুন" },
+  chatOnWhatsApp: { en: "Message on Signal", bn: "সিগন্যালে মেসেজ করুন" },
   sendUsMessage: { en: "Send Us a Message", bn: "আমাদের একটি বার্তা পাঠান" },
-  formDescription: { en: "Fill out the form below and we'll get back to you within 24 hours.", bn: "নিচের ফর্মটি পূরণ করুন এবং আমরা ২৪ ঘন্টার মধ্যে আপনার সাথে যোগাযোগ করব।" },
+  formDescription: { en: "Fill out the form below to open a prefilled email. Reply within 24 hours; Signal is usually faster.", bn: "নিচের ফর্মটি পূরণ করে ইমেইল পাঠান। ২৪ ঘন্টার মধ্যে উত্তর পাবেন; সিগন্যালে সাধারণত আরও দ্রুত উত্তর দেওয়া হয়।" },
   firstName: { en: "First Name", bn: "প্রথম নাম" },
   lastName: { en: "Last Name", bn: "শেষ নাম" },
   emailAddress: { en: "Email Address", bn: "ইমেইল ঠিকানা" },
@@ -165,7 +165,7 @@ export const translations: Translations = {
   yourMessage: { en: "Your Message", bn: "আপনার বার্তা" },
   messagePlaceholder: { en: "Tell us about your project, goals, and timeline...", bn: "আপনার প্রজেক্ট, লক্ষ্য এবং সময়সীমা সম্পর্কে বলুন..." },
   sending: { en: "Sending...", bn: "পাঠানো হচ্ছে..." },
-  sendMessage: { en: "Send Message", bn: "বার্তা পাঠান" },
+  sendMessage: { en: "Send by email", bn: "ইমেইলের মাধ্যমে পাঠান" },
   thankYou: { en: "Thank You!", bn: "ধন্যবাদ!" },
   messageSent: { en: "Your message has been sent successfully. We'll get back to you soon.", bn: "আপনার বার্তা সফলভাবে পাঠানো হয়েছে। আমরা শীঘ্রই আপনার সাথে যোগাযোগ করব।" },
   sendAnother: { en: "Send Another Message", bn: "আরেকটি বার্তা পাঠান" },
@@ -230,26 +230,26 @@ export const translations: Translations = {
   noSpam: { en: "No spam, unsubscribe at any time.", bn: "কোন স্প্যাম নেই, যেকোনো সময় আনসাবস্ক্রাইব করুন।" },
   
   // About Page Extended
-  fromSmallTeam: { en: "From a Small Team to a Leading Agency", bn: "ছোট টিম থেকে শীর্ষস্থানীয় এজেন্সিতে" },
+  fromSmallTeam: { en: "From a Small Team to a Full-Service Agency", bn: "ছোট টিম থেকে পূর্ণ-সেবা এজেন্সিতে" },
   aboutStoryP1: { 
     en: "Founded in 2020, Boosting Agency BD started with a simple mission: to help local businesses compete in the digital world. What began as a two-person operation has grown into a full-service digital marketing agency serving clients across Bangladesh and beyond.",
     bn: "২০২০ সালে প্রতিষ্ঠিত, বুস্টিং এজেন্সি বিডি একটি সহজ মিশন নিয়ে শুরু হয়েছিল: স্থানীয় ব্যবসাগুলিকে ডিজিটাল বিশ্বে প্রতিযোগিতা করতে সাহায্য করা। দুই জনের একটি অপারেশন হিসাবে যা শুরু হয়েছিল তা বাংলাদেশ এবং তার বাইরে ক্লায়েন্টদের সেবা প্রদানকারী একটি পূর্ণ-সেবা ডিজিটাল মার্কেটিং এজেন্সিতে পরিণত হয়েছে।"
   },
   aboutStoryP2: { 
-    en: "Over the years, we have helped hundreds of businesses transform their online presence, generate leads, and increase revenue through strategic digital marketing campaigns.",
-    bn: "বছরের পর বছর ধরে, আমরা শত শত ব্যবসাকে তাদের অনলাইন উপস্থিতি রূপান্তর করতে, লিড জেনারেট করতে এবং কৌশলগত ডিজিটাল মার্কেটিং ক্যাম্পেইনের মাধ্যমে রাজস্ব বৃদ্ধি করতে সাহায্য করেছি।"
+    en: "Over the years, we have helped 1,000+ businesses transform their online presence, generate leads, and grow through strategic digital marketing campaigns.",
+    bn: "বছরের পর বছর ধরে, আমরা ১,০০০+ ব্যবসাকে তাদের অনলাইন উপস্থিতি রূপান্তর করতে, লিড জেনারেট করতে এবং কৌশলগত ডিজিটাল মার্কেটিং ক্যাম্পেইনের মাধ্যমে ব্যবসায়িক প্রবৃদ্ধি অর্জনে সাহায্য করেছি।"
   },
   aboutStoryP3: { 
     en: "Today, our team of experts specializes in everything from paid advertising and SEO to web development and AI automation, providing comprehensive solutions that drive real business results.",
     bn: "আজ, আমাদের বিশেষজ্ঞ দল পেইড বিজ্ঞাপন এবং SEO থেকে শুরু করে ওয়েব ডেভেলপমেন্ট এবং AI অটোমেশন পর্যন্ত সবকিছুতে বিশেষজ্ঞ, যা প্রকৃত ব্যবসায়িক ফলাফল চালিত করে এমন সম্পূর্ণ সমাধান প্রদান করে।"
   },
   missionDescription: { 
-    en: "To empower businesses of all sizes with innovative digital marketing solutions that drive growth, increase revenue, and build lasting brand value. We are committed to delivering measurable results through data-driven strategies and creative excellence.",
-    bn: "সব আকারের ব্যবসাগুলিকে উদ্ভাবনী ডিজিটাল মার্কেটিং সমাধান দিয়ে ক্ষমতায়ন করা যা বৃদ্ধি চালায়, রাজস্ব বৃদ্ধি করে এবং দীর্ঘস্থায়ী ব্র্যান্ড মূল্য তৈরি করে। আমরা ডেটা-চালিত কৌশল এবং সৃজনশীল শ্রেষ্ঠত্বের মাধ্যমে পরিমাপযোগ্য ফলাফল প্রদানে প্রতিশ্রুতিবদ্ধ।"
+    en: "To empower businesses of all sizes with innovative digital marketing solutions that drive growth, increase revenue, and build lasting brand value. We are committed to delivering measurable results through data-driven strategies and creative execution.",
+    bn: "সব আকারের ব্যবসাগুলিকে উদ্ভাবনী ডিজিটাল মার্কেটিং সমাধান দিয়ে ক্ষমতায়ন করা যা বৃদ্ধি চালায়, রাজস্ব বৃদ্ধি করে এবং দীর্ঘস্থায়ী ব্র্যান্ড মূল্য তৈরি করে। আমরা ডেটা-চালিত কৌশল এবং সৃজনশীল বাস্তবায়নের মাধ্যমে পরিমাপযোগ্য ফলাফল প্রদানে প্রতিশ্রুতিবদ্ধ।"
   },
   visionDescription: { 
-    en: "To become the most trusted digital marketing partner for businesses in South Asia, known for our innovative approach, exceptional client service, and transformative results. We envision a future where every business can thrive in the digital landscape.",
-    bn: "দক্ষিণ এশিয়ার ব্যবসাগুলির জন্য সবচেয়ে বিশ্বস্ত ডিজিটাল মার্কেটিং অংশীদার হওয়া, আমাদের উদ্ভাবনী পদ্ধতি, ব্যতিক্রমী ক্লায়েন্ট সেবা এবং রূপান্তরমূলক ফলাফলের জন্য পরিচিত। আমরা এমন একটি ভবিষ্যতের কল্পনা করি যেখানে প্রতিটি ব্যবসা ডিজিটাল ল্যান্ডস্কেপে সমৃদ্ধ হতে পারে।"
+    en: "To become a reliable digital marketing partner for businesses in South Asia, known for our data-driven approach, dedicated client service, and measurable results. We envision a future where every business can thrive in the digital landscape.",
+    bn: "দক্ষিণ এশিয়ার ব্যবসাগুলির জন্য একটি নির্ভরযোগ্য ডিজিটাল মার্কেটিং অংশীদার হওয়া, আমাদের ডেটা-চালিত পদ্ধতি, নিবেদিত ক্লায়েন্ট সেবা এবং পরিমাপযোগ্য ফলাফলের জন্য পরিচিত। আমরা এমন একটি ভবিষ্যতের কল্পনা করি যেখানে প্রতিটি ব্যবসা ডিজিটাল ল্যান্ডস্কেপে সমৃদ্ধ হতে পারে।"
   },
   innovation: { en: "Innovation", bn: "উদ্ভাবন" },
   innovationDesc: { en: "We stay ahead of trends and constantly explore new ways to drive results for our clients.", bn: "আমরা ট্রেন্ডের চেয়ে এগিয়ে থাকি এবং ক্রমাগত আমাদের ক্লায়েন্টদের জন্য ফলাফল চালানোর নতুন উপায় অন্বেষণ করি।" },
@@ -270,8 +270,8 @@ export const translations: Translations = {
   storyReelAds: { en: "Story and Reel ads", bn: "স্টোরি এবং রিল বিজ্ঞাপন" },
   
   // Contact Page Extended
-  typicallyReplies: { en: "Typically replies within minutes", bn: "সাধারণত মিনিটের মধ্যে উত্তর দেয়" },
-  chatOnWhatsAppNow: { en: "Chat on WhatsApp Now", bn: "এখনই হোয়াটসঅ্যাপে চ্যাট করুন" },
+  typicallyReplies: { en: "Reply within 24 hours; Signal is usually faster", bn: "২৪ ঘন্টার মধ্যে উত্তর পাবেন; সিগন্যালে সাধারণত আরও দ্রুত উত্তর দেওয়া হয়" },
+  chatOnWhatsAppNow: { en: "Message on Signal", bn: "সিগন্যালে মেসেজ করুন" },
   
   // Portfolio Page Extended
   allCategories: { en: "All", bn: "সব" },

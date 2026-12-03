@@ -2,7 +2,7 @@ import type { Metadata } from "next"
 import TermsAndConditionsPage from "../terms/page"
 
 export const metadata: Metadata = {
-  title: "Privacy Policy | Boosting Agency BD",
+  title: "Privacy Policy",
   description:
     "Official Privacy Policy, Client Non-Disclosure Standards, and Data Protection Policies of Boosting Agency BD.",
   alternates: {
@@ -17,11 +17,11 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "https://boostingagencyofficial.site/logo.webp",
-        width: 1024,
-        height: 1024,
-        alt: "Boosting Agency BD Official Logo",
-        type: "image/webp",
+        url: "https://boostingagencyofficial.site/og-image.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Boosting Agency BD — Privacy Policy",
+        type: "image/jpeg",
       },
     ],
   },
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     title: "Privacy Policy | Boosting Agency BD",
     description:
       "Official Privacy Policy, Client Non-Disclosure Standards, and Data Protection Policies of Boosting Agency BD.",
-    images: ["https://boostingagencyofficial.site/logo.webp"],
+    images: ["https://boostingagencyofficial.site/og-image.jpg"],
   },
 }
 

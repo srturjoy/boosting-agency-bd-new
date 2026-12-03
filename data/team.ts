@@ -534,7 +534,7 @@ Through Boosting Agency BD, my goal is to bring marketing, branding, analytics, 
       },
     ],
     whatsappMessage: "Hello Boosting Agency BD, I would like to schedule a strategy consultation with Founder Siddiqur Rahman Turjoy.",
-    email: "srturjoy@gmail.com",
+    email: "turjoy144@gmail.com",
     phone: "+8801518961899",
     website: "https://turjoy.boostingagencyofficial.site/",
     defaultImages: [
@@ -588,7 +588,7 @@ Through Boosting Agency BD, my goal is to bring marketing, branding, analytics, 
       "সৃজনশীল প্রোডাকশন ও টেকনিক্যাল বাস্তবায়নের মধ্যে সেতুবন্ধন রচনা করেন।",
     ],
     whatsappMessage: "Hello Boosting Agency BD, I would like to discuss website development and creative marketing solutions with Joynal Abedin (Joy).",
-    email: "contact@boostingagencyofficial.site",
+    email: "turjoy144@gmail.com",
     phone: "+8801518961899",
     defaultImages: [
       {
@@ -643,7 +643,7 @@ Through Boosting Agency BD, my goal is to bring marketing, branding, analytics, 
       "সর্বোচ্চ রিটার্ন (ROAS) নিশ্চিত করতে সুশৃঙ্খল ক্যাম্পেইন অপটিমাইজেশন সম্পাদন করেন।",
     ],
     whatsappMessage: "Hello Boosting Agency BD, I would like to discuss performance marketing and Meta advertising strategy with Mohidul Islam Sojib.",
-    email: "contact@boostingagencyofficial.site",
+    email: "turjoy144@gmail.com",
     phone: "+8801518961899",
     defaultImages: [
       {
@@ -696,7 +696,7 @@ Through Boosting Agency BD, my goal is to bring marketing, branding, analytics, 
       "আকর্ষণীয় ভিজ্যুয়ালের সাথে সেলস-ফোকাসড বিজ্ঞাপনের চমৎকার সমন্বয় ঘটান।",
     ],
     whatsappMessage: "Hello Boosting Agency BD, I would like to discuss creative media buying and ad campaigns with Abir Islam Joy.",
-    email: "contact@boostingagencyofficial.site",
+    email: "turjoy144@gmail.com",
     phone: "+8801518961899",
     defaultImages: [
       {
@@ -749,7 +749,7 @@ Through Boosting Agency BD, my goal is to bring marketing, branding, analytics, 
       "বাধা দূর করতে এবং গড় অর্ডার ভ্যালু (AOV) বাড়াতে নিয়মিত ফানেল টেস্টিং।",
     ],
     whatsappMessage: "Hello Boosting Agency BD, I would like to discuss eCommerce advertising and performance scaling with Azom.",
-    email: "contact@boostingagencyofficial.site",
+    email: "turjoy144@gmail.com",
     phone: "+8801518961899",
     defaultImages: [
       {

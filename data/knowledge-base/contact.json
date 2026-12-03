@@ -1,7 +1,10 @@
 {
   "business_name": "Boosting Agency BD",
+  "email": "turjoy144@gmail.com",
   "phone": "+880 1518 961899",
   "phone_raw": "01518961899",
+  "signal": "https://signal.me/#p/+8801518961899",
+  "signal_display": "+880 1518 961899",
   "whatsapp": "https://wa.me/8801518961899",
   "whatsapp_direct_number": "+8801518961899",
   "address_en": "Mirpur, Dhaka-1216, Bangladesh",
@@ -9,6 +12,8 @@
   "facebook_page": "https://www.facebook.com/boostingagencyofficial",
   "website": "https://boostingagencyofficial.site/",
   "service_catalog": "https://service.boostingagencyofficial.site/",
-  "hours_en": "Saturday to Thursday, 9:00 AM - 6:00 PM (Emergency WhatsApp 24/7)",
-  "hours_bn": "শনিবার থেকে বৃহস্পতিবার, সকাল ৯:০০ - সন্ধ্যা ৬:০০ (হোয়াটসঅ্যাপ সাপোর্ট ২৪/৭)"
+  "hours_en": "Sat – Thu: 9:00 AM – 6:00 PM | Friday: Closed (Asia/Dhaka, GMT+6)",
+  "hours_bn": "শনি – বৃহস্পতি: সকাল ৯:০০ – সন্ধ্যা ৬:০০ | শুক্রবার: বন্ধ (Asia/Dhaka, GMT+6)",
+  "response_sla_en": "Reply within 24 hours; Signal is usually faster",
+  "response_sla_bn": "২৪ ঘণ্টার মধ্যে উত্তর; Signal-এ সাধারণত দ্রুত"
 }

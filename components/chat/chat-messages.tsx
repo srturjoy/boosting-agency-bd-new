@@ -2,7 +2,7 @@
 
 import { useEffect, useRef } from "react"
 import { ChatMessage } from "@/lib/faq-engine/types"
-import { MessageCircle, Phone, ExternalLink, Bot, User } from "lucide-react"
+import { MessageCircle, Shield, Phone, ExternalLink, Bot, User } from "lucide-react"
 
 interface ChatMessagesProps {
   messages: ChatMessage[]
@@ -89,6 +89,7 @@ export function ChatMessages({
                   <div className="mt-3 pt-2.5 border-t border-slate-100 dark:border-slate-800/80 flex flex-wrap gap-2">
                     {msg.actions.map((act, aIdx) => {
                       const label = isEn ? act.label_en : act.label_bn
+                      const isSignal = act.type === "signal"
                       const isWhatsApp = act.type === "whatsapp"
 
                       return (
@@ -98,11 +99,14 @@ export function ChatMessages({
                           target={act.isExternal ? "_blank" : undefined}
                           rel={act.isExternal ? "noopener noreferrer" : undefined}
                           className={`inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1.5 rounded-xl transition-all shadow-xs ${
-                            isWhatsApp
+                            isSignal
+                              ? "bg-cyan-500 hover:bg-cyan-600 text-slate-950 font-bold shadow-cyan-500/20"
+                              : isWhatsApp
                               ? "bg-emerald-600 hover:bg-emerald-700 text-white shadow-emerald-500/20"
                               : "bg-blue-600/10 hover:bg-blue-600/20 text-blue-700 dark:text-cyan-300 dark:bg-cyan-500/10 dark:hover:bg-cyan-500/20 border border-blue-200 dark:border-cyan-500/20"
                           }`}
                         >
+                          {isSignal && <Shield className="w-3.5 h-3.5" />}
                           {isWhatsApp && <MessageCircle className="w-3.5 h-3.5" />}
                           {act.type === "phone" && <Phone className="w-3.5 h-3.5" />}
                           {act.type === "service" && <ExternalLink className="w-3.5 h-3.5" />}

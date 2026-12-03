@@ -98,7 +98,7 @@ export interface ActionLink {
   label_bn: string
   url: string
   isExternal?: boolean
-  type: "whatsapp" | "phone" | "service" | "link"
+  type: "signal" | "whatsapp" | "phone" | "service" | "link"
 }
 
 export interface SearchAnswer {

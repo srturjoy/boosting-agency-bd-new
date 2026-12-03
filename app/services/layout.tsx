@@ -2,9 +2,9 @@ import type { Metadata } from "next"
 import React from "react"
 
 export const metadata: Metadata = {
-  title: "Digital Marketing, Meta Ads, Google Ads, Web App, AI Agent & Analytics Services | Boosting Agency BD",
+  title: "Digital Marketing, Web App, Automation & AI Services",
   description:
-    "Explore Boosting Agency BD's 14 digital marketing and technology services in Bangladesh: Meta Ads, Google Ads, SEO, Web Design, Web App Development, Workflow Automation, AI Agent Development, Lead Generation, E-commerce Ads, and Conversion Analytics.",
+    "Explore Boosting Agency BD's 14 digital marketing and technology services in Bangladesh: Meta Ads, Google Ads, SEO, Web Design, Web App & Software Development, Business Process Automation, AI Agent Build, Lead Generation Campaigns, E-commerce Ads Scaling, and Marketing Analytics & Tracking.",
   keywords: [
     "Digital Marketing Services Bangladesh",
     "Facebook Boosting Service BD",
@@ -12,10 +12,10 @@ export const metadata: Metadata = {
     "Instagram Ads Agency Bangladesh",
     "Google Ads Management Bangladesh",
     "SEO Services Bangladesh",
-    "Web Design and Web App Development Dhaka",
-    "Workflow Automation & AI Agent Services Bangladesh",
-    "Lead Generation & E-commerce Ads BD",
-    "GA4 & Meta CAPI Analytics Bangladesh",
+    "Web App and Software Development Dhaka",
+    "Business Process Automation and AI Agent Build Bangladesh",
+    "Lead Generation and E-commerce Ads Scaling BD",
+    "Marketing Analytics and Meta CAPI Tracking Bangladesh",
     "Branding Agency Dhaka",
     "Boosting Agency BD Services",
     "ডিজিটাল মার্কেটিং সার্ভিস বাংলাদেশ",
@@ -43,9 +43,9 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Digital Marketing, Meta Ads, Google Ads, SEO & Web Design Services | Boosting Agency BD",
+    title: "Digital Marketing, Web App, Automation & AI Services | Boosting Agency BD",
     description:
-      "Full-funnel Facebook & Instagram Ads, Google Ads, SEO, Web Development, Branding, and AI Automation services in Bangladesh.",
+      "Full-funnel Facebook & Instagram Ads, Google Ads, SEO, Web App & Software Development, Business Process Automation, AI Agent Build, and Marketing Analytics in Bangladesh.",
     url: "https://boostingagencyofficial.site/services",
     siteName: "Boosting Agency BD",
     locale: "en_US",
@@ -53,29 +53,27 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
+        url: "https://boostingagencyofficial.site/og-image.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Boosting Agency BD — Digital Marketing, Web App & AI Automation Services",
+        type: "image/jpeg",
+      },
+      {
         url: "https://boostingagencyofficial.site/images/services/social-ads.webp",
         width: 800,
         height: 500,
         alt: "Boosting Agency BD — Facebook & Instagram Ads and Digital Marketing Services",
         type: "image/webp",
       },
-      {
-        url: "https://boostingagencyofficial.site/hero/hero-slide-1.webp",
-        width: 1080,
-        height: 1080,
-        alt: "Boosting Agency BD — Digital Marketing & Performance Advertising Services",
-        type: "image/webp",
-      },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Digital Marketing, Meta Ads, Google Ads, SEO & Web Design Services | Boosting Agency BD",
+    title: "Digital Marketing, Web App, Automation & AI Services | Boosting Agency BD",
     description:
-      "Full-funnel Facebook & Instagram Ads, Google Ads, SEO, Web Development, Branding, and AI Automation services in Bangladesh.",
-    images: ["https://boostingagencyofficial.site/images/services/social-ads.webp"],
-    creator: "@boostingagencybd",
-    site: "@boostingagencybd",
+      "Full-funnel Facebook & Instagram Ads, Google Ads, SEO, Web App & Software Development, Business Process Automation, and AI Agent Build in Bangladesh.",
+    images: ["https://boostingagencyofficial.site/og-image.jpg"],
   },
 }
 
@@ -252,7 +250,7 @@ const servicesPageSchema = {
           item: {
             "@type": "Service",
             "@id": "https://boostingagencyofficial.site/services#web-app",
-            name: "Web App Development",
+            name: "Web App & Software Development",
             serviceType: "Custom SaaS, Dashboards & Full-Stack Web Applications",
             url: "https://boostingagencyofficial.site/services#web-app",
             image: "https://boostingagencyofficial.site/images/services/web-app.webp",
@@ -268,14 +266,14 @@ const servicesPageSchema = {
           item: {
             "@type": "Service",
             "@id": "https://boostingagencyofficial.site/services#automation",
-            name: "Business & Workflow Automation",
+            name: "Business Process Automation",
             serviceType: "CRM Sync, n8n/Make Pipelines & Order Automation",
             url: "https://boostingagencyofficial.site/services#automation",
             image: "https://boostingagencyofficial.site/images/services/automation.webp",
             provider: { "@id": "https://boostingagencyofficial.site/#organization" },
             areaServed: ["BD", "Worldwide"],
             description:
-              "End-to-end workflow automation connecting CRM, ad leads, WhatsApp notifications, Google Sheets, and order invoicing.",
+              "End-to-end business process automation connecting CRM, ad leads, messaging alerts, Google Sheets, and order invoicing.",
           },
         },
         {
@@ -284,14 +282,14 @@ const servicesPageSchema = {
           item: {
             "@type": "Service",
             "@id": "https://boostingagencyofficial.site/services#ai-agent",
-            name: "AI Agent Development",
-            serviceType: "Autonomous 24/7 AI Sales & Support Agents",
+            name: "AI Agent Build",
+            serviceType: "Autonomous AI Sales & Support Agents",
             url: "https://boostingagencyofficial.site/services#ai-agent",
             image: "https://boostingagencyofficial.site/images/services/ai-agent.webp",
             provider: { "@id": "https://boostingagencyofficial.site/#organization" },
             areaServed: ["BD", "Worldwide"],
             description:
-              "Intelligent AI sales and support agents fluent in English, Bangla, and Banglish for Messenger, WhatsApp, and Web.",
+              "Intelligent AI sales and support agents fluent in English, Bangla, and Banglish for automated inquiry handling and booking.",
           },
         },
         {
@@ -316,7 +314,7 @@ const servicesPageSchema = {
           item: {
             "@type": "Service",
             "@id": "https://boostingagencyofficial.site/services#ecom-ads",
-            name: "E-commerce Advertising",
+            name: "E-commerce Ads Scaling",
             serviceType: "Advantage+ Shopping & Dynamic Product Catalog Ads",
             url: "https://boostingagencyofficial.site/services#ecom-ads",
             image: "https://boostingagencyofficial.site/images/services/ecom-ads.webp",
@@ -332,7 +330,7 @@ const servicesPageSchema = {
           item: {
             "@type": "Service",
             "@id": "https://boostingagencyofficial.site/services#analytics",
-            name: "Analytics & Conversion Tracking",
+            name: "Marketing Analytics & Tracking",
             serviceType: "Server-Side Meta CAPI, GA4 & GTM Attribution",
             url: "https://boostingagencyofficial.site/services#analytics",
             image: "https://boostingagencyofficial.site/images/services/analytics.webp",

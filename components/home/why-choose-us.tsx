@@ -55,8 +55,8 @@ const features = [
   {
     name: "Dedicated Client Communication",
     nameBn: "নিবেদিত ক্লায়েন্ট কমিউনিকেশন",
-    description: "Responsive communication via WhatsApp, phone, and scheduled strategy reviews.",
-    descriptionBn: "হোয়াটসঅ্যাপ, ফোন এবং নিয়মিত স্ট্র্যাটেজি রিভিউয়ের মাধ্যমে দ্রুত যোগাযোগ।",
+    description: "Responsive communication via Signal, email (turjoy144@gmail.com), and phone with scheduled strategy reviews.",
+    descriptionBn: "সিগন্যাল, ইমেইল (turjoy144@gmail.com) এবং ফোনের মাধ্যমে নিয়মিত যোগাযোগ ও স্ট্র্যাটেজি রিভিউ।",
     icon: MessageSquare,
   },
 ]

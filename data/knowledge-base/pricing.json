@@ -87,8 +87,8 @@
     }
   ],
   "verification_policy": {
-    "rule_en": "If any recorded price conflicts with current published pricing, flag it for verification instead of silently quoting outdated numbers. Direct customer to 01518961899 or WhatsApp for verified quote.",
-    "rule_bn": "কোনো রেকর্ডের দাম ওয়েবসাইটে প্রকাশিত বর্তমান অফারের সাথে অমিল হলে তা যাচাইয়ের জন্য ফ্ল্যাগ করুন। নির্ভুল হিসাবের জন্য কাস্টমারকে হোয়াটসঅ্যাপে (০১৫১৮৯৬১৮৯৯) যোগাযোগ করতে বলুন।"
+    "rule_en": "If any recorded price conflicts with current published pricing, flag it for verification instead of silently quoting outdated numbers. Direct customer to Signal (+880 1518 961899) or turjoy144@gmail.com for a verified quote (Reply within 24 hours; Signal is usually faster).",
+    "rule_bn": "কোনো রেকর্ডের দাম ওয়েবসাইটে প্রকাশিত বর্তমান অফারের সাথে অমিল হলে তা যাচাইয়ের জন্য ফ্ল্যাগ করুন। নির্ভুল হিসাবের জন্য Signal (+880 1518 961899) অথবা turjoy144@gmail.com-এ যোগাযোগ করতে বলুন।"
   },
   "packages": [
     {

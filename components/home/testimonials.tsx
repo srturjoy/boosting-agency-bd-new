@@ -41,15 +41,16 @@ export function Testimonials() {
     return CLIENTS.filter((c) => c.category === selectedCategory)
   }, [selectedCategory])
 
-  // Duplicated list for infinite seamless marquee
-  const duplicatedReviews = useMemo(() => {
-    return [...filteredReviews, ...filteredReviews]
-  }, [filteredReviews])
-
-  // Continuous marquee animation
+  // Continuous marquee animation over the 49 unique client records
   useEffect(() => {
     const scrollContainer = scrollRef.current
     if (!scrollContainer || viewMode !== "carousel") return
+    if (
+      typeof window !== "undefined" &&
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches
+    ) {
+      return
+    }
 
     let animationId: number
     let scrollPosition = scrollContainer.scrollLeft || 0
@@ -58,9 +59,9 @@ export function Testimonials() {
     const scroll = () => {
       if (isAutoScroll && !isHoveredRef.current) {
         scrollPosition += scrollSpeed
+        const maxScroll = Math.max(0, scrollContainer.scrollWidth - scrollContainer.clientWidth - 2)
 
-        // Reset position when we've scrolled through half (the original items)
-        if (scrollPosition >= scrollContainer.scrollWidth / 2) {
+        if (maxScroll > 0 && scrollPosition >= maxScroll) {
           scrollPosition = 0
         }
 
@@ -220,9 +221,9 @@ export function Testimonials() {
           className="mt-8 sm:mt-14 flex gap-3 sm:gap-6 overflow-x-hidden px-3 sm:px-6"
           style={{ scrollBehavior: "auto" }}
         >
-          {duplicatedReviews.map((client, index) => (
+          {filteredReviews.map((client) => (
             <Card
-              key={`${client.id}-${index}`}
+              key={client.id}
               className="flex-shrink-0 w-[calc(50vw-18px)] min-w-[155px] max-w-[195px] sm:max-w-none sm:w-[350px] bg-slate-900/90 border border-slate-700/80 backdrop-blur-md hover:bg-slate-900 hover:border-cyan-400/70 card-3d rounded-xl sm:rounded-3xl hover:shadow-2xl hover:shadow-cyan-500/20 transition-all duration-500 relative overflow-hidden flex flex-col justify-between group"
             >
               {/* Corner Glow */}
@@ -246,13 +247,8 @@ export function Testimonials() {
                   </div>
 
                   {/* Review Text */}
-                  <p className="text-slate-200 text-[10px] sm:text-sm leading-snug sm:leading-relaxed mb-1.5 sm:mb-3 font-normal italic line-clamp-3 sm:line-clamp-none">
+                  <p className="text-slate-200 text-[10px] sm:text-sm leading-snug sm:leading-relaxed mb-2 sm:mb-4 font-normal italic line-clamp-3 sm:line-clamp-none">
                     &ldquo;{isEnglish ? client.review : (client.reviewBn || client.review)}&rdquo;
-                  </p>
-                  <p className="hidden sm:block text-[10px] text-slate-400 mb-4">
-                    {isEnglish
-                      ? "Verified official page link · Quote flagged for written sign-off review"
-                      : "যাচাইকৃত অফিশিয়াল পেজ লিংক · লিখিত অনুমোদন পর্যালোচনার অধীন"}
                   </p>
                 </div>
 
@@ -331,13 +327,8 @@ export function Testimonials() {
                     </Badge>
                   </div>
 
-                  <p className="text-slate-200 text-[10px] sm:text-sm leading-snug sm:leading-relaxed mb-1.5 sm:mb-3 italic line-clamp-3 sm:line-clamp-none">
+                  <p className="text-slate-200 text-[10px] sm:text-sm leading-snug sm:leading-relaxed mb-2 sm:mb-4 italic line-clamp-3 sm:line-clamp-none">
                     &ldquo;{isEnglish ? client.review : (client.reviewBn || client.review)}&rdquo;
-                  </p>
-                  <p className="hidden sm:block text-[10px] text-slate-400 mb-4">
-                    {isEnglish
-                      ? "Verified official page link · Quote flagged for written sign-off review"
-                      : "যাচাইকৃত অফিশিয়াল পেজ লিংক · লিখিত অনুমোদন পর্যালোচনার অধীন"}
                   </p>
                 </div>
 

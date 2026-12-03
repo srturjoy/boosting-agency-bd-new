@@ -33,8 +33,8 @@
     "id": "faq-other-recorded-prices",
     "question_en": "What are your charges for Page setup, Pixel setup, and Creative packages?",
     "question_bn": "পেজ সেটআপ, পিক্সেল সেটআপ এবং ক্রিয়েটিভ প্যাকেজের খরচ কত?",
-    "answer_en": "The following prices are recorded in our business records (subject to verification against current package scopes):\n\n• **Business Page Setup:** ৳1,000.\n• **Creative Package:** ৳6,000 (recorded as 15 static creatives + 10 reels).\n• **Basic Pixel Setup:** ৳500.\n• **Full CMS Pixel / Tracking Setup:** ৳3,000 (WordPress/Shopify standard events).\n• **Custom Tracking Setup:** ৳5,000.\n\n⚠️ **Verification Notice:** These prices cover the specific listed deliverables only, excluding ad spend or third-party platform subscriptions. Please confirm with our team at 01518961899 or WhatsApp for current active offers.",
-    "answer_bn": "আমাদের পূর্ববর্তী ব্যবসায়িক রেকর্ডে সংরক্ষিত সেবামূল্য (বর্তমান প্যাকেজ পরিধির সাথে যাচাইসাপেক্ষ):\n\n• **বিজনেস পেজ সেটআপ:** ১,০০০ টাকা।\n• **ক্রিয়েটিভ প্যাকেজ:** ৬,০০০ টাকা (১৫টি স্ট্যাটিক ক্রিয়েটিভ + ১০টি রিলস ভিডিও)।\n• **বেসিক পিক্সেল সেটআপ:** ৫০০ টাকা।\n• **ফুল সিএমএস পিক্সেল/ট্র্যাকিং সেটআপ:** ৩,০০০ টাকা (ওয়ার্ডপ্রেস বা শপিফাইয়ের স্ট্যান্ডার্ড ইভেন্টসহ)।\n• **কাস্টম ট্র্যাকিং সেটআপ:** ৫,০০০ টাকা।\n\n⚠️ **যাচাইকরণ নোট:** এই খরচ শুধুমাত্র সংশ্লিষ্ট সার্ভিসের জন্য, এতে বিজ্ঞাপনের বাজেট বা থার্ড-পার্টি সাবস্ক্রিপশন অন্তর্ভুক্ত নয়। বর্তমান অফার নিশ্চিত করতে হোয়াটসঅ্যাপে (০১৫১৮৯৬১৮৯৯) নক দিন।",
+    "answer_en": "The following prices are recorded in our business records (subject to verification against current package scopes):\n\n• **Business Page Setup:** ৳1,000.\n• **Creative Package:** ৳6,000 (recorded as 15 static creatives + 10 reels).\n• **Basic Pixel Setup:** ৳500.\n• **Full CMS Pixel / Tracking Setup:** ৳3,000 (WordPress/Shopify standard events).\n• **Custom Tracking Setup:** ৳5,000.\n\n⚠️ **Verification Notice:** These prices cover the specific listed deliverables only, excluding ad spend or third-party platform subscriptions. Please confirm with our team on Signal (+880 1518 961899) or turjoy144@gmail.com for current active offers.",
+    "answer_bn": "আমাদের পূর্ববর্তী ব্যবসায়িক রেকর্ডে সংরক্ষিত সেবামূল্য (বর্তমান প্যাকেজ পরিধির সাথে যাচাইসাপেক্ষ):\n\n• **বিজনেস পেজ সেটআপ:** ১,০০০ টাকা।\n• **ক্রিয়েটিভ প্যাকেজ:** ৬,০০০ টাকা (১৫টি স্ট্যাটিক ক্রিয়েটিভ + ১০টি রিলস ভিডিও)।\n• **বেসিক পিক্সেল সেটআপ:** ৫০০ টাকা।\n• **ফুল সিএমএস পিক্সেল/ট্র্যাকিং সেটআপ:** ৩,০০০ টাকা (ওয়ার্ডপ্রেস বা শপিফাইয়ের স্ট্যান্ডার্ড ইভেন্টসহ)।\n• **কাস্টম ট্র্যাকিং সেটআপ:** ৫,০০০ টাকা।\n\n⚠️ **যাচাইকরণ নোট:** এই খরচ শুধুমাত্র সংশ্লিষ্ট সার্ভিসের জন্য, এতে বিজ্ঞাপনের বাজেট বা থার্ড-পার্টি সাবস্ক্রিপশন অন্তর্ভুক্ত নয়। বর্তমান অফার নিশ্চিত করতে Signal (+880 1518 961899) অথবা turjoy144@gmail.com-এ যোগাযোগ করুন।",
     "keywords": ["pixel price", "creative package", "page setup price", "500", "1000", "3000", "5000", "6000", "পিক্সেল খরচ", "ক্রিয়েটিভ প্যাকেজ", "পেজ সেটআপ"],
     "banglish_aliases": ["pixel setup cost", "basic pixel", "creative package price", "page setup charge", "full cms pixel"],
     "related_service_id": "server-side-tracking-capi"
@@ -43,8 +43,8 @@
     "id": "faq-how-to-start",
     "question_en": "How do I get started with Boosting Agency BD?",
     "question_bn": "কীভাবে আপনাদের সাথে কাজ শুরু করব?",
-    "answer_en": "Getting started is straightforward! 1) Reach out to us via WhatsApp (01518961899) or the Contact form with your business goals. 2) We discuss your products, campaign objectives, and recommended budget ($20 / ৳2,900 minimum). 3) Once service terms and advance budget/fees are cleared, you grant page/ad account access. 4) Campaigns are configured and launched within 24 to 48 hours.",
-    "answer_bn": "আমাদের সাথে কাজ শুরু করার ধাপসমূহ: ১) হোয়াটসঅ্যাপে (01518961899) বা ওয়েবসাইটে যোগাযোগ করে আপনার পণ্যের বিবরণ জানান। ২) আমরা উপযুক্ত বাজেট (ন্যূনতম $২০ বা ২,৯০০ টাকা) ও স্ট্র্যাটেজি জানাব। ৩) প্যাকেজ ও পেমেন্ট ক্লিয়ার হওয়ার পর এক্সেস বুঝে নিয়ে ২৪ থেকে ৪৮ ঘণ্টার মধ্যে ক্যাম্পেইন লাইভ করা হয়।",
+    "answer_en": "Getting started is straightforward! 1) Reach out to us via Signal (+880 1518 961899), email (turjoy144@gmail.com), or the Contact form with your business goals. 2) We discuss your products, campaign objectives, and recommended budget ($20 / ৳2,900 minimum). 3) Once service terms and advance budget/fees are cleared, you grant page/ad account access. 4) Campaigns are configured and launched within 24 to 48 hours.",
+    "answer_bn": "আমাদের সাথে কাজ শুরু করার ধাপসমূহ: ১) Signal (+880 1518 961899), ইমেইল (turjoy144@gmail.com) বা ওয়েবসাইটে যোগাযোগ করে আপনার পণ্যের বিবরণ জানান। ২) আমরা উপযুক্ত বাজেট (ন্যূনতম $২০ বা ২,৯০০ টাকা) ও স্ট্র্যাটেজি জানাব। ৩) প্যাকেজ ও পেমেন্ট ক্লিয়ার হওয়ার পর এক্সেস বুঝে নিয়ে ২৪ থেকে ৪৮ ঘণ্টার মধ্যে ক্যাম্পেইন লাইভ করা হয়।",
     "keywords": ["start", "how to start", "onboarding", "process", "শুরু", "কিকরে শুরু করব", "কাজের প্রক্রিয়া", "process kivabe"],
     "banglish_aliases": ["kemne shuru korbo", "kivabe kaj shuru hoi", "kivabe start korbo", "kaj shuru korar niom", "process ki"],
     "related_service_id": "facebook-instagram-ads"
@@ -113,8 +113,8 @@
     "id": "faq-office-location",
     "question_en": "Where is your office located? Can we meet in person?",
     "question_bn": "আপনাদের অফিস কোথায়? সরাসরি দেখা করে কথা বলা যাবে?",
-    "answer_en": "Our office is located at: Mirpur, Dhaka-1216, Bangladesh. You are warmly welcome to visit us for an in-person meeting! Please send a WhatsApp message to 01518961899 ahead of time to schedule a consultation.",
-    "answer_bn": "আমাদের অফিসের ঠিকানা: মিরপুর, ঢাকা-১২১৬, বাংলাদেশ। আপনি সরাসরি অফিসে এসে পরামর্শ করতে পারেন। সাক্ষাতের আগে দয়া করে হোয়াটসঅ্যাপে (01518961899) যোগাযোগ করে সময় নিশ্চিত করুন।",
+    "answer_en": "Our office is located at: Mirpur, Dhaka-1216, Bangladesh (Open Sat–Thu, 9:00 AM – 6:00 PM GMT+6; Friday Closed). Please message us on Signal (+880 1518 961899) or email turjoy144@gmail.com ahead of time to schedule an in-person consultation.",
+    "answer_bn": "আমাদের অফিসের ঠিকানা: মিরপুর, ঢাকা-১২১৬, বাংলাদেশ (শনি–বৃহস্পতি সকাল ৯:০০ – সন্ধ্যা ৬:০০ GMT+6; শুক্রবার বন্ধ)। সরাসরি সাক্ষাতের আগে দয়া করে Signal (+880 1518 961899) অথবা turjoy144@gmail.com-এ যোগাযোগ করে সময় নিশ্চিত করুন।",
     "keywords": ["office", "location", "address", "meet", "mirpur", "dhaka", "অফিস", "ঠিকানা", "কোথায় অফিস", "দেখা করা"],
     "banglish_aliases": ["office kothai", "thikana ki", "dekha kora jabe", "mirpur office", "dhaka office kothai"],
     "related_service_id": null

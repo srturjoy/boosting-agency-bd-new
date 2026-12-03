@@ -18,6 +18,7 @@ import {
   Share2, 
   Check, 
   ArrowRight,
+  Shield,
   ShieldCheck,
   Maximize2,
   Globe,
@@ -225,28 +226,41 @@ export function MemberProfileView({ member }: MemberProfileViewProps) {
               )}
 
               <a
-                href={`https://wa.me/8801518961899?text=${encodeURIComponent(member.whatsappMessage)}`}
+                href="https://signal.me/#p/+8801518961899"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-full inline-flex items-center justify-center gap-2 rounded-2xl bg-[#25D366] hover:bg-[#20ba5a] text-white font-bold text-xs sm:text-sm py-3 px-5 shadow-lg shadow-emerald-500/20 transition-all hover:scale-[1.02] cursor-pointer"
+                className="w-full inline-flex items-center justify-center gap-2 rounded-2xl bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-bold text-xs sm:text-sm py-3 px-5 shadow-lg shadow-cyan-500/20 transition-all hover:scale-[1.02] cursor-pointer"
               >
-                <MessageCircle className="h-4 w-4" />
-                <span>{isEnglish ? "Message on WhatsApp" : "হোয়াটসঅ্যাপে মেসেজ পাঠান"}</span>
+                <Shield className="h-4 w-4" />
+                <span>{isEnglish ? "Message on Signal" : "সিগন্যালে মেসেজ পাঠান"}</span>
               </a>
 
+              <div className="flex items-center justify-between text-[11px] text-slate-400 pt-1">
+                <a
+                  href={`https://wa.me/8801518961899?text=${encodeURIComponent(member.whatsappMessage)}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1 hover:text-cyan-400 transition-colors underline underline-offset-2"
+                >
+                  <MessageCircle className="h-3 w-3" />
+                  <span>{isEnglish ? "Secondary: WhatsApp" : "বিকল্প: হোয়াটসঅ্যাপ"}</span>
+                </a>
+                <span>{isEnglish ? "Reply within 24 hours" : "২৪ ঘণ্টার মধ্যে রিপ্লাই"}</span>
+              </div>
+
               {(member.phone || member.email) && (
-                <div className="pt-3 border-t border-slate-700/60 flex items-center justify-between text-xs text-slate-200">
+                <div className="pt-3 border-t border-slate-700/60 flex items-center justify-between gap-2 text-xs text-slate-200">
                   {member.phone && (
-                    <span className="flex items-center gap-1.5 text-slate-300">
+                    <a href={`tel:${member.phone}`} className="flex items-center gap-1.5 text-slate-300 hover:text-cyan-400">
                       <Phone className="h-3.5 w-3.5 text-cyan-400" />
                       <span>{member.phone}</span>
-                    </span>
+                    </a>
                   )}
                   {member.email && (
-                    <span className="flex items-center gap-1.5 text-slate-300">
+                    <a href={`mailto:${member.email}`} className="flex items-center gap-1.5 text-slate-300 hover:text-cyan-400">
                       <Mail className="h-3.5 w-3.5 text-cyan-400" />
-                      <span className="truncate max-w-[150px]">{member.email}</span>
-                    </span>
+                      <span className="truncate max-w-[165px]">{member.email}</span>
+                    </a>
                   )}
                 </div>
               )}
@@ -751,21 +765,21 @@ export function MemberProfileView({ member }: MemberProfileViewProps) {
                 </p>
               </div>
 
-              <div className="flex items-center gap-2 shrink-0">
+              <div className="flex flex-wrap items-center gap-2 shrink-0">
                 <Button asChild className="gradient-primary text-white rounded-xl shadow-md cursor-pointer">
                   <Link href="/contact">
                     <span>{isEnglish ? "Contact Agency" : "যোগাযোগ করুন"}</span>
                     <ArrowRight className="ml-1.5 h-3.5 w-3.5" />
                   </Link>
                 </Button>
-                <Button asChild variant="outline" className="rounded-xl border-emerald-500/40 text-emerald-600 dark:text-emerald-400 hover:bg-emerald-500/10 cursor-pointer">
+                <Button asChild variant="outline" className="rounded-xl border-cyan-500/40 text-cyan-600 dark:text-cyan-400 hover:bg-cyan-500/10 cursor-pointer">
                   <a
-                    href={`https://wa.me/8801518961899?text=${encodeURIComponent(member.whatsappMessage)}`}
+                    href="https://signal.me/#p/+8801518961899"
                     target="_blank"
                     rel="noopener noreferrer"
                   >
-                    <MessageCircle className="h-4 w-4 mr-1" />
-                    <span>WhatsApp</span>
+                    <Shield className="h-4 w-4 mr-1" />
+                    <span>Signal</span>
                   </a>
                 </Button>
               </div>

@@ -232,7 +232,7 @@ export default function ServicesPage() {
     },
     {
       id: "web-app",
-      title: isEnglish ? "Web App Development" : "ওয়েব অ্যাপ ডেভেলপমেন্ট",
+      title: isEnglish ? "Web App & Software Development" : "ওয়েব অ্যাপ ও সফটওয়্যার ডেভেলপমেন্ট",
       description: isEnglish
         ? "Build fast, scalable custom web applications, SaaS platforms, client portals, and internal business dashboards engineered with modern full-stack frameworks."
         : "আধুনিক ফুল-স্ট্যাক ফ্রেমওয়ার্ক ব্যবহার করে দ্রুতগতির, স্কেলেবল কাস্টম ওয়েব অ্যাপ্লিকেশন, SaaS প্ল্যাটফর্ম, ক্লায়েন্ট পোর্টাল এবং বিজনেস ড্যাশবোর্ড তৈরি করুন।",
@@ -259,23 +259,23 @@ export default function ServicesPage() {
     },
     {
       id: "automation",
-      title: isEnglish ? "Business & Workflow Automation" : "বিজনেস ও ওয়ার্কফ্লো অটোমেশন",
+      title: isEnglish ? "Business Process Automation" : "বিজনেস প্রসেস অটোমেশন",
       description: isEnglish
-        ? "Eliminate repetitive manual tasks by connecting your CRM, ad leads, WhatsApp, Google Sheets, order pipelines, and invoicing into automated workflows."
-        : "CRM, বিজ্ঞাপনের লিড, হোয়াটসঅ্যাপ, গুগল শিট, অর্ডার পাইপলাইন এবং ইনভয়েসিং সংযুক্ত করে পুনরাবৃত্তিমূলক ম্যানুয়াল কাজ সম্পূর্ণ অটোমেট করুন।",
+        ? "Eliminate repetitive manual tasks by connecting your CRM, ad leads, messaging apps, Google Sheets, order pipelines, and invoicing into automated workflows."
+        : "CRM, বিজ্ঞাপনের লিড, মেসেজিং অ্যাপ, গুগল শিট, অর্ডার পাইপলাইন এবং ইনভয়েসিং সংযুক্ত করে পুনরাবৃত্তিমূলক ম্যানুয়াল কাজ সম্পূর্ণ অটোমেট করুন।",
       icon: Workflow,
       image: "/images/services/automation.webp",
       features: isEnglish ? [
         "n8n, Make & Zapier pipelines",
         "Instant ad-lead to CRM syncing",
-        "Automated WhatsApp & SMS alerts",
+        "Automated email, SMS & messaging alerts",
         "Order & invoice workflow automation",
         "Automated reporting dashboards",
         "Custom webhook & API bridges",
       ] : [
         "n8n, Make ও Zapier অটোমেশন পাইপলাইন",
         "অ্যাড লিড থেকে তাৎক্ষণিক CRM সিঙ্ক",
-        "অটোমেটেড হোয়াটসঅ্যাপ ও SMS নোটিফিকেশন",
+        "অটোমেটেড ইমেইল, SMS ও মেসেজিং নোটিফিকেশন",
         "অর্ডার ও ইনভয়েস ওয়ার্কফ্লো অটোমেশন",
         "অটোমেটেড রিপোর্টিং ড্যাশবোর্ড",
         "কাস্টম ওয়েবহুক ও API ইন্টিগ্রেশন",
@@ -286,14 +286,14 @@ export default function ServicesPage() {
     },
     {
       id: "ai-agent",
-      title: isEnglish ? "AI Agent Development" : "এআই এজেন্ট ডেভেলপমেন্ট",
+      title: isEnglish ? "AI Agent Build" : "এআই এজেন্ট বিল্ড",
       description: isEnglish
-        ? "Deploy intelligent, autonomous AI agents trained on your business catalog and SOPs to qualify leads, book appointments, and close sales 24/7."
-        : "আপনার ব্যবসার প্রোডাক্ট ক্যাটালগ ও নির্দেশিকা অনুযায়ী প্রশিক্ষিত বুদ্ধিমান AI এজেন্ট তৈরি করুন যা ২৪/৭ লিড যাচাই, অ্যাপয়েন্টমেন্ট বুকিং ও সেলস পরিচালনা করে।",
+        ? "Deploy intelligent, autonomous AI agents trained on your business catalog and SOPs to qualify leads, book appointments, and assist customers efficiently."
+        : "আপনার ব্যবসার প্রোডাক্ট ক্যাটালগ ও নির্দেশিকা অনুযায়ী প্রশিক্ষিত বুদ্ধিমান AI এজেন্ট তৈরি করুন যা লিড যাচাই, অ্যাপয়েন্টমেন্ট বুকিং ও সেলস পরিচালনা করে।",
       icon: Cpu,
       image: "/images/services/ai-agent.webp",
       features: isEnglish ? [
-        "24/7 AI sales & support agents",
+        "Automated AI sales & support agents",
         "Bangla, English & Banglish NLP",
         "Messenger, WhatsApp & Web deployment",
         "Knowledge-base (RAG) product training",
@@ -340,7 +340,7 @@ export default function ServicesPage() {
     },
     {
       id: "ecom-ads",
-      title: isEnglish ? "E-commerce Advertising" : "ই-কমার্স অ্যাডভার্টাইজিং",
+      title: isEnglish ? "E-commerce Ads Scaling" : "ই-কমার্স অ্যাডস স্কেলিং",
       description: isEnglish
         ? "Scale online store revenue profitably with Advantage+ Shopping, dynamic product catalogs, full-funnel retargeting, and ROAS-focused creative testing."
         : "Advantage+ শপিং, ডাইনামিক প্রোডাক্ট ক্যাটালগ, ফুল-ফানেল রিটার্গেটিং এবং ROAS-কেন্দ্রিক ক্রিয়েটিভ টেস্টিংয়ের মাধ্যমে আপনার অনলাইন স্টোরের বিক্রি বাড়ান।",
@@ -367,7 +367,7 @@ export default function ServicesPage() {
     },
     {
       id: "analytics",
-      title: isEnglish ? "Analytics & Conversion Tracking" : "অ্যানালিটিক্স ও কনভার্সন ট্র্যাকিং",
+      title: isEnglish ? "Marketing Analytics & Tracking" : "মার্কেটিং অ্যানালিটিক্স ও ট্র্যাকিং",
       description: isEnglish
         ? "Eliminate blind ad spending with rock-solid Server-Side Meta CAPI, Google Analytics 4 (GA4), Google Tag Manager, and live executive attribution dashboards."
         : "সার্ভার-সাইড মেটা CAPI, গুগল অ্যানালিটিক্স ৪ (GA4), গুগল ট্যাগ ম্যানেজার এবং লাইভ অ্যাট্রিবিউশন ড্যাশবোর্ডের মাধ্যমে প্রতিটি টাকার রিটার্ন নিখুঁতভাবে পরিমাপ করুন।",

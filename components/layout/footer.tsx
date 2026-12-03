@@ -2,7 +2,7 @@
 
 import Link from "next/link"
 import Image from "next/image"
-import { Facebook, Instagram, Linkedin, Twitter, MessageSquare, Phone, MapPin, Mail, Shield } from "lucide-react"
+import { Facebook, MessageSquare, Phone, MapPin, Mail, Shield, Clock } from "lucide-react"
 import { useLanguage } from "@/lib/language-context"
 
 export function Footer() {
@@ -15,8 +15,8 @@ export function Footer() {
       { name: t("googleAds"), href: "/services#google-ads" },
       { name: t("seoServices"), href: "/services#seo" },
       { name: isEnglish ? "Web Design & Web App" : "ওয়েব ডিজাইন ও ওয়েব অ্যাপ", href: "/services#web-app" },
-      { name: isEnglish ? "AI Agents & Automation" : "এআই এজেন্ট ও অটোমেশন", href: "/services#ai-agent" },
-      { name: isEnglish ? "E-com Ads & Analytics" : "ই-কমার্স অ্যাডস ও অ্যানালিটিক্স", href: "/services#ecom-ads" },
+      { name: isEnglish ? "AI Agent Build & Automation" : "এআই এজেন্ট বিল্ড ও অটোমেশন", href: "/services#ai-agent" },
+      { name: isEnglish ? "E-commerce Ads Scaling & Analytics" : "ই-কমার্স অ্যাডস ও অ্যানালিটিক্স", href: "/services#ecom-ads" },
     ],
     company: [
       { name: t("about"), href: "/about" },
@@ -28,9 +28,6 @@ export function Footer() {
     ],
     social: [
       { name: "Facebook", href: "https://www.facebook.com/boostingagencyofficial", icon: Facebook },
-      { name: "Instagram", href: "#", icon: Instagram },
-      { name: "Twitter", href: "#", icon: Twitter },
-      { name: "LinkedIn", href: "#", icon: Linkedin },
     ],
   }
 
@@ -62,10 +59,12 @@ export function Footer() {
                 <a
                   key={item.name}
                   href={item.href}
-                  className="text-slate-200 hover:text-white transition-colors"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 text-sm text-slate-200 hover:text-white transition-colors"
                 >
-                  <span className="sr-only">{item.name}</span>
-                  <item.icon className="h-5 w-5" aria-hidden="true" />
+                  <item.icon className="h-5 w-5 text-cyan-400" aria-hidden="true" />
+                  <span>{isEnglish ? "Follow on Facebook" : "ফেসবুকে ফলো করুন"}</span>
                 </a>
               ))}
             </div>
@@ -110,27 +109,33 @@ export function Footer() {
                 </a>
               </li>
               <li>
-                <a href="https://wa.me/8801518961899" target="_blank" rel="noopener noreferrer" className="flex items-start gap-3 text-sm text-slate-300 hover:text-white transition-colors">
-                  <MessageSquare className="h-4 w-4 mt-0.5 shrink-0 text-cyan-400" />
-                  <span>{isEnglish ? "WhatsApp: +880 1518 961899" : "হোয়াটসঅ্যাপ: +৮৮০ ১৫১৮ ৯৬১৮৯৯"}</span>
-                </a>
-              </li>
-              <li>
-                <a href="https://signal.me/#p/+8801518961899" target="_blank" rel="noopener noreferrer" className="flex items-start gap-3 text-sm text-slate-300 hover:text-white transition-colors">
+                <a href="https://signal.me/#p/+8801518961899" target="_blank" rel="noopener noreferrer" className="flex items-start gap-3 text-sm text-slate-200 hover:text-white transition-colors font-medium">
                   <Shield className="h-4 w-4 mt-0.5 shrink-0 text-cyan-400" />
                   <span>{isEnglish ? "Signal: +880 1518 961899" : "সিগন্যাল: +৮৮০ ১৫১৮ ৯৬১৮৯৯"}</span>
                 </a>
               </li>
               <li>
-                <a href="mailto:contact@boostingagencyofficial.site" className="flex items-start gap-3 text-sm text-slate-300 hover:text-white transition-colors break-all">
+                <a href="mailto:turjoy144@gmail.com" className="flex items-start gap-3 text-sm text-slate-300 hover:text-white transition-colors break-all">
                   <Mail className="h-4 w-4 mt-0.5 shrink-0 text-cyan-400" />
-                  <span>contact@boostingagencyofficial.site</span>
+                  <span>turjoy144@gmail.com</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://wa.me/8801518961899" target="_blank" rel="noopener noreferrer" className="flex items-start gap-3 text-xs text-slate-400 hover:text-slate-200 transition-colors">
+                  <MessageSquare className="h-4 w-4 mt-0.5 shrink-0 text-slate-400" />
+                  <span>{isEnglish ? "WhatsApp (Secondary): +880 1518 961899" : "হোয়াটসঅ্যাপ (বিকল্প): +৮৮০ ১৫১৮ ৯৬১৮৯৯"}</span>
                 </a>
               </li>
               <li>
                 <div className="flex items-start gap-3 text-sm text-slate-300">
                   <MapPin className="h-4 w-4 mt-0.5 shrink-0 text-cyan-400" />
                   <span>{isEnglish ? "Mirpur, Dhaka-1216, Bangladesh" : "মিরপুর, ঢাকা-১২১৬, বাংলাদেশ"}</span>
+                </div>
+              </li>
+              <li>
+                <div className="flex items-start gap-3 text-xs text-slate-300">
+                  <Clock className="h-4 w-4 mt-0.5 shrink-0 text-cyan-400" />
+                  <span>{isEnglish ? "Sat–Thu: 9 AM – 6 PM | Fri: Closed (GMT+6)" : "শনি–বৃহঃ: সকাল ৯টা–সন্ধ্যা ৬টা | শুক্র: বন্ধ (GMT+6)"}</span>
                 </div>
               </li>
             </ul>

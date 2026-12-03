@@ -40,10 +40,10 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL('https://boostingagencyofficial.site'),
   title: {
-    default: 'Boosting Agency BD | Best Digital Marketing & Facebook Boosting Agency in Bangladesh',
-    template: '%s | Boosting Agency BD — Top Digital Marketing Agency in Bangladesh',
+    default: 'Boosting Agency BD | Digital Marketing Agency in Dhaka',
+    template: '%s | Boosting Agency BD',
   },
-  description: 'Boosting Agency BD is Bangladesh’s premier digital marketing agency. We specialize in high-ROAS Facebook Boosting, Instagram Ads, Google Ads, SEO, Web Design, and AI Automation backed by 49+ verified client pages and 44 real Meta Ads campaign screenshots.',
+  description: 'Full-service digital marketing agency in Mirpur, Dhaka: Meta Ads, Google Ads, SEO, web development and AI automation. 5000+ campaigns.',
   keywords: [
     'Boosting Agency BD',
     'boosting agency',
@@ -51,12 +51,12 @@ export const metadata: Metadata = {
     'বুস্টিং এজেন্সি বিডি',
     'ফেসবুক বুস্টিং',
     'ডিজিটাল মার্কেটিং',
-    'best digital marketing agency in bangladesh',
-    'top digital marketing agency dhaka',
+    'digital marketing agency in bangladesh',
+    'digital marketing agency dhaka',
     'facebook boosting agency bangladesh',
     'facebook ads expert bangladesh',
     'google ads agency bangladesh',
-    'best marketing agency in dhaka',
+    'marketing agency in dhaka',
     'meta advertising bangladesh',
     'seo agency bangladesh',
     'web design agency bangladesh',
@@ -86,32 +86,23 @@ export const metadata: Metadata = {
     alternateLocale: ['bn_BD'],
     url: 'https://boostingagencyofficial.site',
     siteName: 'Boosting Agency BD',
-    title: 'Boosting Agency BD | Best Digital Marketing & Facebook Boosting Agency in Bangladesh',
-    description: 'Boosting Agency BD is Bangladesh’s premier digital marketing agency specializing in high-ROAS Facebook Boosting, Instagram Ads, Google Ads, SEO, Web Design, and AI Automation.',
+    title: 'Boosting Agency BD | Digital Marketing Agency in Dhaka',
+    description: 'Full-service digital marketing agency in Mirpur, Dhaka: Meta Ads, Google Ads, SEO, web development and AI automation. 5000+ campaigns.',
     images: [
       {
-        url: 'https://boostingagencyofficial.site/logo.webp',
-        width: 512,
-        height: 512,
-        alt: 'Boosting Agency BD Logo',
-        type: 'image/webp',
-      },
-      {
-        url: 'https://boostingagencyofficial.site/hero/hero-slide-1.webp',
-        width: 1080,
-        height: 1080,
-        alt: 'Boosting Agency BD — Performance Marketing & Growth',
-        type: 'image/webp',
+        url: 'https://boostingagencyofficial.site/og-image.jpg',
+        width: 1200,
+        height: 630,
+        alt: 'Boosting Agency BD — Digital Marketing Agency in Dhaka',
+        type: 'image/jpeg',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Boosting Agency BD | Best Digital Marketing & Facebook Boosting Agency in Bangladesh',
-    description: 'Boosting Agency BD is Bangladesh’s premier digital marketing agency. High-ROAS Facebook Ads, Google Ads, SEO, Web Design & AI Automation.',
-    images: ['https://boostingagencyofficial.site/hero/hero-slide-1.webp'],
-    creator: '@boostingagencybd',
-    site: '@boostingagencybd',
+    title: 'Boosting Agency BD | Digital Marketing Agency in Dhaka',
+    description: 'Full-service digital marketing agency in Mirpur, Dhaka: Meta Ads, Google Ads, SEO, web development and AI automation. 5000+ campaigns.',
+    images: ['https://boostingagencyofficial.site/og-image.jpg'],
   },
   robots: {
     index: true,
@@ -221,12 +212,12 @@ const jsonLd = {
         "postalCode": "1216",
         "addressCountry": "BD"
       },
-      "email": "contact@boostingagencyofficial.site",
+      "email": "turjoy144@gmail.com",
       "contactPoint": [
         {
           "@type": "ContactPoint",
           "telephone": "+8801518961899",
-          "email": "contact@boostingagencyofficial.site",
+          "email": "turjoy144@gmail.com",
           "contactType": "customer service",
           "availableLanguage": ["English", "Bengali"],
           "areaServed": ["BD", "Worldwide"]
@@ -234,7 +225,7 @@ const jsonLd = {
         {
           "@type": "ContactPoint",
           "telephone": "+8801518961899",
-          "email": "contact@boostingagencyofficial.site",
+          "email": "turjoy144@gmail.com",
           "url": "https://signal.me/#p/+8801518961899",
           "contactType": "sales",
           "availableLanguage": ["English", "Bengali"]
@@ -242,9 +233,7 @@ const jsonLd = {
       ],
       "sameAs": [
         "https://www.facebook.com/boostingagencyofficial",
-        "https://www.linkedin.com/company/boostingagencybd",
-        "https://www.instagram.com/boostingagencybd",
-        "https://twitter.com/boostingagencybd"
+        "https://turjoy.boostingagencyofficial.site/"
       ],
       "areaServed": [
         {
@@ -264,16 +253,16 @@ const jsonLd = {
         "Search Engine Optimization",
         "Web Design",
         "Web Development",
-        "Web App Development",
-        "Business & Workflow Automation",
-        "AI Agent Development",
+        "Web App & Software Development",
+        "Business Process Automation",
+        "AI Agent Build",
         "Brand Identity Design",
         "Social Media Marketing",
         "Content Marketing",
         "AI Automation",
-        "E-commerce Advertising",
-        "Lead Generation",
-        "Analytics & Conversion Tracking",
+        "E-commerce Ads Scaling",
+        "Lead Generation Campaigns",
+        "Marketing Analytics & Tracking",
         "PPC Advertising"
       ]
     },
@@ -281,9 +270,9 @@ const jsonLd = {
       "@type": ["LocalBusiness", "ProfessionalService", "MarketingAgency"],
       "@id": "https://boostingagencyofficial.site/#localbusiness",
       "name": "Boosting Agency BD",
-      "image": "https://boostingagencyofficial.site/logo.webp",
+      "image": "https://boostingagencyofficial.site/og-image.jpg",
       "logo": "https://boostingagencyofficial.site/logo.webp",
-      "description": "Digital marketing agency in Dhaka, Bangladesh offering Meta Ads, Google Ads, SEO, Web Design, Web App Development, Workflow Automation, AI Agents, Lead Gen, E-commerce Ads, and Analytics & Conversion Tracking.",
+      "description": "Full-service digital marketing agency in Mirpur, Dhaka, Bangladesh offering Meta Ads, Google Ads, SEO, Web Design, Web App & Software Development, Business Process Automation, AI Agent Build, Lead Generation Campaigns, E-commerce Ads Scaling, and Marketing Analytics & Tracking.",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Mirpur, Dhaka-1216, Bangladesh",
@@ -299,7 +288,7 @@ const jsonLd = {
       },
       "url": "https://boostingagencyofficial.site",
       "telephone": "+8801518961899",
-      "email": "contact@boostingagencyofficial.site",
+      "email": "turjoy144@gmail.com",
       "priceRange": "$$",
       "openingHoursSpecification": [
         {
@@ -307,6 +296,12 @@ const jsonLd = {
           "dayOfWeek": ["Saturday", "Sunday", "Monday", "Tuesday", "Wednesday", "Thursday"],
           "opens": "09:00",
           "closes": "18:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Friday",
+          "opens": "00:00",
+          "closes": "00:00"
         }
       ],
       "hasOfferCatalog": {
@@ -381,24 +376,24 @@ const jsonLd = {
             "@type": "Offer",
             "itemOffered": {
               "@type": "Service",
-              "name": "Web App Development",
-              "description": "Custom Next.js/React web apps, SaaS platforms, and business dashboards"
+              "name": "Web App & Software Development",
+              "description": "Custom Next.js and React web applications, SaaS platforms, and business dashboards"
             }
           },
           {
             "@type": "Offer",
             "itemOffered": {
               "@type": "Service",
-              "name": "Business & Workflow Automation",
-              "description": "n8n, Make, CRM, WhatsApp, and order pipeline automation"
+              "name": "Business Process Automation",
+              "description": "n8n, Make, CRM, Signal/WhatsApp, and order pipeline automation"
             }
           },
           {
             "@type": "Offer",
             "itemOffered": {
               "@type": "Service",
-              "name": "AI Agent Development",
-              "description": "24/7 autonomous AI sales and support agents trained on business catalogs"
+              "name": "AI Agent Build",
+              "description": "Autonomous AI sales and support agents trained on business catalogs"
             }
           },
           {
@@ -413,7 +408,7 @@ const jsonLd = {
             "@type": "Offer",
             "itemOffered": {
               "@type": "Service",
-              "name": "E-commerce Advertising",
+              "name": "E-commerce Ads Scaling",
               "description": "Advantage+ Shopping, Dynamic Product Catalogs, and ROAS scaling"
             }
           },
@@ -421,7 +416,7 @@ const jsonLd = {
             "@type": "Offer",
             "itemOffered": {
               "@type": "Service",
-              "name": "Analytics & Conversion Tracking",
+              "name": "Marketing Analytics & Tracking",
               "description": "Server-Side Meta CAPI, GA4, GTM, and live attribution dashboards"
             }
           }
@@ -442,7 +437,7 @@ const jsonLd = {
         "সিদ্দিকুর রহমান (তুর্য)",
         "Turjoy — Founder & CEO of Boosting Agency BD"
       ],
-      "url": "https://boostingagencyofficial.site/team/siddiqur-rahman-turjoy",
+      "url": "https://turjoy.boostingagencyofficial.site/",
       "jobTitle": "Founder & CEO",
       "worksFor": {
         "@id": "https://boostingagencyofficial.site/#organization"
@@ -609,6 +604,8 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${inter.variable} dark`} data-scroll-behavior="smooth" suppressHydrationWarning>
       <head>
+        <link rel="icon" href="/favicon.ico" />
+        <link rel="me" href="https://turjoy.boostingagencyofficial.site/" />
         {/* Mobile Speed & Resource Hints */}
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />

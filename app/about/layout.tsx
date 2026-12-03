@@ -3,7 +3,7 @@ import React from "react"
 import { TEAM_MEMBERS } from "@/data/team"
 
 export const metadata: Metadata = {
-  title: "About Us & Executive Leadership | Boosting Agency BD",
+  title: "About Us & Executive Leadership",
   description:
     "Learn about Boosting Agency BD, our mission, core values, Founder & CEO Siddiqur Rahman Turjoy, and our specialist digital marketing team: Joynal Abedin (Joy), Mohidul Islam Sojib, Abir Islam Joy, and Azom.",
   alternates: {

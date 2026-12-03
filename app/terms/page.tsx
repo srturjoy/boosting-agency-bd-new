@@ -15,6 +15,8 @@ import {
   Search,
   CheckCircle2,
   Phone,
+  Mail,
+  Shield,
   MapPin,
   ChevronRight,
   ExternalLink,
@@ -335,19 +337,27 @@ export default function TermsAndConditionsPage() {
               </h3>
               <p className="mt-2 text-sm leading-relaxed text-slate-300">
                 {isEnglish
-                  ? "Our legal and billing support team is available 24/7. Whether you need clarity on your unspent ad budget refund, wish to request an NDA, or need custom enterprise contracts, reach out directly."
-                  : "আমাদের পলিসি ও বিলিং সাপোর্ট টিম সর্বদাই প্রস্তুত। বিজ্ঞাপন ব্যালেন্স রিফান্ড, এনডিএ চুক্তি বা স্পেশাল বিজনেস প্যাকেজের যে কোনো প্রশ্নে আমাদের সাথে সরাসরি যোগাযোগ করুন।"}
+                  ? "Reply within 24 hours; Signal is usually faster. Office hours: Sat – Thu, 9:00 AM – 6:00 PM | Friday: Closed (Asia/Dhaka, GMT+6). Reach out for unspent budget refunds, NDAs, or custom agreements."
+                  : "২৪ ঘণ্টার মধ্যে উত্তর পাবেন; সিগন্যালে সাধারণত আরও দ্রুত সাড়া পাওয়া যায়। অফিস সময়: শনি – বৃহস্পতি সকাল ৯:০০ – সন্ধ্যা ৬:০০ | শুক্রবার: বন্ধ (Asia/Dhaka, GMT+6)।"}
               </p>
 
-              <div className="mt-6 flex flex-wrap gap-4">
+              <div className="mt-6 flex flex-wrap gap-3">
                 <a
-                  href="https://wa.me/8801518961899"
+                  href="https://signal.me/#p/+8801518961899"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 rounded-xl bg-cyan-500 px-5 py-2.5 text-xs font-bold text-slate-950 transition-colors hover:bg-cyan-400"
                 >
-                  <Phone className="h-4 w-4" />
-                  <span>{isEnglish ? "Chat on WhatsApp" : "হোয়াটসঅ্যাপে চ্যাট করুন"}</span>
+                  <Shield className="h-4 w-4" />
+                  <span>{isEnglish ? "Message on Signal" : "সিগন্যালে মেসেজ করুন"}</span>
+                </a>
+
+                <a
+                  href="mailto:turjoy144@gmail.com"
+                  className="inline-flex items-center gap-2 rounded-xl border border-slate-700 bg-slate-800/80 px-5 py-2.5 text-xs font-bold text-white transition-colors hover:bg-slate-700"
+                >
+                  <Mail className="h-4 w-4 text-cyan-400" />
+                  <span>turjoy144@gmail.com</span>
                 </a>
 
                 <a
@@ -376,8 +386,18 @@ export default function TermsAndConditionsPage() {
                   </span>
                 </div>
                 <div className="flex items-center gap-2">
-                  <Phone className="h-3.5 w-3.5 shrink-0 text-cyan-400" />
-                  <span>+880 1518 961899 (WhatsApp & Call)</span>
+                  <Shield className="h-3.5 w-3.5 shrink-0 text-cyan-400" />
+                  <span>+880 1518 961899 (Signal &amp; Call)</span>
+                </div>
+                <div className="flex items-center gap-2">
+                  <Mail className="h-3.5 w-3.5 shrink-0 text-cyan-400" />
+                  <a href="mailto:turjoy144@gmail.com" className="hover:underline text-slate-200">
+                    turjoy144@gmail.com
+                  </a>
+                </div>
+                <div className="flex items-center gap-2">
+                  <Clock className="h-3.5 w-3.5 shrink-0 text-cyan-400" />
+                  <span>Sat – Thu: 9 AM – 6 PM | Fri: Closed (GMT+6)</span>
                 </div>
                 <div className="flex items-center gap-2">
                   <ExternalLink className="h-3.5 w-3.5 shrink-0 text-cyan-400" />

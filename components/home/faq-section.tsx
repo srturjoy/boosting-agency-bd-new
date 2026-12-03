@@ -3,7 +3,7 @@
 import { useState, useMemo } from "react"
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
-import { HelpCircle, ChevronDown, ArrowRight, MessageSquare } from "lucide-react"
+import { HelpCircle, ChevronDown, ArrowRight, Shield } from "lucide-react"
 import { useLanguage } from "@/lib/language-context"
 import { ScrollReveal } from "@/components/ui/motion"
 
@@ -48,10 +48,10 @@ const FAQ_ITEMS: FaqItem[] = [
     question: "How do advertising budgets and agency service fees work?",
     questionBn: "বিজ্ঞাপনের বাজেট এবং এজেন্সি সার্ভিস ফি কীভাবে নির্ধারিত হয়?",
     answer:
-      "Advertising spend is allocated to the ad platforms (such as Meta or Google) according to your chosen campaign budget, while agency management or project fees depend on the scope of services, number of channels, creative requirements, and technical setup. We provide a clear, customized quotation before starting any campaign.",
+      "Advertising spend goes directly to the ad platforms (such as Meta or Google) according to your chosen campaign budget, while agency management or project fees depend on the scope of services, number of channels, creative requirements, and technical setup. We work with clear quotations and no long-term contract lock-in.",
     answerBn:
-      "বিজ্ঞাপনের মূল বাজেট আপনার নির্বাচিত ক্যাম্পেইন অনুযায়ী সরাসরি অ্যাড প্ল্যাটফর্মে (মেটা বা গুগল) ব্যয় হয়, এবং এজেন্সি সার্ভিস বা ম্যানেজমেন্ট ফি নির্ভর করে কাজের পরিধি, চ্যানেল সংখ্যা ও টেকনিক্যাল সেটআপের ওপর। যেকোনো কাজ শুরুর আগে আমরা স্বচ্ছ কোটেশন প্রদান করি।",
-    linkHref: "/terms#payment-and-billing-policy",
+      "বিজ্ঞাপনের মূল বাজেট আপনার নির্বাচিত ক্যাম্পেইন অনুযায়ী সরাসরি অ্যাড প্ল্যাটফর্মে (মেটা বা গুগল) ব্যয় হয়, এবং এজেন্সি সার্ভিস বা ম্যানেজমেন্ট ফি নির্ভর করে কাজের পরিধি, চ্যানেল সংখ্যা ও টেকনিক্যাল সেটআপের ওপর। কোনো দীর্ঘমেয়াদী বাধ্যতামূলক চুক্তি ছাড়াই আমরা শুরুর আগে স্বচ্ছ কোটেশন প্রদান করি।",
+    linkHref: "/terms#payment-and-dollar-rates",
     linkLabel: "Read Billing & Service Terms",
     linkLabelBn: "বিলিং ও সার্ভিস নীতিমালা পড়ুন",
   },
@@ -96,12 +96,12 @@ const FAQ_ITEMS: FaqItem[] = [
     question: "How can I get started with Boosting Agency BD?",
     questionBn: "বুস্টিং এজেন্সি বিডি-এর সাথে আমি কীভাবে কাজ শুরু করতে পারি?",
     answer:
-      "You can get started by submitting an inquiry through our Contact page or messaging us directly on WhatsApp at +880 1518 961899. Share your business page or website, your primary goals, and the services you are interested in, and our team will schedule a consultation.",
+      "You can get started by messaging us directly on Signal at +880 1518 961899 or emailing turjoy144@gmail.com (or via the form on our Contact page). Share your business page or website, primary goals, and requested services—we reply within 24 hours; Signal is usually faster.",
     answerBn:
-      "আমাদের Contact পেজে ফর্ম পূরণ করে অথবা সরাসরি +880 1518 961899 নম্বরে হোয়াটসঅ্যাপে মেসেজ দিয়ে কাজ শুরু করতে পারেন। আপনার বিজনেস পেজ বা ওয়েবসাইটের লিংক এবং আপনার লক্ষ্য আমাদের জানান, আমাদের টিম দ্রুত আপনার সাথে পরামর্শের জন্য যোগাযোগ করবে।",
+      "সরাসরি +880 1518 961899 নম্বরে সিগন্যাল (Signal)-এ মেসেজ দিয়ে, turjoy144@gmail.com ঠিকানায় ইমেইল করে অথবা Contact পেজে ফর্ম পূরণ করে কাজ শুরু করতে পারেন। আমরা ২৪ ঘন্টার মধ্যে উত্তর দিই; সিগন্যালে সাধারণত আরও দ্রুত সাড়া পাওয়া যায়।",
     linkHref: "/contact",
-    linkLabel: "Contact Us to Get Started",
-    linkLabelBn: "কাজ শুরু করতে যোগাযোগ করুন",
+    linkLabel: "Contact Us on Signal or Email",
+    linkLabelBn: "সিগন্যাল বা ইমেইলে যোগাযোগ করুন",
   },
 ]
 
@@ -183,31 +183,34 @@ export function HomeFaq() {
                   </button>
                 </h3>
 
-                {isOpen && (
-                  <div
-                    id={`faq-panel-${item.id}`}
-                    className="px-5 pb-5 sm:px-6 sm:pb-6 pt-0 space-y-3 border-t border-border/40"
-                  >
-                    <p className="pt-3 text-xs sm:text-sm text-muted-foreground dark:text-slate-300 leading-relaxed">
-                      {isEnglish ? item.answer : item.answerBn}
-                    </p>
-                    <div>
-                      <Link
-                        href={item.linkHref}
-                        className="inline-flex items-center text-xs font-semibold text-primary dark:text-cyan-400 hover:text-cyan-500 transition-colors"
-                      >
-                        <span>{isEnglish ? item.linkLabel : item.linkLabelBn}</span>
-                        <ArrowRight className="ml-1 h-3.5 w-3.5" />
-                      </Link>
-                    </div>
+                <div
+                  id={`faq-panel-${item.id}`}
+                  aria-hidden={!isOpen}
+                  className={
+                    isOpen
+                      ? "px-5 pb-5 sm:px-6 sm:pb-6 pt-0 space-y-3 border-t border-border/40"
+                      : "hidden"
+                  }
+                >
+                  <p className="pt-3 text-xs sm:text-sm text-muted-foreground dark:text-slate-300 leading-relaxed">
+                    {isEnglish ? item.answer : item.answerBn}
+                  </p>
+                  <div>
+                    <Link
+                      href={item.linkHref}
+                      className="inline-flex items-center text-xs font-semibold text-primary dark:text-cyan-400 hover:text-cyan-500 transition-colors"
+                    >
+                      <span>{isEnglish ? item.linkLabel : item.linkLabelBn}</span>
+                      <ArrowRight className="ml-1 h-3.5 w-3.5" />
+                    </Link>
                   </div>
-                )}
+                </div>
               </div>
             )
           })}
         </div>
 
-        {/* Post-FAQ Contact & WhatsApp CTA */}
+        {/* Post-FAQ Contact & Signal CTA */}
         <ScrollReveal className="mt-10 rounded-3xl border border-cyan-500/30 bg-secondary/40 p-6 sm:p-8 text-center">
           <h3 className="text-lg sm:text-xl font-bold text-foreground">
             {isEnglish
@@ -216,30 +219,30 @@ export function HomeFaq() {
           </h3>
           <p className="mt-2 text-xs sm:text-sm text-muted-foreground max-w-xl mx-auto">
             {isEnglish
-              ? "Reach out to our team directly for a customized strategy discussion or service quotation tailored to your goals."
-              : "আপনার ব্যবসার লক্ষ্য অনুযায়ী কাস্টমাইজড কৌশল বা কোটেশনের জন্য সরাসরি আমাদের টিমের সাথে কথা বলুন।"}
+              ? "Reach out directly on Signal (+880 1518 961899) or email turjoy144@gmail.com. Reply within 24 hours; Signal is usually faster."
+              : "সরাসরি সিগন্যাল (+880 1518 961899) বা ইমেইলে (turjoy144@gmail.com) যোগাযোগ করুন। ২৪ ঘণ্টার মধ্যে উত্তর পাবেন; সিগন্যাল সাধারণত দ্রুত।"}
           </p>
           <div className="mt-5 flex flex-col sm:flex-row items-center justify-center gap-3.5">
             <Button asChild size="lg" className="gradient-primary text-white rounded-2xl shadow-md shadow-cyan-500/20">
-              <Link href="/contact">
-                <span>{isEnglish ? "Contact Our Team" : "আমাদের সাথে যোগাযোগ করুন"}</span>
-                <ArrowRight className="ml-2 h-4 w-4" />
-              </Link>
+              <a
+                href="https://signal.me/#p/+8801518961899"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <Shield className="mr-2 h-4 w-4" />
+                <span>{isEnglish ? "Message on Signal (+880 1518 961899)" : "সিগন্যালে মেসেজ করুন"}</span>
+              </a>
             </Button>
             <Button
               asChild
               size="lg"
               variant="outline"
-              className="rounded-2xl border-emerald-500/40 bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 hover:bg-emerald-500/20"
+              className="rounded-2xl border-cyan-500/40 bg-cyan-500/10 text-cyan-700 dark:text-cyan-300 hover:bg-cyan-500/20"
             >
-              <a
-                href="https://wa.me/8801518961899?text=Hello%20Boosting%20Agency%20BD%2C%20I%20have%20a%20question%20about%20your%20digital%20marketing%20services."
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <MessageSquare className="mr-2 h-4 w-4" />
-                <span>{isEnglish ? "Chat on WhatsApp (+880 1518 961899)" : "হোয়াটসঅ্যাপে মেসেজ করুন"}</span>
-              </a>
+              <Link href="/contact">
+                <span>{isEnglish ? "Contact Page & Email" : "যোগাযোগ পেজ ও ইমেইল"}</span>
+                <ArrowRight className="ml-2 h-4 w-4" />
+              </Link>
             </Button>
           </div>
         </ScrollReveal>

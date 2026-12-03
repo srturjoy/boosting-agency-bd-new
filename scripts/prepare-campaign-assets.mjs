@@ -12,50 +12,61 @@ if (!fs.existsSync(mapFile)) {
 
 const map = JSON.parse(fs.readFileSync(mapFile, "utf8"));
 const totalEntries = Object.keys(map).length;
-console.log(`🚀 [ASSETS] Preparing ${totalEntries} real campaign screenshot images...`);
+console.log(`🚀 [ASSETS] Preparing ${totalEntries} campaign screenshot WebP images...`);
 
 let synced = 0;
-let fromMedia = 0;
 let fromPublic = 0;
+let fromMediaConverted = 0;
 
-for (const [urlPath, mediaFilename] of Object.entries(map)) {
-  const publicRelPath = urlPath.startsWith("/") ? urlPath.slice(1) : urlPath;
-  const publicDest = path.join(rootDir, "public", publicRelPath);
-  const outDest = path.join(rootDir, "out", publicRelPath);
-  const mediaSrc = path.join(mediaDir, mediaFilename);
-
-  // Ensure target directories exist
-  fs.mkdirSync(path.dirname(publicDest), { recursive: true });
-
-  let srcBuffer = null;
-
-  if (fs.existsSync(mediaSrc)) {
-    srcBuffer = fs.readFileSync(mediaSrc);
-    fromMedia++;
-  } else if (fs.existsSync(publicDest)) {
-    srcBuffer = fs.readFileSync(publicDest);
-    fromPublic++;
+async function run() {
+  let sharpMod = null;
+  try {
+    sharpMod = (await import("sharp")).default;
+  } catch {
+    sharpMod = null;
   }
 
-  if (srcBuffer) {
-    // Copy to public if needed
-    if (!fs.existsSync(publicDest) || fs.statSync(publicDest).size !== srcBuffer.length) {
-      fs.writeFileSync(publicDest, srcBuffer);
-    }
+  for (const [urlPath, mediaFilename] of Object.entries(map)) {
+    const publicRelPath = urlPath.startsWith("/") ? urlPath.slice(1) : urlPath;
+    const publicDest = path.join(rootDir, "public", publicRelPath);
+    const outDest = path.join(rootDir, "out", publicRelPath);
+    const mediaSrc = path.join(mediaDir, mediaFilename);
 
-    // If out directory exists (static export), also guarantee out/ has the image
-    const outDir = path.join(rootDir, "out");
-    if (fs.existsSync(outDir)) {
-      fs.mkdirSync(path.dirname(outDest), { recursive: true });
-      if (!fs.existsSync(outDest) || fs.statSync(outDest).size !== srcBuffer.length) {
-        fs.writeFileSync(outDest, srcBuffer);
+    fs.mkdirSync(path.dirname(publicDest), { recursive: true });
+
+    let srcBuffer = null;
+
+    if (fs.existsSync(publicDest)) {
+      srcBuffer = fs.readFileSync(publicDest);
+      fromPublic++;
+    } else if (fs.existsSync(mediaSrc)) {
+      if (urlPath.endsWith(".webp") && sharpMod) {
+        srcBuffer = await sharpMod(mediaSrc).webp({ quality: 82 }).toBuffer();
+      } else {
+        srcBuffer = fs.readFileSync(mediaSrc);
       }
+      fs.writeFileSync(publicDest, srcBuffer);
+      fromMediaConverted++;
     }
 
-    synced++;
-  } else {
-    console.warn(`⚠️ [ASSETS] Source missing for ${urlPath}`);
+    if (srcBuffer) {
+      const outDir = path.join(rootDir, "out");
+      if (fs.existsSync(outDir)) {
+        fs.mkdirSync(path.dirname(outDest), { recursive: true });
+        if (!fs.existsSync(outDest) || fs.statSync(outDest).size !== srcBuffer.length) {
+          fs.writeFileSync(outDest, srcBuffer);
+        }
+      }
+      synced++;
+    } else {
+      console.warn(`⚠️ [ASSETS] Source missing for ${urlPath}`);
+    }
   }
+
+  console.log(`✅ [ASSETS] Verified & synced ${synced}/${totalEntries} WebP screenshots (${fromPublic} verified from public/, ${fromMediaConverted} restored via Sharp).`);
 }
 
-console.log(`✅ [ASSETS] Successfully verified & synced ${synced}/${totalEntries} campaign screenshots (${fromMedia} from permanent media store, ${fromPublic} from public fallback).`);
+run().catch((err) => {
+  console.error("❌ [ASSETS] Failed:", err);
+  process.exit(1);
+});

@@ -13,7 +13,8 @@ import {
   ArrowRight, 
   ShieldCheck, 
   CheckCircle2, 
-  MessageCircle,
+  Shield,
+  Mail,
   Sparkles,
   GraduationCap,
   Award,
@@ -207,7 +208,7 @@ export function FounderCeoSpotlight() {
               </p>
             </div>
 
-            {/* Action Buttons: View Profile + Personal Website + WhatsApp */}
+            {/* Action Buttons: View Profile + Personal Website + Signal */}
             <div className="pt-6 border-t border-border/60 flex flex-wrap items-center gap-3">
               <Button
                 asChild
@@ -239,16 +240,30 @@ export function FounderCeoSpotlight() {
               <Button
                 asChild
                 variant="ghost"
-                className="rounded-xl text-emerald-600 dark:text-emerald-400 hover:bg-emerald-500/10 text-xs sm:text-sm font-semibold cursor-pointer h-11 px-4"
+                className="rounded-xl text-cyan-600 dark:text-cyan-400 hover:bg-cyan-500/10 text-xs sm:text-sm font-semibold cursor-pointer h-11 px-4"
               >
                 <a
-                  href={`https://wa.me/8801518961899?text=${encodeURIComponent(founder.whatsappMessage)}`}
+                  href="https://signal.me/#p/+8801518961899"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2"
                 >
-                  <MessageCircle className="h-4 w-4" />
-                  <span>{isEnglish ? "WhatsApp Consultation" : "হোয়াটসঅ্যাপ পরামর্শ"}</span>
+                  <Shield className="h-4 w-4" />
+                  <span>{isEnglish ? "Signal Consultation" : "সিগন্যালে পরামর্শ"}</span>
+                </a>
+              </Button>
+
+              <Button
+                asChild
+                variant="ghost"
+                className="rounded-xl text-muted-foreground hover:text-cyan-500 hover:bg-cyan-500/10 text-xs font-semibold cursor-pointer h-11 px-3"
+              >
+                <a
+                  href="mailto:turjoy144@gmail.com"
+                  className="inline-flex items-center gap-1.5"
+                >
+                  <Mail className="h-4 w-4" />
+                  <span>turjoy144@gmail.com</span>
                 </a>
               </Button>
             </div>

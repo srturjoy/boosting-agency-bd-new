@@ -285,8 +285,8 @@
   },
   {
     "id": "web-app-development",
-    "name_en": "Web App Development",
-    "name_bn": "ওয়েব অ্যাপ ডেভেলপমেন্ট",
+    "name_en": "Web App & Software Development",
+    "name_bn": "ওয়েব অ্যাপ ও সফটওয়্যার ডেভেলপমেন্ট",
     "category": "Web App & Software Engineering",
     "description_en": "Custom full-stack web applications, SaaS platforms, client portals, and internal dashboards built with Next.js, React, and scalable cloud APIs.",
     "description_bn": "Next.js, React ও আধুনিক ক্লাউড API দিয়ে দ্রুতগতির কাস্টম ওয়েব অ্যাপ্লিকেশন, SaaS প্ল্যাটফর্ম, ক্লায়েন্ট পোর্টাল ও বিজনেস ড্যাশবোর্ড ডেভেলপমেন্ট।",
@@ -304,30 +304,30 @@
   },
   {
     "id": "business-workflow-automation",
-    "name_en": "Business & Workflow Automation",
-    "name_bn": "বিজনেস ও ওয়ার্কফ্লো অটোমেশন",
+    "name_en": "Business Process Automation",
+    "name_bn": "বিজনেস প্রসেস অটোমেশন",
     "category": "Automation & Integrations",
-    "description_en": "Connect CRM, ad leads, WhatsApp alerts, Google Sheets, order pipelines, and invoicing into automated workflows using n8n, Make, Zapier, and custom webhooks.",
-    "description_bn": "CRM, অ্যাড লিড, হোয়াটসঅ্যাপ নোটিফিকেশন, গুগল শিট ও অর্ডার পাইপলাইন সংযুক্ত করে সম্পূর্ণ বিজনেস ওয়ার্কফ্লো অটোমেশন।",
+    "description_en": "Connect CRM, ad leads, Signal/WhatsApp alerts, Google Sheets, order pipelines, and invoicing into automated workflows using n8n, Make, Zapier, and custom webhooks.",
+    "description_bn": "CRM, অ্যাড লিড, Signal/হোয়াটসঅ্যাপ নোটিফিকেশন, গুগল শিট ও অর্ডার পাইপলাইন সংযুক্ত করে সম্পূর্ণ বিজনেস প্রসেস অটোমেশন।",
     "starting_price": "Custom quote based on workflow complexity",
     "currency": "BDT",
     "deliverables": [
       "n8n, Make & Zapier multi-step automation pipelines",
-      "Instant ad-lead to CRM & WhatsApp notification sync",
+      "Instant ad-lead to CRM & Signal/WhatsApp notification sync",
       "Automated order processing & reporting dashboards"
     ],
     "prerequisites": "Active CRM/Sheet/Messaging tool access",
-    "keywords": ["automation", "workflow automation", "n8n", "make", "zapier", "crm sync", "অটোমেশন", "ওয়ার্কফ্লো"],
+    "keywords": ["automation", "business process automation", "workflow automation", "n8n", "make", "zapier", "crm sync", "অটোমেশন", "ওয়ার্কফ্লো"],
     "banglish_aliases": ["workflow automate", "crm automation", "lead sync", "auto message"],
     "official_url": "https://boostingagencyofficial.site/services#automation"
   },
   {
     "id": "ai-agent-development",
-    "name_en": "AI Agent Development",
-    "name_bn": "এআই এজেন্ট ডেভেলপমেন্ট",
+    "name_en": "AI Agent Build",
+    "name_bn": "এআই এজেন্ট বিল্ড",
     "category": "AI Agents & Conversational AI",
-    "description_en": "Autonomous 24/7 AI sales and customer support agents trained on your business catalog and SOPs, supporting Bangla, English, and Banglish across Messenger, WhatsApp, and Web.",
-    "description_bn": "আপনার প্রোডাক্ট ক্যাটালগ ও নির্দেশিকা অনুযায়ী প্রশিক্ষিত ২৪/৭ স্বয়ংক্রিয় AI সেলস ও সাপোর্ট এজেন্ট (বাংলা, ইংরেজি ও বাংলিশ)।",
+    "description_en": "Autonomous AI sales and customer support agents trained on your business catalog and SOPs, supporting Bangla, English, and Banglish across Messenger, WhatsApp, and Web.",
+    "description_bn": "আপনার প্রোডাক্ট ক্যাটালগ ও নির্দেশিকা অনুযায়ী প্রশিক্ষিত স্বয়ংক্রিয় AI সেলস ও সাপোর্ট এজেন্ট (বাংলা, ইংরেজি ও বাংলিশ)।",
     "starting_price": "Custom setup + optional monthly maintenance",
     "currency": "BDT",
     "deliverables": [
@@ -336,17 +336,17 @@
       "Automated lead qualification, booking & order capture"
     ],
     "prerequisites": "Product catalog, FAQ & pricing guidelines",
-    "keywords": ["ai agent", "ai chatbot", "autonomous agent", "sales agent", "rag bot", "এআই এজেন্ট", "চ্যাটবট"],
+    "keywords": ["ai agent", "ai agent build", "ai chatbot", "autonomous agent", "sales agent", "rag bot", "এআই এজেন্ট", "চ্যাটবট"],
     "banglish_aliases": ["ai agent banano", "smart chatbot", "banglish bot", "auto reply ai"],
     "official_url": "https://boostingagencyofficial.site/services#ai-agent"
   },
   {
     "id": "ecommerce-advertising",
-    "name_en": "E-commerce Advertising",
-    "name_bn": "ই-কমার্স অ্যাডভার্টাইজিং",
+    "name_en": "E-commerce Ads Scaling",
+    "name_bn": "ই-কমার্স অ্যাডস স্কেলিং",
     "category": "E-commerce Performance Marketing",
     "description_en": "Scale online store orders profitably with Meta Advantage+ Shopping, Dynamic Product Catalog Ads (DPA), Google Shopping, and abandoned-cart retargeting funnels.",
-    "description_bn": "Advantage+ শপিং, ডাইনামিক প্রোডাক্ট ক্যাটালগ (DPA), গুগল শপিং ও রিটার্গেটিং ফানেলের মাধ্যমে ই-কমার্স স্টোরের বিক্রি ও ROAS বৃদ্ধি।",
+    "description_bn": "Advantage+ শপিং, ডাইনামিক প্রোডাক্ট ক্যাটালগ (DPA), গুগল শপিং ও রিটার্গেটিং ফানেলের মাধ্যমে ই-কমার্স স্টোরের বিক্রি ও ROAS স্কেলিং।",
     "starting_price": "৳145 / USD full managed or monthly retainer",
     "currency": "BDT",
     "deliverables": [
@@ -355,7 +355,7 @@
       "Creative testing & daily ROAS/CPA optimization"
     ],
     "prerequisites": "Active online store, product catalog & Pixel/CAPI access",
-    "keywords": ["ecom ads", "ecommerce advertising", "advantage plus", "catalog ads", "roas", "ই-কমার্স বিজ্ঞাপন"],
+    "keywords": ["ecom ads", "ecommerce ads scaling", "ecommerce advertising", "advantage plus", "catalog ads", "roas", "ই-কমার্স বিজ্ঞাপন"],
     "banglish_aliases": ["ecommerce boost", "online store ads", "website purchase ads", "sales ads"],
     "official_url": "https://boostingagencyofficial.site/services#ecom-ads"
   }

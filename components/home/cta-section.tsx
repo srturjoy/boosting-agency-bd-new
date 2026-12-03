@@ -3,7 +3,7 @@
 import Link from "next/link"
 import { motion } from "framer-motion"
 import { Button } from "@/components/ui/button"
-import { ArrowRight, Phone, MessageSquare } from "lucide-react"
+import { ArrowRight, Phone, Shield, Mail } from "lucide-react"
 import { useLanguage } from "@/lib/language-context"
 import { ScrollReveal, fadeInUp, staggerContainer } from "@/components/ui/motion"
 
@@ -74,16 +74,21 @@ export function CTASection() {
           
           <motion.div 
             variants={fadeInUp}
-            className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-6 text-white font-medium"
+            className="mt-10 flex flex-wrap items-center justify-center gap-4 sm:gap-6 text-white font-medium text-sm sm:text-base"
           >
+            <a href="https://signal.me/#p/+8801518961899" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 hover:text-cyan-200 hover:scale-105 transition-all duration-300">
+              <Shield className="h-5 w-5" />
+              Signal: +880 1518 961899
+            </a>
+            <span className="hidden sm:block text-white/60">|</span>
+            <a href="mailto:turjoy144@gmail.com" className="flex items-center gap-2 hover:text-cyan-200 hover:scale-105 transition-all duration-300">
+              <Mail className="h-5 w-5" />
+              turjoy144@gmail.com
+            </a>
+            <span className="hidden sm:block text-white/60">|</span>
             <a href="tel:+8801518961899" className="flex items-center gap-2 hover:text-cyan-200 hover:scale-105 transition-all duration-300">
               <Phone className="h-5 w-5" />
               +880 1518 961899
-            </a>
-            <span className="hidden sm:block text-white/60">|</span>
-            <a href="https://wa.me/8801518961899" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 hover:text-cyan-200 hover:scale-105 transition-all duration-300">
-              <MessageSquare className="h-5 w-5" />
-              WhatsApp: +880 1518 961899
             </a>
           </motion.div>
         </motion.div>

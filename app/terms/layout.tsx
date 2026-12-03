@@ -2,7 +2,7 @@ import type { Metadata } from "next"
 import React from "react"
 
 export const metadata: Metadata = {
-  title: "Terms & Conditions, Billing, Refund & Privacy Policies | Boosting Agency BD",
+  title: "Terms & Conditions, Billing, Refund & Privacy Policies",
   description:
     "Read the official Terms & Conditions, Payment & Billing Policy, Refund Policy, and Privacy & Data Protection standards of Boosting Agency BD.",
   alternates: {
@@ -17,11 +17,11 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "https://boostingagencyofficial.site/logo.webp",
-        width: 512,
-        height: 512,
-        alt: "Boosting Agency BD Official Logo",
-        type: "image/webp",
+        url: "https://boostingagencyofficial.site/og-image.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Boosting Agency BD — Terms & Conditions",
+        type: "image/jpeg",
       },
     ],
   },
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     title: "Terms & Conditions, Billing, Refund & Privacy Policies | Boosting Agency BD",
     description:
       "Official service terms, payment rules, refund policies, and data protection standards of Boosting Agency BD.",
-    images: ["https://boostingagencyofficial.site/logo.webp"],
+    images: ["https://boostingagencyofficial.site/og-image.jpg"],
   },
 }
 

@@ -26,7 +26,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   if (!post) {
     return {
-      title: "Article Not Found | Boosting Agency BD",
+      title: "Article Not Found",
       description: "The requested digital marketing blog article could not be found.",
     }
   }
@@ -34,7 +34,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const canonicalUrl = `https://boostingagencyofficial.site/blog/${post.slug}`
 
   return {
-    title: `${post.title} | Boosting Agency BD`,
+    title: post.title,
     description: post.metaDescription,
     keywords: post.targetKeywords,
     authors: [{ name: post.author }],
@@ -87,9 +87,9 @@ export default async function BlogPostPage({ params }: Props) {
     "datePublished": post.isoDate,
     "dateModified": post.isoDate,
     "author": {
-      "@type": "Organization",
-      "name": "Boosting Agency BD",
-      "url": "https://boostingagencyofficial.site",
+      "@type": post.author.includes("Team") ? "Organization" : "Person",
+      "name": post.author,
+      "url": post.author.includes("Turjoy") ? "https://turjoy.boostingagencyofficial.site/" : "https://boostingagencyofficial.site",
     },
     "publisher": {
       "@type": "Organization",

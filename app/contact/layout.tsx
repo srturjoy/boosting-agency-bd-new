@@ -2,9 +2,9 @@ import type { Metadata } from "next"
 import React from "react"
 
 export const metadata: Metadata = {
-  title: "Contact Us & Book a Free Consultation | Boosting Agency BD",
+  title: "Contact Us & Book a Free Consultation",
   description:
-    "Contact Boosting Agency BD in Mirpur, Dhaka-1216, Bangladesh via Phone/WhatsApp (+880 1518 961899), Signal, or Email (contact@boostingagencyofficial.site) for digital marketing, web apps, and AI automation.",
+    "Contact Boosting Agency BD in Mirpur, Dhaka-1216, Bangladesh via Signal (+880 1518 961899), email (turjoy144@gmail.com), or phone. Reply within 24 hours; Signal is usually faster.",
   robots: {
     index: true,
     follow: true,
@@ -26,17 +26,17 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Contact Us & Book a Free Consultation | Boosting Agency BD",
     description:
-      "Get in touch with Boosting Agency BD via WhatsApp (+880 1518 961899), Signal, Email (contact@boostingagencyofficial.site), phone, or our online inquiry form.",
+      "Get in touch with Boosting Agency BD via Signal (+880 1518 961899), email (turjoy144@gmail.com), phone, or our online inquiry form. Sat–Thu 9 AM–6 PM (GMT+6).",
     url: "https://boostingagencyofficial.site/contact",
     siteName: "Boosting Agency BD",
     type: "website",
     images: [
       {
-        url: "https://boostingagencyofficial.site/hero/hero-slide-1.webp",
-        width: 1080,
-        height: 1080,
+        url: "https://boostingagencyofficial.site/og-image.jpg",
+        width: 1200,
+        height: 630,
         alt: "Contact Boosting Agency BD — Dhaka, Bangladesh",
-        type: "image/webp",
+        type: "image/jpeg",
       },
     ],
   },
@@ -44,8 +44,8 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Contact Us & Book a Free Consultation | Boosting Agency BD",
     description:
-      "Get in touch with Boosting Agency BD via WhatsApp (+880 1518 961899), Signal, Email, phone, or our online inquiry form.",
-    images: ["https://boostingagencyofficial.site/hero/hero-slide-1.webp"],
+      "Get in touch with Boosting Agency BD via Signal (+880 1518 961899), email (turjoy144@gmail.com), or phone.",
+    images: ["https://boostingagencyofficial.site/og-image.jpg"],
   },
 }
 
@@ -58,7 +58,7 @@ const contactPageSchema = {
       url: "https://boostingagencyofficial.site/contact",
       name: "Contact Us & Book a Free Consultation | Boosting Agency BD",
       description:
-        "Contact Boosting Agency BD in Mirpur, Dhaka-1216, Bangladesh. Call or message on WhatsApp at +880 1518 961899 for Facebook Ads, Google Ads, SEO, and Web Development consultations.",
+        "Contact Boosting Agency BD in Mirpur, Dhaka-1216, Bangladesh via Signal (+880 1518 961899) or email (turjoy144@gmail.com) for Meta Ads, Google Ads, SEO, web development, and AI automation consultations.",
       isPartOf: {
         "@id": "https://boostingagencyofficial.site/#website",
       },

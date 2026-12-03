@@ -2,7 +2,7 @@ import type { Metadata } from "next"
 import React from "react"
 
 export const metadata: Metadata = {
-  title: "Digital Marketing Blog, Meta Ads & SEO Guides | Boosting Agency BD",
+  title: "Digital Marketing Blog, Meta Ads & SEO Guides",
   description:
     "Read practical digital marketing guides, Facebook & Instagram Ads strategies, Conversion API tutorials, and SEO insights from Boosting Agency BD.",
   robots: {
@@ -32,11 +32,11 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "https://boostingagencyofficial.site/hero/hero-slide-1.webp",
-        width: 1080,
-        height: 1080,
+        url: "https://boostingagencyofficial.site/og-image.jpg",
+        width: 1200,
+        height: 630,
         alt: "Digital Marketing Blog & Guides — Boosting Agency BD",
-        type: "image/webp",
+        type: "image/jpeg",
       },
     ],
   },
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
     title: "Digital Marketing Blog, Meta Ads & SEO Guides | Boosting Agency BD",
     description:
       "Read practical digital marketing guides, Facebook & Instagram Ads strategies, Conversion API tutorials, and SEO insights from Boosting Agency BD.",
-    images: ["https://boostingagencyofficial.site/hero/hero-slide-1.webp"],
+    images: ["https://boostingagencyofficial.site/og-image.jpg"],
   },
 }
 

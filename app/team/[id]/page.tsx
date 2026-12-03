@@ -15,14 +15,14 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
   const { id } = await params
   const member = getTeamMember(id)
   if (!member) {
-    return { title: "Team Member Not Found | Boosting Agency BD" }
+    return { title: "Team Member Not Found" }
   }
 
   const isFounder = member.id === "siddiqur-rahman-turjoy"
 
   const title = isFounder 
-    ? "Siddiqur Rahman Turjoy | Founder & CEO, Boosting Agency BD"
-    : `${member.name} — ${member.role} | Boosting Agency BD`
+    ? "Siddiqur Rahman Turjoy — Founder & CEO"
+    : `${member.name} — ${member.role}`
 
   const description = isFounder
     ? "Official professional profile of Siddiqur Rahman Turjoy, Founder & CEO of Boosting Agency BD. Full-stack digital growth strategist, performance marketing consultant, and AI automation specialist based in Bangladesh."

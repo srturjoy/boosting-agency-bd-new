@@ -187,16 +187,16 @@ export const termsAndConditionsData: TermSection[] = [
     summary_en: "These Terms are governed by the laws of the People's Republic of Bangladesh. Disputes are resolved amicably through mutual consultation or in Dhaka courts.",
     summary_bn: "এই সকল শর্তাবলী গণপ্রজাতন্ত্রী বাংলাদেশের প্রচলিত আইনের অধীনে পরিচালিত। যে কোনো বিরোধ পারস্পরিক সমঝোতা বা ঢাকার আদালতের মাধ্যমে নিষ্পত্তি হবে।",
     points_en: [
-      "Termination Notice: Either party may terminate a monthly ongoing retainer by providing a 7-day written notice via official WhatsApp.",
+      "Termination Notice: Either party may terminate a monthly ongoing service by providing written notice via Signal (+880 1518 961899) or email (turjoy144@gmail.com).",
       "Jurisdiction: These terms and policies are construed under the laws of Bangladesh. Any unresolved disputes fall under the jurisdiction of competent courts in Dhaka, Bangladesh.",
-      "Official Grievance Contact: For any billing, privacy, or policy inquiries, please contact Boosting Agency BD directly via WhatsApp (+880 1518 961899) or Hotline (+880 1518 961899).",
-      "Physical Office: Mirpur, Dhaka-1216, Bangladesh."
+      "Official Grievance Contact: For any billing, privacy, or policy inquiries, please contact Boosting Agency BD via Signal (+880 1518 961899), email (turjoy144@gmail.com), or phone (+880 1518 961899).",
+      "Physical Office: Mirpur, Dhaka-1216, Bangladesh (Sat – Thu, 9:00 AM – 6:00 PM; Friday: Closed, Asia/Dhaka GMT+6)."
     ],
     points_bn: [
-      "চুক্তি বাতিল নোটিশ: মাসিক রিটেইনার সার্ভিসের ক্ষেত্রে যে কোনো পক্ষ অফিশিয়াল হোয়াটসঅ্যাপে ৭ দিনের লিখিত নোটিশ দিয়ে সেবা সমাপ্ত করতে পারেন।",
+      "চুক্তি সমাপ্তি নোটিশ: মাসিক সার্ভিসের ক্ষেত্রে যে কোনো পক্ষ অফিশিয়াল সিগন্যাল (+৮৮০ ১৫১৮ ৯৬১৮৯৯) বা ইমেইল (turjoy144@gmail.com)-এ লিখিতভাবে জানিয়ে সেবা বন্ধ করতে পারবেন।",
       "আইনি এখতিয়ার: এই শর্তাবলী বাংলাদেশের প্রচলিত আইন অনুযায়ী ব্যাখ্যা করা হবে এবং যে কোনো আইনি বিষয়ের সমাধান ঢাকা আদালতের আওতাধীন থাকবে।",
-      "অফিশিয়াল যোগাযোগের ঠিকানা: পলিসি বা বিলিং সংক্রান্ত যে কোনো তথ্যের জন্য বুস্টিং এজেন্সি বিডি-র অফিশিয়াল হোয়াটসঅ্যাপ (+৮৮০ ১৫১৮ ৯৬১৮৯৯) বা হটলাইনে যোগাযোগ করুন।",
-      "অফিসের ঠিকানা: মিরপুর, ঢাকা-১২১৬, বাংলাদেশ।"
+      "অফিশিয়াল যোগাযোগের ঠিকানা: পলিসি বা বিলিং সংক্রান্ত যে কোনো তথ্যের জন্য বুস্টিং এজেন্সি বিডি-র অফিশিয়াল সিগন্যাল (+৮৮০ ১৫১৮ ৯৬১৮৯৯), ইমেইল (turjoy144@gmail.com) বা ফোনে যোগাযোগ করুন।",
+      "অফিসের ঠিকানা: মিরপুর, ঢাকা-১২১৬, বাংলাদেশ (শনি–বৃহস্পতি সকাল ৯:০০–সন্ধ্যা ৬:০০; শুক্রবার বন্ধ, Asia/Dhaka GMT+6)।"
     ]
   }
 ]

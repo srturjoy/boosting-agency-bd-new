@@ -9,7 +9,7 @@ import { FounderCeoSpotlight } from "@/components/about/founder-ceo-spotlight"
 import { LeadershipNetworkContainer } from "@/components/about/leadership-network"
 
 export const metadata = {
-  title: "Meet Our Team & Growth Experts | Boosting Agency BD",
+  title: "Meet Our Team & Growth Experts",
   description: "Meet the executive leadership and performance marketing specialists driving scalable business growth at Boosting Agency BD: Siddiqur Rahman Turjoy, Joynal Abedin (Joy), Mohidul Islam Sojib, Abir Islam Joy, and Azom.",
   keywords: [
     "Boosting Agency BD team",

@@ -145,25 +145,36 @@ function DistantParticleNetwork() {
   )
 }
 
-// Typewriter Animation Component
+// Typewriter Animation Component — renders full headline in SSR HTML without trailing pipe
 function TypewriterText({ words }: { words: string[] }) {
   const [currentWordIndex, setCurrentWordIndex] = useState(0)
-  const [currentText, setCurrentText] = useState("")
+  const [currentText, setCurrentText] = useState(words[0] || "Data-Driven Digital Marketing")
   const [isDeleting, setIsDeleting] = useState(false)
-  
+
   useEffect(() => {
+    setCurrentWordIndex(0)
+    setCurrentText(words[0] || "Data-Driven Digital Marketing")
+    setIsDeleting(false)
+  }, [words])
+
+  useEffect(() => {
+    if (
+      typeof window !== "undefined" &&
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches
+    ) {
+      return
+    }
+
     const currentWord = words[currentWordIndex]
     const typingSpeed = isDeleting ? 50 : 100
-    const pauseTime = 2000
+    const pauseTime = 2200
 
     if (!isDeleting && currentText === currentWord) {
-      // Pause before deleting
       const timeout = setTimeout(() => setIsDeleting(true), pauseTime)
       return () => clearTimeout(timeout)
     }
 
     if (isDeleting && currentText === "") {
-      // Move to next word
       setIsDeleting(false)
       setCurrentWordIndex((prev) => (prev + 1) % words.length)
       return
@@ -181,10 +192,9 @@ function TypewriterText({ words }: { words: string[] }) {
   }, [currentText, isDeleting, currentWordIndex, words])
 
   return (
-    <span 
+    <span
       className="relative"
       style={{
-        // Prevent blurry text during animations
         WebkitFontSmoothing: "antialiased",
         MozOsxFontSmoothing: "grayscale",
         textRendering: "optimizeLegibility",
@@ -193,7 +203,10 @@ function TypewriterText({ words }: { words: string[] }) {
       }}
     >
       {currentText}
-      <span className="animate-pulse">|</span>
+      <span
+        aria-hidden="true"
+        className="inline-block w-[3px] h-[0.85em] align-middle ml-1.5 bg-current animate-pulse"
+      />
     </span>
   )
 }
@@ -385,8 +398,8 @@ export function HeroSection() {
                 <TypewriterText 
                   words={
                     isEnglish 
-                      ? ["Data-Driven Marketing", "SEO Optimization", "Paid Ads", "Social Media", "AI Automation"]
-                      : ["ডেটা-চালিত মার্কেটিং", "এসইও অপটিমাইজেশন", "পেইড বিজ্ঞাপন", "সোশ্যাল মিডিয়া", "এআই অটোমেশন"]
+                      ? ["Data-Driven Digital Marketing", "SEO Optimization", "Paid Ads", "Social Media", "AI Automation"]
+                      : ["ডেটা-চালিত ডিজিটাল মার্কেটিং", "এসইও অপটিমাইজেশন", "পেইড বিজ্ঞাপন", "সোশ্যাল মিডিয়া", "এআই অটোমেশন"]
                   } 
                 />
                 <span 
@@ -431,7 +444,7 @@ export function HeroSection() {
             
             {/* Stats with Premium Glassmorphism - Responsive */}
             <div 
-              className="mt-10 grid grid-cols-2 sm:grid-cols-4 gap-4 sm:gap-5 p-4 sm:p-6 -ml-1 sm:-ml-4 rounded-2xl sm:rounded-3xl relative overflow-hidden glass-card-3d card-3d"
+              className="mt-10 grid grid-cols-2 sm:grid-cols-5 gap-4 sm:gap-4 p-4 sm:p-6 -ml-1 sm:-ml-4 rounded-2xl sm:rounded-3xl relative overflow-hidden glass-card-3d card-3d"
               style={{
                 transform: `translate(${mousePosition.x * 2}px, ${mousePosition.y * 2}px)`,
                 transition: "transform 0.4s ease-out",
@@ -445,15 +458,19 @@ export function HeroSection() {
                 <AnimatedCounter value="5,000+" />
                 <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-200 font-medium">{t("campaignsDelivered")}</p>
               </div>
-              <div className="text-center relative sm:border-l sm:border-slate-200/70 dark:sm:border-slate-700/70 sm:pl-4">
+              <div className="text-center relative sm:border-l sm:border-slate-200/70 dark:sm:border-slate-700/70 sm:pl-3">
                 <AnimatedCounter value="1,000+" />
                 <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-200 font-medium">{t("happyClients")}</p>
               </div>
-              <div className="text-center relative sm:border-l sm:border-slate-200/70 dark:sm:border-slate-700/70 sm:pl-4">
+              <div className="text-center relative sm:border-l sm:border-slate-200/70 dark:sm:border-slate-700/70 sm:pl-3">
                 <AnimatedCounter value="$5M+" />
                 <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-200 font-medium">{t("adSpendManaged")}</p>
               </div>
-              <div className="text-center relative sm:border-l sm:border-slate-200/70 dark:sm:border-slate-700/70 sm:pl-4">
+              <div className="text-center relative sm:border-l sm:border-slate-200/70 dark:sm:border-slate-700/70 sm:pl-3">
+                <AnimatedCounter value="98%" />
+                <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-200 font-medium">{t("clientRetention")}</p>
+              </div>
+              <div className="col-span-2 sm:col-span-1 text-center relative sm:border-l sm:border-slate-200/70 dark:sm:border-slate-700/70 sm:pl-3">
                 <AnimatedCounter value="1B+" />
                 <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-200 font-medium">{t("adReach")}</p>
               </div>

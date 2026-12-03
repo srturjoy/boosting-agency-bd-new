@@ -11,10 +11,10 @@ export default function PortfolioPage() {
   const isEnglish = language === "en"
 
   const stats = [
-    { value: "49+", label: isEnglish ? "Verified Client Pages" : "যাচাইকৃত ক্লায়েন্ট পেজ" },
+    { value: "49", label: isEnglish ? "Verified Client Pages" : "যাচাইকৃত ক্লায়েন্ট পেজ" },
     { value: "5+", label: isEnglish ? "Core Business Sectors" : "প্রধান শিল্প খাত" },
     { value: "100%", label: isEnglish ? "Official Verified Links" : "অফিশিয়াল ভেরিফাইড লিংক" },
-    { value: "24/7", label: isEnglish ? "Strategic Ad Support" : "কৌশলগত অ্যাড সাপোর্ট" },
+    { value: "<24h", label: isEnglish ? "Response Time (Signal Faster)" : "উত্তরের সময় (Signal-এ দ্রুত)" },
   ]
 
   return (
