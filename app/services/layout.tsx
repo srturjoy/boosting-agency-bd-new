@@ -2,9 +2,9 @@ import type { Metadata } from "next"
 import React from "react"
 
 export const metadata: Metadata = {
-  title: "Digital Marketing, Meta Ads, Google Ads, SEO & Web Design Services | Boosting Agency BD",
+  title: "Digital Marketing, Meta Ads, Google Ads, Web App, AI Agent & Analytics Services | Boosting Agency BD",
   description:
-    "Explore Boosting Agency BD's digital marketing services in Bangladesh: Facebook & Instagram Ads, Google Ads, Technical & Local SEO, Web Design & Development, Branding, Content Production, and AI Automation.",
+    "Explore Boosting Agency BD's 14 digital marketing and technology services in Bangladesh: Meta Ads, Google Ads, SEO, Web Design, Web App Development, Workflow Automation, AI Agent Development, Lead Generation, E-commerce Ads, and Conversion Analytics.",
   keywords: [
     "Digital Marketing Services Bangladesh",
     "Facebook Boosting Service BD",
@@ -12,8 +12,10 @@ export const metadata: Metadata = {
     "Instagram Ads Agency Bangladesh",
     "Google Ads Management Bangladesh",
     "SEO Services Bangladesh",
-    "Web Design and Development Dhaka",
-    "AI Automation Services Bangladesh",
+    "Web Design and Web App Development Dhaka",
+    "Workflow Automation & AI Agent Services Bangladesh",
+    "Lead Generation & E-commerce Ads BD",
+    "GA4 & Meta CAPI Analytics Bangladesh",
     "Branding Agency Dhaka",
     "Boosting Agency BD Services",
     "ডিজিটাল মার্কেটিং সার্ভিস বাংলাদেশ",
@@ -113,8 +115,8 @@ const servicesPageSchema = {
     {
       "@type": "ItemList",
       "@id": "https://boostingagencyofficial.site/services#servicelist",
-      name: "Boosting Agency BD Digital Marketing Services",
-      numberOfItems: 8,
+      name: "Boosting Agency BD Digital Marketing & Technology Services",
+      numberOfItems: 14,
       itemListElement: [
         {
           "@type": "ListItem",
@@ -242,6 +244,102 @@ const servicesPageSchema = {
             areaServed: ["BD", "Worldwide"],
             description:
               "Automated Messenger and WhatsApp customer support chatbots, CRM integration, and workflow automation.",
+          },
+        },
+        {
+          "@type": "ListItem",
+          position: 9,
+          item: {
+            "@type": "Service",
+            "@id": "https://boostingagencyofficial.site/services#web-app",
+            name: "Web App Development",
+            serviceType: "Custom SaaS, Dashboards & Full-Stack Web Applications",
+            url: "https://boostingagencyofficial.site/services#web-app",
+            image: "https://boostingagencyofficial.site/images/services/web-app.webp",
+            provider: { "@id": "https://boostingagencyofficial.site/#organization" },
+            areaServed: ["BD", "Worldwide"],
+            description:
+              "Custom Next.js and React web applications, SaaS platforms, client portals, and interactive business dashboards.",
+          },
+        },
+        {
+          "@type": "ListItem",
+          position: 10,
+          item: {
+            "@type": "Service",
+            "@id": "https://boostingagencyofficial.site/services#automation",
+            name: "Business & Workflow Automation",
+            serviceType: "CRM Sync, n8n/Make Pipelines & Order Automation",
+            url: "https://boostingagencyofficial.site/services#automation",
+            image: "https://boostingagencyofficial.site/images/services/automation.webp",
+            provider: { "@id": "https://boostingagencyofficial.site/#organization" },
+            areaServed: ["BD", "Worldwide"],
+            description:
+              "End-to-end workflow automation connecting CRM, ad leads, WhatsApp notifications, Google Sheets, and order invoicing.",
+          },
+        },
+        {
+          "@type": "ListItem",
+          position: 11,
+          item: {
+            "@type": "Service",
+            "@id": "https://boostingagencyofficial.site/services#ai-agent",
+            name: "AI Agent Development",
+            serviceType: "Autonomous 24/7 AI Sales & Support Agents",
+            url: "https://boostingagencyofficial.site/services#ai-agent",
+            image: "https://boostingagencyofficial.site/images/services/ai-agent.webp",
+            provider: { "@id": "https://boostingagencyofficial.site/#organization" },
+            areaServed: ["BD", "Worldwide"],
+            description:
+              "Intelligent AI sales and support agents fluent in English, Bangla, and Banglish for Messenger, WhatsApp, and Web.",
+          },
+        },
+        {
+          "@type": "ListItem",
+          position: 12,
+          item: {
+            "@type": "Service",
+            "@id": "https://boostingagencyofficial.site/services#lead-gen",
+            name: "Lead Generation Campaigns",
+            serviceType: "B2B & B2C Lead Funnels & Instant Forms",
+            url: "https://boostingagencyofficial.site/services#lead-gen",
+            image: "https://boostingagencyofficial.site/images/services/lead-gen.webp",
+            provider: { "@id": "https://boostingagencyofficial.site/#organization" },
+            areaServed: ["BD", "Worldwide"],
+            description:
+              "High-intent lead generation campaigns via Meta Instant Forms, Google Search Ads, and conversion-focused landing pages.",
+          },
+        },
+        {
+          "@type": "ListItem",
+          position: 13,
+          item: {
+            "@type": "Service",
+            "@id": "https://boostingagencyofficial.site/services#ecom-ads",
+            name: "E-commerce Advertising",
+            serviceType: "Advantage+ Shopping & Dynamic Product Catalog Ads",
+            url: "https://boostingagencyofficial.site/services#ecom-ads",
+            image: "https://boostingagencyofficial.site/images/services/ecom-ads.webp",
+            provider: { "@id": "https://boostingagencyofficial.site/#organization" },
+            areaServed: ["BD", "Worldwide"],
+            description:
+              "ROAS-focused e-commerce scaling using Advantage+ Shopping, Dynamic Catalog Ads, and multi-stage retargeting funnels.",
+          },
+        },
+        {
+          "@type": "ListItem",
+          position: 14,
+          item: {
+            "@type": "Service",
+            "@id": "https://boostingagencyofficial.site/services#analytics",
+            name: "Analytics & Conversion Tracking",
+            serviceType: "Server-Side Meta CAPI, GA4 & GTM Attribution",
+            url: "https://boostingagencyofficial.site/services#analytics",
+            image: "https://boostingagencyofficial.site/images/services/analytics.webp",
+            provider: { "@id": "https://boostingagencyofficial.site/#organization" },
+            areaServed: ["BD", "Worldwide"],
+            description:
+              "Server-Side Meta CAPI, Google Analytics 4 (GA4), Google Tag Manager, event deduplication, and Looker Studio KPI dashboards.",
           },
         },
       ],

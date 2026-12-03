@@ -233,6 +233,7 @@ export default async function TeamMemberPage({ params }: { params: Promise<{ id:
             "@type": "EducationalOccupationalCredential",
             "name": "Meta Blueprint Certification",
             "credentialCategory": "certification",
+            "url": "https://www.facebook.com/business/learn/certification",
             "recognizedBy": {
               "@type": "Organization",
               "name": "Meta"
@@ -242,6 +243,7 @@ export default async function TeamMemberPage({ params }: { params: Promise<{ id:
             "@type": "EducationalOccupationalCredential",
             "name": "Google Ads Certification",
             "credentialCategory": "certification",
+            "url": "https://skillshop.credential.net/",
             "recognizedBy": {
               "@type": "Organization",
               "name": "Google"
@@ -251,6 +253,7 @@ export default async function TeamMemberPage({ params }: { params: Promise<{ id:
             "@type": "EducationalOccupationalCredential",
             "name": "Google Data Analytics Professional Certificate",
             "credentialCategory": "certification",
+            "url": "https://www.coursera.org/professional-certificates/google-data-analytics",
             "recognizedBy": {
               "@type": "Organization",
               "name": "Google"
@@ -260,6 +263,7 @@ export default async function TeamMemberPage({ params }: { params: Promise<{ id:
             "@type": "EducationalOccupationalCredential",
             "name": "HubSpot Marketing Software Certification",
             "credentialCategory": "certification",
+            "url": "https://academy.hubspot.com/courses/hubspot-marketing-software",
             "recognizedBy": {
               "@type": "Organization",
               "name": "HubSpot Academy"
@@ -269,6 +273,7 @@ export default async function TeamMemberPage({ params }: { params: Promise<{ id:
             "@type": "EducationalOccupationalCredential",
             "name": "Ethical Hacking Certification",
             "credentialCategory": "certification",
+            "url": "https://www.creativeitinstitute.com/courses/cyber-security",
             "recognizedBy": {
               "@type": "Organization",
               "name": "Creative IT Institute"

@@ -198,64 +198,86 @@ function TypewriterText({ words }: { words: string[] }) {
   )
 }
 
-// Animated Counter Component
+// Animated Counter Component — keeps real number in SSR HTML (never outputs 0)
 function AnimatedCounter({ value, suffix = "" }: { value: string; suffix?: string }) {
-  const [displayValue, setDisplayValue] = useState("0")
-  const [isVisible, setIsVisible] = useState(false)
+  const [displayValue, setDisplayValue] = useState(value)
+  const hasAnimatedRef = useRef(false)
   const ref = useRef<HTMLParagraphElement>(null)
 
   useEffect(() => {
+    setDisplayValue(value)
+  }, [value])
+
+  useEffect(() => {
+    if (
+      typeof window === "undefined" ||
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches
+    ) {
+      return
+    }
+
+    const match = value.match(/^([^0-9]*)([\d,.]+)(.*)$/)
+    if (!match) return
+
+    const [, prefix, rawNum, trailing] = match
+    const hasComma = rawNum.includes(",")
+    const numericValue = parseFloat(rawNum.replace(/,/g, ""))
+    if (Number.isNaN(numericValue) || numericValue <= 0) return
+
+    const useDecimalDuringAnim = numericValue < 10 && numericValue % 1 === 0
+    const formatNumber = (n: number) => {
+      if (useDecimalDuringAnim) {
+        return Math.max(0.5, Number(n.toFixed(1))).toString()
+      }
+      const rounded = numericValue % 1 === 0 ? Math.round(n) : Number(n.toFixed(1))
+      return hasComma ? rounded.toLocaleString("en-US") : rounded.toString()
+    }
+
+    let timer: ReturnType<typeof setInterval> | null = null
     const observer = new IntersectionObserver(
       ([entry]) => {
-        if (entry.isIntersecting && !isVisible) {
-          setIsVisible(true)
+        if (entry.isIntersecting && !hasAnimatedRef.current) {
+          hasAnimatedRef.current = true
+          const startValue = numericValue * 0.72
+          const duration = 900
+          const steps = 30
+          let step = 0
+
+          timer = setInterval(() => {
+            step++
+            const progress = step / steps
+            const eased = 1 - Math.pow(1 - progress, 3)
+            const current = startValue + (numericValue - startValue) * eased
+
+            if (step >= steps) {
+              setDisplayValue(value)
+              if (timer) clearInterval(timer)
+            } else {
+              setDisplayValue(`${prefix}${formatNumber(current)}${trailing}`)
+            }
+          }, duration / steps)
         }
       },
-      { threshold: 0.5 }
+      { threshold: 0.4 }
     )
 
     if (ref.current) {
       observer.observe(ref.current)
     }
 
-    return () => observer.disconnect()
-  }, [isVisible])
-
-  useEffect(() => {
-    if (!isVisible) return
-
-    const numericValue = parseInt(value.replace(/\D/g, ""))
-    const duration = 2000
-    const steps = 60
-    const increment = numericValue / steps
-    let current = 0
-    let step = 0
-
-    const timer = setInterval(() => {
-      step++
-      current = Math.min(Math.floor(increment * step), numericValue)
-      
-      if (value.includes("M")) {
-        setDisplayValue(`${(current / 1000000).toFixed(current >= 1000000 ? 0 : 1)}M`)
-      } else if (value.includes("+")) {
-        setDisplayValue(`${current}+`)
-      } else if (value.includes("%")) {
-        setDisplayValue(`${current}%`)
-      } else {
-        setDisplayValue(current.toString())
-      }
-
-      if (step >= steps) {
-        setDisplayValue(value)
-        clearInterval(timer)
-      }
-    }, duration / steps)
-
-    return () => clearInterval(timer)
-  }, [isVisible, value])
+    return () => {
+      observer.disconnect()
+      if (timer) clearInterval(timer)
+    }
+  }, [value])
 
   return (
-    <p ref={ref} className="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white">
+    <p
+      ref={ref}
+      aria-label={`${value}${suffix}`}
+      data-counter-value={`${value}${suffix}`}
+      className="text-2xl sm:text-3xl font-bold tabular-nums text-slate-900 dark:text-white"
+    >
       {displayValue}
       {suffix}
     </p>
@@ -409,7 +431,7 @@ export function HeroSection() {
             
             {/* Stats with Premium Glassmorphism - Responsive */}
             <div 
-              className="mt-10 grid grid-cols-3 gap-2 sm:flex sm:items-center sm:gap-8 p-4 sm:p-6 -ml-2 sm:-ml-6 rounded-2xl sm:rounded-3xl relative overflow-hidden glass-card-3d card-3d"
+              className="mt-10 grid grid-cols-2 sm:grid-cols-4 gap-4 sm:gap-5 p-4 sm:p-6 -ml-1 sm:-ml-4 rounded-2xl sm:rounded-3xl relative overflow-hidden glass-card-3d card-3d"
               style={{
                 transform: `translate(${mousePosition.x * 2}px, ${mousePosition.y * 2}px)`,
                 transition: "transform 0.4s ease-out",
@@ -420,18 +442,20 @@ export function HeroSection() {
               <div className="absolute bottom-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-cyan-400/50 to-transparent" />
               
               <div className="text-center relative">
-                <AnimatedCounter value="500+" />
+                <AnimatedCounter value="5,000+" />
+                <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-200 font-medium">{t("campaignsDelivered")}</p>
+              </div>
+              <div className="text-center relative sm:border-l sm:border-slate-200/70 dark:sm:border-slate-700/70 sm:pl-4">
+                <AnimatedCounter value="1,000+" />
                 <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-200 font-medium">{t("happyClients")}</p>
               </div>
-              <div className="hidden sm:block h-12 w-px bg-gradient-to-b from-transparent via-slate-200 dark:via-slate-600 to-transparent" />
-              <div className="text-center relative">
-                <AnimatedCounter value="95%" />
-                <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-200 font-medium">{t("clientRetention")}</p>
-              </div>
-              <div className="hidden sm:block h-12 w-px bg-gradient-to-b from-transparent via-slate-200 dark:via-slate-600 to-transparent" />
-              <div className="text-center relative">
-                <AnimatedCounter value="10M+" />
+              <div className="text-center relative sm:border-l sm:border-slate-200/70 dark:sm:border-slate-700/70 sm:pl-4">
+                <AnimatedCounter value="$5M+" />
                 <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-200 font-medium">{t("adSpendManaged")}</p>
+              </div>
+              <div className="text-center relative sm:border-l sm:border-slate-200/70 dark:sm:border-slate-700/70 sm:pl-4">
+                <AnimatedCounter value="1B+" />
+                <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-200 font-medium">{t("adReach")}</p>
               </div>
             </div>
           </div>

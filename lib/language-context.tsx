@@ -34,8 +34,10 @@ export const translations: Translations = {
   getFreeConsultation: { en: "Get Free Consultation", bn: "বিনামূল্যে পরামর্শ নিন" },
   viewOurWork: { en: "View Our Work", bn: "আমাদের কাজ দেখুন" },
   happyClients: { en: "Happy Clients", bn: "সন্তুষ্ট ক্লায়েন্ট" },
+  campaignsDelivered: { en: "Campaigns & Projects", bn: "ক্যাম্পেইন ও প্রজেক্ট" },
   clientRetention: { en: "Client Retention", bn: "ক্লায়েন্ট ধরে রাখা" },
   adSpendManaged: { en: "Ad Spend Managed", bn: "বিজ্ঞাপন খরচ পরিচালিত" },
+  adReach: { en: "Ad Reach", bn: "বিজ্ঞাপন রিচ" },
   
   // Dynamic Hero Text Options
   dataDrivenMarketing: { en: "Data-Driven Marketing", bn: "ডেটা-চালিত মার্কেটিং" },
@@ -63,6 +65,12 @@ export const translations: Translations = {
   digitalMarketingStrategy: { en: "Digital Marketing Strategy", bn: "ডিজিটাল মার্কেটিং কৌশল" },
   contentVideoProduction: { en: "Content & Video Production", bn: "কন্টেন্ট ও ভিডিও প্রোডাকশন" },
   aiAutomationService: { en: "AI Automation", bn: "এআই অটোমেশন" },
+  webAppDevelopment: { en: "Web App Development", bn: "ওয়েব অ্যাপ ডেভেলপমেন্ট" },
+  businessAutomation: { en: "Business & Workflow Automation", bn: "বিজনেস ও ওয়ার্কফ্লো অটোমেশন" },
+  aiAgentDevelopment: { en: "AI Agent Development", bn: "এআই এজেন্ট ডেভেলপমেন্ট" },
+  leadGenerationCampaigns: { en: "Lead Generation Campaigns", bn: "লিড জেনারেশন ক্যাম্পেইন" },
+  ecommerceAdvertising: { en: "E-commerce Advertising", bn: "ই-কমার্স অ্যাডভার্টাইজিং" },
+  analyticsConversionTracking: { en: "Analytics & Conversion Tracking", bn: "অ্যানালিটিক্স ও কনভার্সন ট্র্যাকিং" },
   
   // Why Choose Us
   whyChooseUs: { en: "Why Choose Us", bn: "কেন আমাদের বেছে নেবেন" },
@@ -171,10 +179,10 @@ export const translations: Translations = {
     en: "Boosting Agency BD is a full-service digital marketing agency based in Dhaka, Bangladesh. We combine creativity, data, and technology to deliver exceptional marketing results.",
     bn: "বুস্টিং এজেন্সি বিডি ঢাকা, বাংলাদেশ ভিত্তিক একটি পূর্ণ-সেবা ডিজিটাল মার্কেটিং এজেন্সি। আমরা সৃজনশীলতা, ডেটা এবং প্রযুক্তি মিলিয়ে অসাধারণ মার্কেটিং ফলাফল প্রদান করি।"
   },
-  projectsCompleted: { en: "Projects Completed", bn: "সম্পন্ন প্রজেক্ট" },
+  projectsCompleted: { en: "Campaigns & Projects", bn: "সম্পন্ন ক্যাম্পেইন ও প্রজেক্ট" },
   happyClientsLabel: { en: "Happy Clients", bn: "সন্তুষ্ট ক্লায়েন্ট" },
   yearsExperience: { en: "Years Experience", bn: "বছরের অভিজ্ঞতা" },
-  adImpressions: { en: "Ad Impressions", bn: "বিজ্ঞাপন ইম্প্রেশন" },
+  adImpressions: { en: "Ad Reach", bn: "বিজ্ঞাপন রিচ" },
   ourStory: { en: "Our Story", bn: "আমাদের গল্প" },
   ourMission: { en: "Our Mission", bn: "আমাদের মিশন" },
   ourVision: { en: "Our Vision", bn: "আমাদের ভিশন" },

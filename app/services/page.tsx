@@ -5,7 +5,7 @@ import Link from "next/link"
 import { motion } from "framer-motion"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
-import { ArrowRight, Search, Globe, Palette, Lightbulb, Video, Bot, TrendingUp, CheckCircle2, Sparkles, ExternalLink } from "lucide-react"
+import { ArrowRight, Search, Globe, Palette, Lightbulb, Video, Bot, TrendingUp, CheckCircle2, Sparkles, ExternalLink, Code2, Workflow, Cpu, Target, ShoppingBag, BarChart3 } from "lucide-react"
 import { useLanguage } from "@/lib/language-context"
 import { ScrollReveal, fadeInUp, slideInLeft, slideInRight, staggerContainer } from "@/components/ui/motion"
 
@@ -230,6 +230,168 @@ export default function ServicesPage() {
         ? "Stay ahead of the competition by leveraging cutting-edge AI technology to streamline operations and improve customer experience."
         : "অপারেশন সুগম করতে এবং গ্রাহক অভিজ্ঞতা উন্নত করতে অত্যাধুনিক AI প্রযুক্তি ব্যবহার করে প্রতিযোগিতায় এগিয়ে থাকুন।",
     },
+    {
+      id: "web-app",
+      title: isEnglish ? "Web App Development" : "ওয়েব অ্যাপ ডেভেলপমেন্ট",
+      description: isEnglish
+        ? "Build fast, scalable custom web applications, SaaS platforms, client portals, and internal business dashboards engineered with modern full-stack frameworks."
+        : "আধুনিক ফুল-স্ট্যাক ফ্রেমওয়ার্ক ব্যবহার করে দ্রুতগতির, স্কেলেবল কাস্টম ওয়েব অ্যাপ্লিকেশন, SaaS প্ল্যাটফর্ম, ক্লায়েন্ট পোর্টাল এবং বিজনেস ড্যাশবোর্ড তৈরি করুন।",
+      icon: Code2,
+      image: "/images/services/web-app.webp",
+      features: isEnglish ? [
+        "Custom Next.js & React web apps",
+        "SaaS & MVP architecture",
+        "Admin panels & client portals",
+        "Secure API & database integration",
+        "Payment & bKash/SSLCommerz gateway",
+        "Cloud deployment & performance tuning",
+      ] : [
+        "কাস্টম Next.js ও React ওয়েব অ্যাপ",
+        "SaaS ও MVP আর্কিটেকচার",
+        "অ্যাডমিন প্যানেল ও ক্লায়েন্ট পোর্টাল",
+        "নিরাপদ API ও ডাটাবেস ইন্টিগ্রেশন",
+        "পেমেন্ট ও bKash/SSLCommerz গেটওয়ে",
+        "ক্লাউড ডিপ্লয়মেন্ট ও স্পিড অপ্টিমাইজেশন",
+      ],
+      benefits: isEnglish
+        ? "Turn your business workflows or product idea into a reliable, high-speed web application built to scale with your users."
+        : "আপনার ব্যবসার প্রসেস বা প্রোডাক্ট আইডিয়াকে নির্ভরযোগ্য ও দ্রুতগতির ওয়েব অ্যাপ্লিকেশনে রূপান্তর করুন যা ব্যবসার সাথে সহজেই স্কেল করে।",
+    },
+    {
+      id: "automation",
+      title: isEnglish ? "Business & Workflow Automation" : "বিজনেস ও ওয়ার্কফ্লো অটোমেশন",
+      description: isEnglish
+        ? "Eliminate repetitive manual tasks by connecting your CRM, ad leads, WhatsApp, Google Sheets, order pipelines, and invoicing into automated workflows."
+        : "CRM, বিজ্ঞাপনের লিড, হোয়াটসঅ্যাপ, গুগল শিট, অর্ডার পাইপলাইন এবং ইনভয়েসিং সংযুক্ত করে পুনরাবৃত্তিমূলক ম্যানুয়াল কাজ সম্পূর্ণ অটোমেট করুন।",
+      icon: Workflow,
+      image: "/images/services/automation.webp",
+      features: isEnglish ? [
+        "n8n, Make & Zapier pipelines",
+        "Instant ad-lead to CRM syncing",
+        "Automated WhatsApp & SMS alerts",
+        "Order & invoice workflow automation",
+        "Automated reporting dashboards",
+        "Custom webhook & API bridges",
+      ] : [
+        "n8n, Make ও Zapier অটোমেশন পাইপলাইন",
+        "অ্যাড লিড থেকে তাৎক্ষণিক CRM সিঙ্ক",
+        "অটোমেটেড হোয়াটসঅ্যাপ ও SMS নোটিফিকেশন",
+        "অর্ডার ও ইনভয়েস ওয়ার্কফ্লো অটোমেশন",
+        "অটোমেটেড রিপোর্টিং ড্যাশবোর্ড",
+        "কাস্টম ওয়েবহুক ও API ইন্টিগ্রেশন",
+      ],
+      benefits: isEnglish
+        ? "Save dozens of operational hours every week, respond to leads in seconds, and remove human bottlenecks across sales and fulfillment."
+        : "প্রতি সপ্তাহে অসংখ্য কর্মঘণ্টা সাশ্রয় করুন, মুহূর্তেই লিডের উত্তর দিন এবং সেলস ও অপারেশনে ম্যানুয়াল ত্রুটি দূর করুন।",
+    },
+    {
+      id: "ai-agent",
+      title: isEnglish ? "AI Agent Development" : "এআই এজেন্ট ডেভেলপমেন্ট",
+      description: isEnglish
+        ? "Deploy intelligent, autonomous AI agents trained on your business catalog and SOPs to qualify leads, book appointments, and close sales 24/7."
+        : "আপনার ব্যবসার প্রোডাক্ট ক্যাটালগ ও নির্দেশিকা অনুযায়ী প্রশিক্ষিত বুদ্ধিমান AI এজেন্ট তৈরি করুন যা ২৪/৭ লিড যাচাই, অ্যাপয়েন্টমেন্ট বুকিং ও সেলস পরিচালনা করে।",
+      icon: Cpu,
+      image: "/images/services/ai-agent.webp",
+      features: isEnglish ? [
+        "24/7 AI sales & support agents",
+        "Bangla, English & Banglish NLP",
+        "Messenger, WhatsApp & Web deployment",
+        "Knowledge-base (RAG) product training",
+        "Automated order taking & booking",
+        "Seamless human handover routing",
+      ] : [
+        "২৪/৭ এআই সেলস ও সাপোর্ট এজেন্ট",
+        "বাংলা, ইংরেজি ও বাংলিশ ভাষায় দক্ষ",
+        "মেসেঞ্জার, হোয়াটসঅ্যাপ ও ওয়েব ইন্টিগ্রেশন",
+        "প্রোডাক্ট ক্যাটালগ ও নলেজ-বেস (RAG) ট্রেনিং",
+        "অটোমেটেড অর্ডার গ্রহণ ও অ্যাপয়েন্টমেন্ট বুকিং",
+        "প্রয়োজনে সরাসরি হিউম্যান এজেন্টে ট্রান্সফার",
+      ],
+      benefits: isEnglish
+        ? "Never miss an inquiry at midnight or peak campaign hours — convert cold clicks into qualified buyers automatically."
+        : "রাত-দিন কিংবা পিক ক্যাম্পেইন সময়ে একটি ইনকোয়ারিও মিস হবে না — প্রতিটি ক্লিককে স্বয়ংক্রিয়ভাবে ক্রেতায় রূপান্তর করুন।",
+    },
+    {
+      id: "lead-gen",
+      title: isEnglish ? "Lead Generation Campaigns" : "লিড জেনারেশন ক্যাম্পেইন",
+      description: isEnglish
+        ? "Build predictable, high-intent B2B and B2C customer acquisition funnels across Meta Instant Forms, Google Search, and high-converting landing pages."
+        : "মেটা ইনস্ট্যান্ট ফর্ম, গুগল সার্চ এবং উচ্চ-রূপান্তরকারী ল্যান্ডিং পেজের মাধ্যমে B2B ও B2C ব্যবসার জন্য নিয়মিত মানসম্মত লিড জেনারেট করুন।",
+      icon: Target,
+      image: "/images/services/lead-gen.webp",
+      features: isEnglish ? [
+        "Meta Instant Forms & Messenger funnels",
+        "High-intent Google Search lead ads",
+        "Lead qualification & filtering logic",
+        "Conversion-focused landing pages",
+        "Real-time CRM & Google Sheet sync",
+        "Cost-per-lead (CPL) optimization",
+      ] : [
+        "মেটা ইনস্ট্যান্ট ফর্ম ও মেসেঞ্জার ফানেল",
+        "হাই-ইন্টেন্ট গুগল সার্চ লিড বিজ্ঞাপন",
+        "কোয়ালিটি লিড ফিল্টারিং ও যাচাইকরণ",
+        "কনভার্সন-কেন্দ্রিক ল্যান্ডিং পেজ",
+        "রিয়েল-টাইম CRM ও গুগল শিট সিঙ্ক",
+        "কস্ট-পার-লিড (CPL) অপ্টিমাইজেশন",
+      ],
+      benefits: isEnglish
+        ? "Fill your sales pipeline with verified phone numbers and buyer inquiries ready for your team to close."
+        : "আপনার সেলস টিমের জন্য যাচাইকৃত ফোন নম্বর ও আগ্রহী ক্রেতাদের নিয়মিত প্রবাহ নিশ্চিত করুন।",
+    },
+    {
+      id: "ecom-ads",
+      title: isEnglish ? "E-commerce Advertising" : "ই-কমার্স অ্যাডভার্টাইজিং",
+      description: isEnglish
+        ? "Scale online store revenue profitably with Advantage+ Shopping, dynamic product catalogs, full-funnel retargeting, and ROAS-focused creative testing."
+        : "Advantage+ শপিং, ডাইনামিক প্রোডাক্ট ক্যাটালগ, ফুল-ফানেল রিটার্গেটিং এবং ROAS-কেন্দ্রিক ক্রিয়েটিভ টেস্টিংয়ের মাধ্যমে আপনার অনলাইন স্টোরের বিক্রি বাড়ান।",
+      icon: ShoppingBag,
+      image: "/images/services/ecom-ads.webp",
+      features: isEnglish ? [
+        "Meta Advantage+ Shopping campaigns",
+        "Dynamic Product Catalog (DPA) ads",
+        "Google Shopping & PMax scaling",
+        "Abandoned cart recovery funnels",
+        "High-converting UGC & video creatives",
+        "Daily ROAS & CPA bid optimization",
+      ] : [
+        "মেটা Advantage+ শপিং ক্যাম্পেইন",
+        "ডাইনামিক প্রোডাক্ট ক্যাটালগ (DPA) বিজ্ঞাপন",
+        "গুগল শপিং ও PMax স্কেলিং",
+        "অ্যাবান্ডন্ড কার্ট রিকভারি ফানেল",
+        "উচ্চ-রূপান্তরকারী UGC ও ভিডিও ক্রিয়েটিভ",
+        "দৈনিক ROAS ও CPA বিড অপ্টিমাইজেশন",
+      ],
+      benefits: isEnglish
+        ? "Turn your WooCommerce, Shopify, or custom e-commerce store into a predictable revenue engine backed by verified purchase data."
+        : "আপনার WooCommerce, Shopify বা কাস্টম ই-কমার্স স্টোরকে যাচাইকৃত পারচেজ ডেটানির্ভর নিয়মিত আয়ের ইঞ্জিনে পরিণত করুন।",
+    },
+    {
+      id: "analytics",
+      title: isEnglish ? "Analytics & Conversion Tracking" : "অ্যানালিটিক্স ও কনভার্সন ট্র্যাকিং",
+      description: isEnglish
+        ? "Eliminate blind ad spending with rock-solid Server-Side Meta CAPI, Google Analytics 4 (GA4), Google Tag Manager, and live executive attribution dashboards."
+        : "সার্ভার-সাইড মেটা CAPI, গুগল অ্যানালিটিক্স ৪ (GA4), গুগল ট্যাগ ম্যানেজার এবং লাইভ অ্যাট্রিবিউশন ড্যাশবোর্ডের মাধ্যমে প্রতিটি টাকার রিটার্ন নিখুঁতভাবে পরিমাপ করুন।",
+      icon: BarChart3,
+      image: "/images/services/analytics.webp",
+      features: isEnglish ? [
+        "Meta Pixel & Server-Side CAPI setup",
+        "Event deduplication & EMQ 8.0+ tuning",
+        "Google Analytics 4 (GA4) & sGTM",
+        "Enhanced e-commerce funnel events",
+        "iOS 14.5+ & ad-blocker signal recovery",
+        "Custom Looker Studio KPI dashboards",
+      ] : [
+        "মেটা পিক্সেল ও সার্ভার-সাইড CAPI সেটআপ",
+        "ইভেন্ট ডি-ডুপ্লিকেশন ও EMQ ৮.০+ অপ্টিমাইজেশন",
+        "গুগল অ্যানালিটিক্স ৪ (GA4) ও sGTM",
+        "এনহ্যান্সড ই-কমার্স ফানেল ইভেন্ট ট্র্যাকিং",
+        "iOS 14.5+ ও অ্যাড-ব্লকার ডাটা রিকভারি",
+        "কাস্টম Looker Studio KPI ড্যাশবোর্ড",
+      ],
+      benefits: isEnglish
+        ? "Feed Meta and Google algorithms clean first-party conversion signals to lower acquisition costs and reveal exactly which ads drive profit."
+        : "মেটা ও গুগল অ্যালগরিদমকে নির্ভুল ফার্স্ট-পার্টি কনভার্সন সিগন্যাল দিন, বিজ্ঞাপনের খরচ কমান এবং কোন অ্যাড থেকে আসল লাভ আসছে তা স্পষ্ট দেখুন।",
+    },
   ]
 
   return (
@@ -389,6 +551,7 @@ export default function ServicesPage() {
                       sizes="(max-width: 1024px) 100vw, 50vw"
                       loading={index === 0 ? "eager" : "lazy"}
                       decoding="async"
+                      referrerPolicy="no-referrer"
                       itemProp="image"
                       className="object-cover transition-transform duration-700 group-hover:scale-110"
                     />

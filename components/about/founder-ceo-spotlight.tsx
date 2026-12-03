@@ -119,7 +119,7 @@ export function FounderCeoSpotlight() {
                   <span>{isEnglish ? "Founder & Executive Leadership" : "প্রতিষ্ঠাতা ও নির্বাহী নেতৃত্ব"}</span>
                 </div>
                 <Badge variant="outline" className="text-[11px] border-emerald-500/30 text-emerald-500 bg-emerald-500/10">
-                  {isEnglish ? "5+ Years Stated Experience" : "৫+ বছরের অভিজ্ঞতা"}
+                  {isEnglish ? "6+ Years Experience" : "৬+ বছরের অভিজ্ঞতা"}
                 </Badge>
                 <Badge variant="outline" className="text-[11px] border-cyan-500/30 text-cyan-500 bg-cyan-500/10">
                   {isEnglish ? "B.Sc. in CSE (BUBT, 2024)" : "বিএসসি ইন সিএসই (বিইউবিটি, ২০২৪)"}
@@ -169,27 +169,36 @@ export function FounderCeoSpotlight() {
                 </div>
               </div>
 
-              {/* Accredited Certifications Pill Row */}
+              {/* Accredited Certifications Pill Row with Public Credential Links */}
               <div className="space-y-2 pt-1">
                 <p className="text-xs font-bold uppercase tracking-wider text-muted-foreground dark:text-slate-400">
                   {isEnglish ? "Verified Industry Certifications" : "যাচাইকৃত পেশাদার সনদসমূহ"}
                 </p>
                 <div className="flex flex-wrap gap-1.5">
-                  {[
-                    "Meta Blueprint",
-                    "Google Ads Certified",
-                    "Google Data Analytics",
-                    "HubSpot Marketing",
-                    "Ethical Hacking (Creative IT)",
-                  ].map((cert, idx) => (
-                    <span
-                      key={idx}
-                      className="inline-flex items-center gap-1 text-[11px] font-medium px-2.5 py-1 rounded-lg bg-cyan-500/10 text-cyan-700 dark:text-cyan-300 border border-cyan-500/20"
-                    >
-                      <Award className="h-3 w-3 text-cyan-500" />
-                      <span>{cert}</span>
-                    </span>
-                  ))}
+                  {(founder.certifications || []).map((cert, idx) =>
+                    cert.credentialUrl ? (
+                      <a
+                        key={idx}
+                        href={cert.credentialUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        title={isEnglish ? `View public credential: ${cert.name}` : `পাবলিক লিংক দেখুন: ${cert.nameBn || cert.name}`}
+                        className="inline-flex items-center gap-1.5 text-[11px] font-medium px-2.5 py-1 rounded-lg bg-cyan-500/10 hover:bg-cyan-500/20 text-cyan-700 dark:text-cyan-300 border border-cyan-500/25 hover:border-cyan-400/60 transition-colors"
+                      >
+                        <Award className="h-3 w-3 text-cyan-500 shrink-0" />
+                        <span>{isEnglish ? cert.name : (cert.nameBn || cert.name)}</span>
+                        <ExternalLink className="h-2.5 w-2.5 opacity-75 shrink-0" />
+                      </a>
+                    ) : (
+                      <span
+                        key={idx}
+                        className="inline-flex items-center gap-1 text-[11px] font-medium px-2.5 py-1 rounded-lg bg-cyan-500/10 text-cyan-700 dark:text-cyan-300 border border-cyan-500/20"
+                      >
+                        <Award className="h-3 w-3 text-cyan-500" />
+                        <span>{isEnglish ? cert.name : (cert.nameBn || cert.name)}</span>
+                      </span>
+                    )
+                  )}
                 </div>
               </div>
 

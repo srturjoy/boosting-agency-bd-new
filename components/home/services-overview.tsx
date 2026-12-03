@@ -4,7 +4,7 @@ import Link from "next/link"
 import { motion } from "framer-motion"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 import { Button } from "@/components/ui/button"
-import { ArrowRight, Facebook, Search, Globe, Palette, Lightbulb, Video, Bot, TrendingUp } from "lucide-react"
+import { ArrowRight, Facebook, Search, Globe, Palette, Lightbulb, Video, Bot, TrendingUp, Code2, Workflow, Cpu, Target, ShoppingBag, BarChart3 } from "lucide-react"
 import { useLanguage } from "@/lib/language-context"
 import { ScrollReveal, fadeInUp, staggerContainer } from "@/components/ui/motion"
 
@@ -72,6 +72,54 @@ const services = [
     descriptionBn: "ওয়ার্কফ্লো অটোমেট করতে, দক্ষতা উন্নত করতে এবং আপনার ব্যবসা স্কেল করতে AI ব্যবহার করুন।",
     icon: Bot,
     href: "/services#ai-automation",
+  },
+  {
+    title: "Web App Development",
+    titleBn: "ওয়েব অ্যাপ ডেভেলপমেন্ট",
+    description: "Custom SaaS platforms, dashboards, and high-speed full-stack web applications.",
+    descriptionBn: "কাস্টম SaaS প্ল্যাটফর্ম, ড্যাশবোর্ড এবং দ্রুতগতির ফুল-স্ট্যাক ওয়েব অ্যাপ্লিকেশন তৈরি।",
+    icon: Code2,
+    href: "/services#web-app",
+  },
+  {
+    title: "Business & Workflow Automation",
+    titleBn: "বিজনেস ও ওয়ার্কফ্লো অটোমেশন",
+    description: "Connect CRM, ad leads, WhatsApp, and order pipelines into hands-free workflows.",
+    descriptionBn: "CRM, অ্যাড লিড, হোয়াটসঅ্যাপ ও অর্ডার পাইপলাইন সংযুক্ত করে সম্পূর্ণ অটোমেশন।",
+    icon: Workflow,
+    href: "/services#automation",
+  },
+  {
+    title: "AI Agent Development",
+    titleBn: "এআই এজেন্ট ডেভেলপমেন্ট",
+    description: "Autonomous 24/7 AI sales and support agents trained on your business catalog.",
+    descriptionBn: "আপনার ব্যবসার ক্যাটালগ অনুযায়ী প্রশিক্ষিত ২৪/৭ স্বয়ংক্রিয় AI সেলস ও সাপোর্ট এজেন্ট।",
+    icon: Cpu,
+    href: "/services#ai-agent",
+  },
+  {
+    title: "Lead Generation Campaigns",
+    titleBn: "লিড জেনারেশন ক্যাম্পেইন",
+    description: "High-intent B2B and B2C lead funnels across Meta Forms, Google Ads, and landing pages.",
+    descriptionBn: "মেটা ফর্ম, গুগল অ্যাডস ও ল্যান্ডিং পেজের মাধ্যমে মানসম্মত B2B ও B2C লিড জেনারেশন।",
+    icon: Target,
+    href: "/services#lead-gen",
+  },
+  {
+    title: "E-commerce Advertising",
+    titleBn: "ই-কমার্স অ্যাডভার্টাইজিং",
+    description: "Scale online store orders with Advantage+ Shopping, dynamic catalogs, and ROAS optimization.",
+    descriptionBn: "Advantage+ শপিং, ডাইনামিক ক্যাটালগ ও ROAS অপ্টিমাইজেশনে অনলাইন স্টোরের বিক্রি বৃদ্ধি।",
+    icon: ShoppingBag,
+    href: "/services#ecom-ads",
+  },
+  {
+    title: "Analytics & Conversion Tracking",
+    titleBn: "অ্যানালিটিক্স ও কনভার্সন ট্র্যাকিং",
+    description: "Server-Side Meta CAPI, GA4, GTM, and live dashboards for accurate ROI attribution.",
+    descriptionBn: "সার্ভার-সাইড মেটা CAPI, GA4, GTM এবং লাইভ ড্যাশবোর্ডে নির্ভুল ROI পরিমাপ।",
+    icon: BarChart3,
+    href: "/services#analytics",
   },
 ]
 

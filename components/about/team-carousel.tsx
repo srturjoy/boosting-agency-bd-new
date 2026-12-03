@@ -23,11 +23,11 @@ import {
 import { useLanguage } from "@/lib/language-context"
 import { TEAM_MEMBERS, TeamMember } from "@/data/team"
 
-// Exclude CEO & Founder (who is featured above in the Executive Leadership Spotlight)
-export const SPECIALIST_MEMBERS = TEAM_MEMBERS.filter((m) => m.id !== "siddiqur-rahman-turjoy")
+// Keep export for compatibility while displaying all 5 experts in the team roster
+export const SPECIALIST_MEMBERS = TEAM_MEMBERS
 
 // Duplicate list for infinite smooth marquee
-const duplicatedTeam = [...SPECIALIST_MEMBERS, ...SPECIALIST_MEMBERS]
+const duplicatedTeam = [...TEAM_MEMBERS, ...TEAM_MEMBERS]
 
 export function TeamCarousel() {
   const router = useRouter()
@@ -135,7 +135,7 @@ export function TeamCarousel() {
       <div className="mx-auto max-w-7xl px-6 lg:px-8 mb-6 flex flex-wrap items-center justify-between gap-4">
         <div className="flex items-center gap-2">
           <span className="text-xs font-semibold text-muted-foreground uppercase tracking-wider">
-            {isEnglish ? "Specialist Profiles" : "বিশেষজ্ঞ প্রোফাইলসমূহ"}
+            {isEnglish ? "Team Profiles" : "টিম প্রোফাইলসমূহ"}
           </span>
           <span className="h-1.5 w-1.5 rounded-full bg-emerald-500 animate-pulse" />
           <span className="text-xs text-muted-foreground">
@@ -166,7 +166,7 @@ export function TeamCarousel() {
               title={isEnglish ? "Grid View" : "গ্রিড ভিউ"}
             >
               <LayoutGrid className="h-3.5 w-3.5" />
-              <span className="hidden sm:inline">{isEnglish ? "All 4 Experts" : "সব ৪ জন"}</span>
+              <span className="hidden sm:inline">{isEnglish ? `All ${TEAM_MEMBERS.length} Experts` : "সব ৫ জন"}</span>
             </button>
           </div>
 
@@ -307,10 +307,10 @@ export function TeamCarousel() {
           ))}
         </div>
       ) : (
-        /* RENDER VIEW 2: RESPONSIVE GRID (4 SPECIALIST EXPERTS) */
+        /* RENDER VIEW 2: RESPONSIVE GRID (ALL 5 EXPERTS) */
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 relative z-10">
-          <div className="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-4 gap-3.5 sm:gap-6">
-            {SPECIALIST_MEMBERS.map((member) => (
+          <div className="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-5 gap-3.5 sm:gap-5">
+            {TEAM_MEMBERS.map((member) => (
               <Card 
                 key={member.id} 
                 data-leadership-team-node={member.id}

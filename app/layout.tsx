@@ -221,10 +221,12 @@ const jsonLd = {
         "postalCode": "1216",
         "addressCountry": "BD"
       },
+      "email": "contact@boostingagencyofficial.site",
       "contactPoint": [
         {
           "@type": "ContactPoint",
           "telephone": "+8801518961899",
+          "email": "contact@boostingagencyofficial.site",
           "contactType": "customer service",
           "availableLanguage": ["English", "Bengali"],
           "areaServed": ["BD", "Worldwide"]
@@ -232,6 +234,8 @@ const jsonLd = {
         {
           "@type": "ContactPoint",
           "telephone": "+8801518961899",
+          "email": "contact@boostingagencyofficial.site",
+          "url": "https://signal.me/#p/+8801518961899",
           "contactType": "sales",
           "availableLanguage": ["English", "Bengali"]
         }
@@ -260,12 +264,16 @@ const jsonLd = {
         "Search Engine Optimization",
         "Web Design",
         "Web Development",
+        "Web App Development",
+        "Business & Workflow Automation",
+        "AI Agent Development",
         "Brand Identity Design",
         "Social Media Marketing",
         "Content Marketing",
         "AI Automation",
-        "E-commerce Marketing",
+        "E-commerce Advertising",
         "Lead Generation",
+        "Analytics & Conversion Tracking",
         "PPC Advertising"
       ]
     },
@@ -275,7 +283,7 @@ const jsonLd = {
       "name": "Boosting Agency BD",
       "image": "https://boostingagencyofficial.site/logo.webp",
       "logo": "https://boostingagencyofficial.site/logo.webp",
-      "description": "Digital marketing agency in Dhaka, Bangladesh offering Facebook Ads, Google Ads, SEO, Web Design, Branding, and AI Automation services.",
+      "description": "Digital marketing agency in Dhaka, Bangladesh offering Meta Ads, Google Ads, SEO, Web Design, Web App Development, Workflow Automation, AI Agents, Lead Gen, E-commerce Ads, and Analytics & Conversion Tracking.",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Mirpur, Dhaka-1216, Bangladesh",
@@ -291,6 +299,7 @@ const jsonLd = {
       },
       "url": "https://boostingagencyofficial.site",
       "telephone": "+8801518961899",
+      "email": "contact@boostingagencyofficial.site",
       "priceRange": "$$",
       "openingHoursSpecification": [
         {
@@ -302,7 +311,7 @@ const jsonLd = {
       ],
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
-        "name": "Digital Marketing Services",
+        "name": "Digital Marketing & Technology Services",
         "itemListElement": [
           {
             "@type": "Offer",
@@ -340,6 +349,14 @@ const jsonLd = {
             "@type": "Offer",
             "itemOffered": {
               "@type": "Service",
+              "name": "Digital Marketing Strategy",
+              "description": "Integrated multi-channel growth roadmap and media planning"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
               "name": "Branding & Design",
               "description": "Complete brand identity and visual design services"
             }
@@ -348,8 +365,64 @@ const jsonLd = {
             "@type": "Offer",
             "itemOffered": {
               "@type": "Service",
+              "name": "Content & Video Production",
+              "description": "Video production, copywriting, and social media storytelling"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
               "name": "AI Automation",
               "description": "Business automation using artificial intelligence"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Web App Development",
+              "description": "Custom Next.js/React web apps, SaaS platforms, and business dashboards"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Business & Workflow Automation",
+              "description": "n8n, Make, CRM, WhatsApp, and order pipeline automation"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "AI Agent Development",
+              "description": "24/7 autonomous AI sales and support agents trained on business catalogs"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Lead Generation Campaigns",
+              "description": "High-intent B2B and B2C lead generation funnels on Meta and Google"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "E-commerce Advertising",
+              "description": "Advantage+ Shopping, Dynamic Product Catalogs, and ROAS scaling"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Analytics & Conversion Tracking",
+              "description": "Server-Side Meta CAPI, GA4, GTM, and live attribution dashboards"
             }
           }
         ]

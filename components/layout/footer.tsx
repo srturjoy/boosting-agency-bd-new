@@ -2,7 +2,7 @@
 
 import Link from "next/link"
 import Image from "next/image"
-import { Facebook, Instagram, Linkedin, Twitter, MessageSquare, Phone, MapPin } from "lucide-react"
+import { Facebook, Instagram, Linkedin, Twitter, MessageSquare, Phone, MapPin, Mail, Shield } from "lucide-react"
 import { useLanguage } from "@/lib/language-context"
 
 export function Footer() {
@@ -14,8 +14,9 @@ export function Footer() {
       { name: t("facebookInstagramAds"), href: "/services#social-ads" },
       { name: t("googleAds"), href: "/services#google-ads" },
       { name: t("seoServices"), href: "/services#seo" },
-      { name: isEnglish ? "Web Design" : "ওয়েব ডিজাইন", href: "/services#web-design" },
-      { name: t("aiAutomation"), href: "/services#ai-automation" },
+      { name: isEnglish ? "Web Design & Web App" : "ওয়েব ডিজাইন ও ওয়েব অ্যাপ", href: "/services#web-app" },
+      { name: isEnglish ? "AI Agents & Automation" : "এআই এজেন্ট ও অটোমেশন", href: "/services#ai-agent" },
+      { name: isEnglish ? "E-com Ads & Analytics" : "ই-কমার্স অ্যাডস ও অ্যানালিটিক্স", href: "/services#ecom-ads" },
     ],
     company: [
       { name: t("about"), href: "/about" },
@@ -112,6 +113,18 @@ export function Footer() {
                 <a href="https://wa.me/8801518961899" target="_blank" rel="noopener noreferrer" className="flex items-start gap-3 text-sm text-slate-300 hover:text-white transition-colors">
                   <MessageSquare className="h-4 w-4 mt-0.5 shrink-0 text-cyan-400" />
                   <span>{isEnglish ? "WhatsApp: +880 1518 961899" : "হোয়াটসঅ্যাপ: +৮৮০ ১৫১৮ ৯৬১৮৯৯"}</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://signal.me/#p/+8801518961899" target="_blank" rel="noopener noreferrer" className="flex items-start gap-3 text-sm text-slate-300 hover:text-white transition-colors">
+                  <Shield className="h-4 w-4 mt-0.5 shrink-0 text-cyan-400" />
+                  <span>{isEnglish ? "Signal: +880 1518 961899" : "সিগন্যাল: +৮৮০ ১৫১৮ ৯৬১৮৯৯"}</span>
+                </a>
+              </li>
+              <li>
+                <a href="mailto:contact@boostingagencyofficial.site" className="flex items-start gap-3 text-sm text-slate-300 hover:text-white transition-colors break-all">
+                  <Mail className="h-4 w-4 mt-0.5 shrink-0 text-cyan-400" />
+                  <span>contact@boostingagencyofficial.site</span>
                 </a>
               </li>
               <li>

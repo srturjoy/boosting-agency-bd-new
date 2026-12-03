@@ -4,7 +4,7 @@ import React from "react"
 export const metadata: Metadata = {
   title: "Contact Us & Book a Free Consultation | Boosting Agency BD",
   description:
-    "Contact Boosting Agency BD in Mirpur, Dhaka-1216, Bangladesh. Call or message on WhatsApp at +880 1518 961899 for Facebook Ads, Google Ads, SEO, and Web Development consultations.",
+    "Contact Boosting Agency BD in Mirpur, Dhaka-1216, Bangladesh via Phone/WhatsApp (+880 1518 961899), Signal, or Email (contact@boostingagencyofficial.site) for digital marketing, web apps, and AI automation.",
   robots: {
     index: true,
     follow: true,
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Contact Us & Book a Free Consultation | Boosting Agency BD",
     description:
-      "Get in touch with Boosting Agency BD via WhatsApp (+880 1518 961899), phone, or our online inquiry form.",
+      "Get in touch with Boosting Agency BD via WhatsApp (+880 1518 961899), Signal, Email (contact@boostingagencyofficial.site), phone, or our online inquiry form.",
     url: "https://boostingagencyofficial.site/contact",
     siteName: "Boosting Agency BD",
     type: "website",
@@ -44,7 +44,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Contact Us & Book a Free Consultation | Boosting Agency BD",
     description:
-      "Get in touch with Boosting Agency BD via WhatsApp (+880 1518 961899), phone, or our online inquiry form.",
+      "Get in touch with Boosting Agency BD via WhatsApp (+880 1518 961899), Signal, Email, phone, or our online inquiry form.",
     images: ["https://boostingagencyofficial.site/hero/hero-slide-1.webp"],
   },
 }

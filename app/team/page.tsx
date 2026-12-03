@@ -134,8 +134,6 @@ const teamBreadcrumbSchema = {
 }
 
 export default function TeamPage() {
-  const specialistMembers = TEAM_MEMBERS.filter((m) => m.id !== "siddiqur-rahman-turjoy")
-
   return (
     <div className="min-h-screen bg-background">
       <script
@@ -165,20 +163,20 @@ export default function TeamPage() {
         {/* Founder & CEO Spotlight on Top */}
         <FounderCeoSpotlight />
 
-        {/* Specialist Team Roster Grid (4 Experts) */}
+        {/* Complete Team Roster Grid (All 5 Experts) */}
         <section className="pt-4 relative z-10">
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             <div className="mx-auto max-w-2xl text-center mb-10 px-6 py-4 rounded-2xl bg-background/85 backdrop-blur-md border border-cyan-500/20 shadow-sm">
               <h2 className="text-2xl sm:text-3xl font-bold text-foreground">
-                Specialist Growth &amp; Marketing Team
+                Leadership &amp; Growth Specialist Team (5 Experts)
               </h2>
               <p className="mt-2 text-xs sm:text-sm text-muted-foreground">
-                Our 4 specialized growth practitioners managing media buying, tracking, web development, and store scaling.
+                All 5 leadership and growth specialists driving media buying, tracking, web apps, AI automation, and store scaling.
               </p>
             </div>
 
-            <div className="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-4 gap-3.5 sm:gap-6">
-              {specialistMembers.map((member) => (
+            <div className="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-5 gap-3.5 sm:gap-5">
+              {TEAM_MEMBERS.map((member) => (
                 <Card
                   key={member.id}
                   data-leadership-team-node={member.id}

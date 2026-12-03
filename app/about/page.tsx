@@ -39,10 +39,11 @@ export default function AboutPage() {
   ]
 
   const stats = [
-    { value: "500+", label: t("projectsCompleted") },
-    { value: "200+", label: t("happyClientsLabel") },
-    { value: "10+", label: t("yearsExperience") },
-    { value: "50M+", label: t("adImpressions") },
+    { value: isEnglish ? "5,000+" : "৫,০০০+", label: t("projectsCompleted") },
+    { value: isEnglish ? "1,000+" : "১,০০০+", label: t("happyClientsLabel") },
+    { value: isEnglish ? "6+" : "৬+", label: t("yearsExperience") },
+    { value: isEnglish ? "1B+" : "1B+", label: t("adReach") },
+    { value: isEnglish ? "$5M+" : "$5M+", label: t("adSpendManaged") },
   ]
 
   const aboutStructuredData = {
@@ -137,7 +138,7 @@ export default function AboutPage() {
       {/* Stats Section */}
       <section className="py-10 lg:py-14 border-y border-border bg-secondary/30">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
-          <div className="grid grid-cols-2 gap-8 lg:grid-cols-4">
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-6 sm:gap-8">
             {stats.map((stat) => (
               <div key={stat.label} className="text-center">
                 <p className="text-4xl font-bold text-primary">{stat.value}</p>

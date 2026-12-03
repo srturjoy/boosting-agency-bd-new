@@ -8,7 +8,7 @@ import { Input } from "@/components/ui/input"
 import { Textarea } from "@/components/ui/textarea"
 import { Label } from "@/components/ui/label"
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
-import { Phone, MessageSquare, MapPin, Clock, Facebook, Instagram, Linkedin, Twitter, ShieldCheck } from "lucide-react"
+import { Phone, MessageSquare, Mail, Shield, MapPin, Clock, Facebook, Instagram, Linkedin, Twitter, ShieldCheck } from "lucide-react"
 import { useLanguage } from "@/lib/language-context"
 import { sanitizeInput, isValidEmail, isValidPhone, checkRateLimit, safeExternalOpen } from "@/lib/security"
 
@@ -43,6 +43,18 @@ export default function ContactPage() {
       href: "https://wa.me/8801518961899",
     },
     {
+      icon: Mail,
+      title: t("email"),
+      details: "contact@boostingagencyofficial.site",
+      href: "mailto:contact@boostingagencyofficial.site",
+    },
+    {
+      icon: Shield,
+      title: isEnglish ? "Signal (Encrypted Chat)" : "সিগন্যাল (নিরাপদ চ্যাট)",
+      details: "+880 1518 961899",
+      href: "https://signal.me/#p/+8801518961899",
+    },
+    {
       icon: MapPin,
       title: t("address"),
       details: isEnglish 
@@ -67,6 +79,12 @@ export default function ContactPage() {
     { en: "Digital Marketing Strategy", bn: "ডিজিটাল মার্কেটিং কৌশল" },
     { en: "Content & Video Production", bn: "কন্টেন্ট ও ভিডিও প্রোডাকশন" },
     { en: "AI Automation", bn: "এআই অটোমেশন" },
+    { en: "Web App Development", bn: "ওয়েব অ্যাপ ডেভেলপমেন্ট" },
+    { en: "Business & Workflow Automation", bn: "বিজনেস ও ওয়ার্কফ্লো অটোমেশন" },
+    { en: "AI Agent Development", bn: "এআই এজেন্ট ডেভেলপমেন্ট" },
+    { en: "Lead Generation Campaigns", bn: "লিড জেনারেশন ক্যাম্পেইন" },
+    { en: "E-commerce Advertising", bn: "ই-কমার্স অ্যাডভার্টাইজিং" },
+    { en: "Analytics & Conversion Tracking", bn: "অ্যানালিটিক্স ও কনভার্সন ট্র্যাকিং" },
     { en: "Other", bn: "অন্যান্য" },
   ]
 

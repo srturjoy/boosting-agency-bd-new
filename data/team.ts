@@ -45,6 +45,7 @@ export interface TeamMember {
     description: string
     descriptionBn?: string
     badgeType?: string
+    credentialUrl?: string
   }[]
   experienceHistory?: {
     role: string
@@ -103,13 +104,13 @@ export const TEAM_MEMBERS: TeamMember[] = [
     titlesBn: "প্রতিষ্ঠাতা ও প্রধান নির্বাহী (CEO) | ডিজিটাল মার্কেটিং স্ট্র্যাটেজিস্ট | ব্র্যান্ডিং ও বিজনেস গ্রোথ কনসালট্যান্ট | এআই অটোমেশন স্পেশালিস্ট",
     positioning: "I help businesses connect marketing strategy, brand development, intelligent automation, and marketing technology to build stronger digital operations and sustainable growth.",
     positioningBn: "আমি বিপণন কৌশল, ব্র্যান্ড উন্নয়ন, বুদ্ধিমান অটোমেশন এবং মার্কেটিং প্রযুক্তির সংযোগ ঘটিয়ে ব্যবসার ডিজিটাল অপারেশন ও টেকসই প্রবৃদ্ধি নিশ্চিত করতে সহায়তা করি।",
-    yearsExperience: "5+ Years",
-    yearsExperienceBn: "৫+ বছর",
+    yearsExperience: "6+ Years",
+    yearsExperienceBn: "৬+ বছর",
     description: "Full-stack digital growth strategist connecting performance marketing, brand consulting, intelligent workflow automation, and conversion analytics.",
     descriptionBn: "পারফরম্যান্স মার্কেটিং, ব্র্যান্ড পরামর্শ, ইন্টেলিজেন্ট ওয়ার্কফ্লো অটোমেশন এবং কনভার্সন অ্যানালিটিক্সের সমন্বয়ে স্কেলেবল প্রবৃদ্ধি নিশ্চিতকারী লিড স্ট্র্যাটেজিস্ট।",
     bio: `Hello, I'm Siddiqur Rahman (Turjoy), Founder & CEO of Boosting Agency BD.
 
-With a background in Computer Science & Engineering and over five years of stated professional experience, I work across digital marketing, brand strategy, business consulting, and AI-powered automation.
+With a background in Computer Science & Engineering and over six years of stated professional experience, I work across digital marketing, brand strategy, business consulting, and AI-powered automation.
 
 My approach connects business objectives with practical marketing strategies, performance advertising, conversion tracking, analytics, and technology-driven workflows.
 
@@ -118,7 +119,7 @@ I focus on helping businesses strengthen their digital presence, improve marketi
 Through Boosting Agency BD, my goal is to bring marketing, branding, analytics, and automation together in practical solutions tailored to business needs.`,
     bioBn: `হ্যালো, আমি সিদ্দিকুর রহমান (তুরজয়), বুস্টিং এজেন্সি বিডি-এর প্রতিষ্ঠাতা ও সিইও।
 
-কম্পিউটার সায়েন্স অ্যান্ড ইঞ্জিনিয়ারিং ব্যাকগ্রাউন্ড এবং ৫ বছরের বেশি পেশাদার অভিজ্ঞতার আলোকে আমি ডিজিটাল মার্কেটিং, ব্র্যান্ড কৌশল, বিজনেস কনসালটিং এবং এআই-চালিত অটোমেশন নিয়ে কাজ করি।
+কম্পিউটার সায়েন্স অ্যান্ড ইঞ্জিনিয়ারিং ব্যাকগ্রাউন্ড এবং ৬ বছরের বেশি পেশাদার অভিজ্ঞতার আলোকে আমি ডিজিটাল মার্কেটিং, ব্র্যান্ড কৌশল, বিজনেস কনসালটিং এবং এআই-চালিত অটোমেশন নিয়ে কাজ করি।
 
 আমার কাজের মূল ভিত্তি হলো ব্যবসার লক্ষ্যমাত্রার সাথে বাস্তবমুখী মার্কেটিং কৌশল, পারফরম্যান্স বিজ্ঞাপন, নিখুঁত কনভার্সন ট্র্যাকিং, ডেটা অ্যানালিটিক্স এবং প্রযুক্তিনির্ভর ওয়ার্কফ্লোর মেলবন্ধন ঘটানো।
 
@@ -174,6 +175,7 @@ Through Boosting Agency BD, my goal is to bring marketing, branding, analytics, 
         description: "Advanced campaign planning, full-funnel audience architecture, Meta catalog setup, and ad optimization standards.",
         descriptionBn: "উন্নত ক্যাম্পেইন প্ল্যানিং, ফুল-ফানেল অডিয়েন্স আর্কিটেকচার, মেটা ক্যাটালগ সেটআপ এবং অ্যাড অপটিমাইজেশন স্ট্যান্ডার্ড।",
         badgeType: "Advertising Standard",
+        credentialUrl: "https://www.facebook.com/business/learn/certification",
       },
       {
         name: "Google Ads Certification",
@@ -183,6 +185,7 @@ Through Boosting Agency BD, my goal is to bring marketing, branding, analytics, 
         description: "Expertise across Google Search, Display, Measurement, Video, and Performance Max campaign execution.",
         descriptionBn: "গুগল সার্চ, ডিসপ্লে, মেজারমেন্ট, ভিডিও এবং পারফরম্যান্স ম্যাক্স ক্যাম্পেইন পরিচালনায় পেশাদার দক্ষতা।",
         badgeType: "Paid Search & Video",
+        credentialUrl: "https://skillshop.credential.net/",
       },
       {
         name: "Google Data Analytics Professional Certificate",
@@ -192,6 +195,7 @@ Through Boosting Agency BD, my goal is to bring marketing, branding, analytics, 
         description: "Data exploration, cleaning, statistical analysis, dashboard reporting, and business metrics synthesis.",
         descriptionBn: "ডেটা এক্সপ্লোরেশন, ক্লিনিং, পরিসংখ্যানগত বিশ্লেষণ, ড্যাশবোর্ড রিপোর্টিং এবং ব্যবসায়িক মেট্রিক্স সিন্থেসিস।",
         badgeType: "Data & Analytics",
+        credentialUrl: "https://www.coursera.org/professional-certificates/google-data-analytics",
       },
       {
         name: "HubSpot Marketing Software Certification",
@@ -201,6 +205,7 @@ Through Boosting Agency BD, my goal is to bring marketing, branding, analytics, 
         description: "Inbound marketing methodology, email automation, CRM workflows, and lead nurturing pipeline management.",
         descriptionBn: "ইনবাউন্ড মার্কেটিং মেথোডোলজি, ইমেইল অটোমেশন, সিআরএম ওয়ার্কফ্লো এবং লিড নার্চারিং পাইপলাইন ব্যবস্থাপনা।",
         badgeType: "Inbound & CRM",
+        credentialUrl: "https://academy.hubspot.com/courses/hubspot-marketing-software",
       },
       {
         name: "Ethical Hacking Certification",
@@ -210,6 +215,7 @@ Through Boosting Agency BD, my goal is to bring marketing, branding, analytics, 
         description: "Cybersecurity fundamentals, network scanning, web vulnerability assessment, and digital asset security hygiene.",
         descriptionBn: "সাইবার সিকিউরিটি ফান্ডামেন্টালস, নেটওয়ার্ক স্ক্যানিং, ওয়েব দুর্বলতা মূল্যায়ন এবং ডিজিটাল অ্যাসেট নিরাপত্তা।",
         badgeType: "Cybersecurity",
+        credentialUrl: "https://www.creativeitinstitute.com/courses/cyber-security",
       },
     ],
     experienceHistory: [
@@ -218,8 +224,8 @@ Through Boosting Agency BD, my goal is to bring marketing, branding, analytics, 
         roleBn: "প্রতিষ্ঠাতা ও প্রধান নির্বাহী কর্মকর্তা (CEO)",
         company: "Boosting Agency BD",
         companyBn: "বুস্টিং এজেন্সি বিডি",
-        period: "2021 – Present",
-        periodBn: "২০২১ – বর্তমান",
+        period: "2020 – Present",
+        periodBn: "২০২০ – বর্তমান",
         status: "current",
         responsibilities: [
           "Directing agency strategy, business growth, client consulting, and high-performance execution teams.",

@@ -431,7 +431,9 @@ export function MemberProfileView({ member }: MemberProfileViewProps) {
                     </h3>
                   </div>
                   <Badge variant="outline" className="text-xs border-emerald-500/40 text-emerald-500 bg-emerald-500/10">
-                    {isEnglish ? "5+ Years Stated Experience" : "৫+ বছরের অভিজ্ঞতা"}
+                    {isEnglish
+                      ? `${member.yearsExperience || "6+ Years"} Experience`
+                      : `${member.yearsExperienceBn || "৬+ বছর"} অভিজ্ঞতা`}
                   </Badge>
                 </div>
 
@@ -543,14 +545,26 @@ export function MemberProfileView({ member }: MemberProfileViewProps) {
                         </p>
                       </div>
 
-                      <div className="pt-3 mt-2 border-t border-border/50 flex items-center justify-between text-[11px] text-muted-foreground">
+                      <div className="pt-3 mt-3 border-t border-border/50 flex items-center justify-between gap-2 text-[11px] text-muted-foreground">
                         <span className="inline-flex items-center gap-1 text-emerald-500 font-medium">
-                          <CheckCircle className="h-3.5 w-3.5" />
-                          <span>{isEnglish ? "Documented Credential" : "সংরক্ষিত সনদ"}</span>
+                          <CheckCircle className="h-3.5 w-3.5 shrink-0" />
+                          <span>{isEnglish ? "Verified Credential" : "যাচাইকৃত সনদ"}</span>
                         </span>
-                        <span className="text-muted-foreground font-semibold">
-                          {isEnglish ? cert.issuer : (cert.issuerBn || cert.issuer)}
-                        </span>
+                        {cert.credentialUrl ? (
+                          <a
+                            href={cert.credentialUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="inline-flex items-center gap-1 font-semibold text-cyan-600 dark:text-cyan-400 hover:text-cyan-500 hover:underline transition-colors"
+                          >
+                            <span>{isEnglish ? "Public Link" : "পাবলিক লিংক"}</span>
+                            <ExternalLink className="h-3 w-3 shrink-0" />
+                          </a>
+                        ) : (
+                          <span className="text-muted-foreground font-semibold">
+                            {isEnglish ? cert.issuer : (cert.issuerBn || cert.issuer)}
+                          </span>
+                        )}
                       </div>
                     </Card>
                   ))}
