@@ -3,8 +3,9 @@
 import Link from "next/link"
 import Image from "next/image"
 import { Button } from "@/components/ui/button"
-import { ArrowRight, Play } from "lucide-react"
+import { ArrowRight, Play, Rocket, Users, DollarSign, ShieldCheck, Globe } from "lucide-react"
 import { useEffect, useRef, useState } from "react"
+import { motion } from "framer-motion"
 import { useLanguage } from "@/lib/language-context"
 import { HeroImageCarousel } from "@/components/home/hero-image-carousel"
 
@@ -212,8 +213,17 @@ function TypewriterText({ words }: { words: string[] }) {
 }
 
 // Animated Counter Component — keeps real number in SSR HTML (never outputs 0)
-function AnimatedCounter({ value, suffix = "" }: { value: string; suffix?: string }) {
+function AnimatedCounter({
+  value,
+  suffix = "",
+  className = "",
+}: {
+  value: string
+  suffix?: string
+  className?: string
+}) {
   const [displayValue, setDisplayValue] = useState(value)
+  const [settled, setSettled] = useState(false)
   const hasAnimatedRef = useRef(false)
   const ref = useRef<HTMLParagraphElement>(null)
 
@@ -246,32 +256,34 @@ function AnimatedCounter({ value, suffix = "" }: { value: string; suffix?: strin
       return hasComma ? rounded.toLocaleString("en-US") : rounded.toString()
     }
 
-    let timer: ReturnType<typeof setInterval> | null = null
+    let rafId = 0
     const observer = new IntersectionObserver(
       ([entry]) => {
         if (entry.isIntersecting && !hasAnimatedRef.current) {
           hasAnimatedRef.current = true
-          const startValue = numericValue * 0.72
-          const duration = 900
-          const steps = 30
-          let step = 0
+          const startValue = numericValue * 0.65
+          const duration = 1150
+          const startTime = performance.now()
 
-          timer = setInterval(() => {
-            step++
-            const progress = step / steps
-            const eased = 1 - Math.pow(1 - progress, 3)
+          const tick = (now: number) => {
+            const elapsed = now - startTime
+            const progress = Math.min(elapsed / duration, 1)
+            const eased = 1 - Math.pow(1 - progress, 4)
             const current = startValue + (numericValue - startValue) * eased
 
-            if (step >= steps) {
+            if (progress >= 1) {
               setDisplayValue(value)
-              if (timer) clearInterval(timer)
+              setSettled(true)
             } else {
               setDisplayValue(`${prefix}${formatNumber(current)}${trailing}`)
+              rafId = window.requestAnimationFrame(tick)
             }
-          }, duration / steps)
+          }
+
+          rafId = window.requestAnimationFrame(tick)
         }
       },
-      { threshold: 0.4 }
+      { threshold: 0.3 }
     )
 
     if (ref.current) {
@@ -280,7 +292,7 @@ function AnimatedCounter({ value, suffix = "" }: { value: string; suffix?: strin
 
     return () => {
       observer.disconnect()
-      if (timer) clearInterval(timer)
+      if (rafId) window.cancelAnimationFrame(rafId)
     }
   }, [value])
 
@@ -289,7 +301,9 @@ function AnimatedCounter({ value, suffix = "" }: { value: string; suffix?: strin
       ref={ref}
       aria-label={`${value}${suffix}`}
       data-counter-value={`${value}${suffix}`}
-      className="text-2xl sm:text-3xl font-bold tabular-nums text-slate-900 dark:text-white"
+      className={`text-lg sm:text-2xl xl:text-[26px] font-extrabold tracking-tight tabular-nums leading-none transition-all duration-500 ${
+        settled ? "drop-shadow-[0_0_12px_rgba(34,211,238,0.22)]" : ""
+      } ${className || "text-slate-900 dark:text-white"}`}
     >
       {displayValue}
       {suffix}
@@ -300,9 +314,29 @@ function AnimatedCounter({ value, suffix = "" }: { value: string; suffix?: strin
 export function HeroSection() {
   const [mousePosition, setMousePosition] = useState({ x: 0, y: 0 })
   const [isHovering, setIsHovering] = useState(false)
+  const [activeStatIndex, setActiveStatIndex] = useState<number>(0)
+  const [isStatsHovered, setIsStatsHovered] = useState(false)
   const heroRef = useRef<HTMLElement>(null)
   const { language, t } = useLanguage()
   const isEnglish = language === "en"
+
+  useEffect(() => {
+    if (
+      typeof window === "undefined" ||
+      isStatsHovered ||
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches
+    ) {
+      return
+    }
+
+    const interval = setInterval(() => {
+      if (!document.hidden) {
+        setActiveStatIndex((prev) => (prev + 1) % 5)
+      }
+    }, 2400)
+
+    return () => clearInterval(interval)
+  }, [isStatsHovered])
 
   useEffect(() => {
     if (
@@ -359,7 +393,7 @@ export function HeroSection() {
         }}
       />
       
-      <div className="relative mx-auto max-w-7xl px-6 py-14 lg:px-8 lg:py-20">
+      <div className="relative mx-auto max-w-7xl px-4 sm:px-6 py-12 sm:py-14 lg:px-8 lg:py-20">
         <div className="grid grid-cols-1 gap-12 lg:grid-cols-2 lg:gap-8 items-center">
           {/* Text Content with High Contrast */}
           <div 
@@ -374,17 +408,17 @@ export function HeroSection() {
             }}
           >
             {/* Badge */}
-            <div className="inline-flex items-center gap-2 rounded-full bg-blue-50 dark:bg-blue-950/60 px-4 py-1.5 text-sm font-semibold text-blue-700 dark:text-cyan-300 mb-6 border border-blue-200 dark:border-cyan-500/30 shadow-sm">
-              <span className="relative flex h-2 w-2">
+            <div className="inline-flex items-center gap-2 rounded-full bg-blue-50 dark:bg-blue-950/60 px-3.5 sm:px-4 py-1.5 text-xs sm:text-sm font-semibold text-blue-700 dark:text-cyan-300 mb-5 sm:mb-6 border border-blue-200 dark:border-cyan-500/30 shadow-sm max-w-full">
+              <span className="relative flex h-2 w-2 shrink-0">
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-blue-500 dark:bg-cyan-400 opacity-75"></span>
                 <span className="relative inline-flex rounded-full h-2 w-2 bg-blue-600 dark:bg-cyan-400"></span>
               </span>
-              {t("heroTagline")}
+              <span className="truncate">{t("heroTagline")}</span>
             </div>
             
             {/* Main Heading - Deep black with dynamic typewriter effect */}
             <h1 
-              className="text-4xl font-bold tracking-tight sm:text-5xl lg:text-6xl text-balance"
+              className="text-3xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-balance"
               style={{
                 WebkitFontSmoothing: "antialiased",
                 MozOsxFontSmoothing: "grayscale",
@@ -394,7 +428,7 @@ export function HeroSection() {
               <span className="text-slate-900 dark:text-slate-100">
                 {t("heroTitle1")}{" "}
               </span>
-              <span className="relative inline-block min-w-[200px] sm:min-w-[280px] text-blue-600 dark:text-cyan-300 font-extrabold">
+              <span className="relative inline-block max-w-full sm:min-w-[280px] text-blue-600 dark:text-cyan-300 font-extrabold">
                 <TypewriterText 
                   words={
                     isEnglish 
@@ -442,37 +476,147 @@ export function HeroSection() {
               </Button>
             </div>
             
-            {/* Stats with Premium Glassmorphism - Responsive */}
-            <div 
-              className="mt-10 grid grid-cols-2 sm:grid-cols-5 gap-4 sm:gap-4 p-4 sm:p-6 -ml-1 sm:-ml-4 rounded-2xl sm:rounded-3xl relative overflow-hidden glass-card-3d card-3d"
+            {/* Premium Animated Bento Stats Dock — Zero Overlap, Responsive, Crawler-Safe */}
+            <div
+              onMouseEnter={() => setIsStatsHovered(true)}
+              onMouseLeave={() => setIsStatsHovered(false)}
+              className="mt-9 rounded-2xl sm:rounded-3xl p-2.5 sm:p-3.5 relative overflow-hidden border border-slate-200/90 dark:border-cyan-500/25 bg-white/80 dark:bg-slate-900/75 backdrop-blur-xl shadow-xl shadow-blue-900/5 dark:shadow-cyan-500/10"
               style={{
                 transform: `translate(${mousePosition.x * 2}px, ${mousePosition.y * 2}px)`,
                 transition: "transform 0.4s ease-out",
               }}
             >
-              {/* Glass refraction highlight - Light mode only */}
-              <div className="absolute top-0 left-0 right-0 h-1/2 bg-gradient-to-b from-white/50 to-transparent rounded-t-2xl sm:rounded-t-3xl dark:from-slate-700/20" />
-              <div className="absolute bottom-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-cyan-400/50 to-transparent" />
-              
-              <div className="text-center relative">
-                <AnimatedCounter value="5,000+" />
-                <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-200 font-medium">{t("campaignsDelivered")}</p>
+              {/* Animated sweeping top energy beam */}
+              <div
+                aria-hidden="true"
+                className="pointer-events-none absolute top-0 left-0 right-0 h-[1.5px] overflow-hidden"
+              >
+                <div className="hero-beam-sweep h-full w-1/2 bg-gradient-to-r from-transparent via-cyan-400 to-emerald-400 opacity-85" />
               </div>
-              <div className="text-center relative sm:border-l sm:border-slate-200/70 dark:sm:border-slate-700/70 sm:pl-3">
-                <AnimatedCounter value="1,000+" />
-                <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-200 font-medium">{t("happyClients")}</p>
-              </div>
-              <div className="text-center relative sm:border-l sm:border-slate-200/70 dark:sm:border-slate-700/70 sm:pl-3">
-                <AnimatedCounter value="$5M+" />
-                <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-200 font-medium">{t("adSpendManaged")}</p>
-              </div>
-              <div className="text-center relative sm:border-l sm:border-slate-200/70 dark:sm:border-slate-700/70 sm:pl-3">
-                <AnimatedCounter value="98%" />
-                <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-200 font-medium">{t("clientRetention")}</p>
-              </div>
-              <div className="col-span-2 sm:col-span-1 text-center relative sm:border-l sm:border-slate-200/70 dark:sm:border-slate-700/70 sm:pl-3">
-                <AnimatedCounter value="1B+" />
-                <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-200 font-medium">{t("adReach")}</p>
+
+              {/* Subtle top glass reflection */}
+              <div
+                aria-hidden="true"
+                className="pointer-events-none absolute inset-x-0 top-0 h-1/2 bg-gradient-to-b from-white/50 to-transparent dark:from-cyan-400/[0.04]"
+              />
+
+              <div className="relative grid grid-cols-2 sm:grid-cols-6 gap-2 sm:gap-2.5">
+                {[
+                  {
+                    value: "5,000+",
+                    label: t("campaignsDelivered"),
+                    icon: Rocket,
+                    span: "col-span-1 sm:col-span-2",
+                    accentText: "text-cyan-600 dark:text-cyan-400",
+                    iconBg: "bg-cyan-500/10 dark:bg-cyan-400/15 border-cyan-500/25",
+                    glowBar: "from-cyan-400 via-blue-500 to-cyan-400",
+                    activeRing: "border-cyan-400/70 dark:border-cyan-400/60 shadow-cyan-500/15",
+                  },
+                  {
+                    value: "1,000+",
+                    label: t("happyClients"),
+                    icon: Users,
+                    span: "col-span-1 sm:col-span-2",
+                    accentText: "text-blue-600 dark:text-sky-400",
+                    iconBg: "bg-blue-500/10 dark:bg-sky-400/15 border-blue-500/25",
+                    glowBar: "from-blue-400 via-cyan-400 to-blue-400",
+                    activeRing: "border-blue-400/70 dark:border-sky-400/60 shadow-blue-500/15",
+                  },
+                  {
+                    value: "$5M+",
+                    label: t("adSpendManaged"),
+                    icon: DollarSign,
+                    span: "col-span-1 sm:col-span-2",
+                    accentText: "text-emerald-600 dark:text-emerald-400",
+                    iconBg: "bg-emerald-500/10 dark:bg-emerald-400/15 border-emerald-500/25",
+                    glowBar: "from-emerald-400 via-teal-400 to-emerald-400",
+                    activeRing: "border-emerald-400/70 dark:border-emerald-400/60 shadow-emerald-500/15",
+                  },
+                  {
+                    value: "98%",
+                    label: t("clientRetention"),
+                    icon: ShieldCheck,
+                    span: "col-span-1 sm:col-span-3",
+                    accentText: "text-indigo-600 dark:text-indigo-300",
+                    iconBg: "bg-indigo-500/10 dark:bg-indigo-400/15 border-indigo-500/25",
+                    glowBar: "from-indigo-400 via-cyan-400 to-indigo-400",
+                    activeRing: "border-indigo-400/70 dark:border-indigo-400/60 shadow-indigo-500/15",
+                  },
+                  {
+                    value: "1B+",
+                    label: t("adReach"),
+                    icon: Globe,
+                    span: "col-span-2 sm:col-span-3",
+                    accentText: "text-teal-600 dark:text-teal-300",
+                    iconBg: "bg-teal-500/10 dark:bg-teal-400/15 border-teal-500/25",
+                    glowBar: "from-teal-400 via-emerald-400 to-cyan-400",
+                    activeRing: "border-teal-400/70 dark:border-teal-400/60 shadow-teal-500/15",
+                  },
+                ].map((stat, idx) => {
+                  const IconComponent = stat.icon
+                  const isActive = activeStatIndex === idx
+
+                  return (
+                    <motion.div
+                      key={stat.value}
+                      initial={{ opacity: 0, y: 14, scale: 0.96 }}
+                      animate={{ opacity: 1, y: 0, scale: 1 }}
+                      transition={{
+                        duration: 0.45,
+                        delay: 0.12 + idx * 0.07,
+                        ease: [0.22, 1, 0.36, 1],
+                      }}
+                      onMouseEnter={() => setActiveStatIndex(idx)}
+                      className={`${stat.span} group relative rounded-xl sm:rounded-2xl p-2.5 sm:p-3.5 transition-all duration-300 hover:-translate-y-0.5 cursor-default overflow-hidden bg-gradient-to-br from-slate-50/95 to-white dark:from-slate-900/95 dark:to-slate-950 border ${
+                        isActive
+                          ? `${stat.activeRing} shadow-md`
+                          : "border-slate-200/80 dark:border-white/[0.08] hover:border-cyan-400/60"
+                      }`}
+                    >
+                      {/* Hover & active spotlight sheen */}
+                      <div
+                        aria-hidden="true"
+                        className={`pointer-events-none absolute inset-0 bg-gradient-to-br from-cyan-500/[0.07] via-transparent to-emerald-500/[0.06] transition-opacity duration-500 ${
+                          isActive ? "opacity-100" : "opacity-0 group-hover:opacity-100"
+                        }`}
+                      />
+
+                      <div className="relative flex items-start justify-between gap-1.5 sm:gap-2">
+                        <div className="min-w-0 space-y-1">
+                          <AnimatedCounter
+                            value={stat.value}
+                            className={
+                              isActive
+                                ? "text-slate-900 dark:text-white"
+                                : "text-slate-900 dark:text-slate-100"
+                            }
+                          />
+                          <p className="text-[11px] sm:text-xs font-medium text-slate-600 dark:text-slate-300 leading-tight break-words">
+                            {stat.label}
+                          </p>
+                        </div>
+
+                        <div
+                          className={`flex h-6 w-6 sm:h-8 sm:w-8 shrink-0 items-center justify-center rounded-lg border transition-transform duration-300 ${stat.iconBg} ${
+                            isActive ? "scale-110" : "group-hover:scale-110"
+                          }`}
+                        >
+                          <IconComponent className={`h-3 w-3 sm:h-4 sm:w-4 ${stat.accentText}`} />
+                        </div>
+                      </div>
+
+                      {/* Animated bottom energy accent line */}
+                      <div
+                        aria-hidden="true"
+                        className={`pointer-events-none absolute bottom-0 left-0 right-0 h-[2px] bg-gradient-to-r ${stat.glowBar} transition-all duration-500 origin-left ${
+                          isActive
+                            ? "opacity-100 scale-x-100"
+                            : "opacity-0 scale-x-0 group-hover:opacity-100 group-hover:scale-x-100"
+                        }`}
+                      />
+                    </motion.div>
+                  )
+                })}
               </div>
             </div>
           </div>
@@ -495,7 +639,7 @@ export function HeroSection() {
               
               {/* Revenue Growth Card - Premium Glassmorphism Accent */}
               <div 
-                className="absolute -bottom-5 -left-4 sm:-bottom-6 sm:-left-6 rounded-2xl p-3 sm:p-4 group hover:scale-105 transition-all duration-300 bg-white/95 dark:bg-slate-900/90 backdrop-blur-xl border border-white/90 dark:border-slate-700/80 shadow-2xl shadow-black/10 dark:shadow-cyan-500/10 pointer-events-none z-10"
+                className="absolute -bottom-3 left-1 sm:-bottom-6 sm:-left-6 rounded-2xl p-3 sm:p-4 group hover:scale-105 transition-all duration-300 bg-white/95 dark:bg-slate-900/90 backdrop-blur-xl border border-white/90 dark:border-slate-700/80 shadow-2xl shadow-black/10 dark:shadow-cyan-500/10 pointer-events-none z-10"
                 style={{
                   transform: `translate(${mousePosition.x * -8}px, ${mousePosition.y * -8}px)`,
                   transition: "transform 0.45s ease-out, scale 0.3s ease-out",
@@ -533,7 +677,7 @@ export function HeroSection() {
               
               {/* Additional floating metric */}
               <div 
-                className="absolute bottom-20 -right-4 sm:bottom-24 sm:-right-6 rounded-lg px-2.5 py-1.5 sm:px-3 sm:py-2 bg-white/95 dark:bg-slate-900/90 backdrop-blur-xl border border-white/70 dark:border-slate-700/80 shadow-md pointer-events-none z-10"
+                className="absolute bottom-16 right-1 sm:bottom-24 sm:-right-6 rounded-lg px-2.5 py-1.5 sm:px-3 sm:py-2 bg-white/95 dark:bg-slate-900/90 backdrop-blur-xl border border-white/70 dark:border-slate-700/80 shadow-md pointer-events-none z-10"
                 style={{
                   transform: `translate(${mousePosition.x * 14}px, ${mousePosition.y * 14}px)`,
                   transition: "transform 0.55s ease-out",
@@ -556,6 +700,19 @@ export function HeroSection() {
         @keyframes float {
           0%, 100% { transform: translateY(0px); }
           50% { transform: translateY(-8px); }
+        }
+        @keyframes heroBeamSweep {
+          0% { transform: translateX(-100%); }
+          100% { transform: translateX(300%); }
+        }
+        .hero-beam-sweep {
+          animation: heroBeamSweep 4.2s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+        }
+        @media (prefers-reduced-motion: reduce) {
+          .hero-beam-sweep {
+            animation: none;
+            transform: translateX(50%);
+          }
         }
       `}</style>
     </section>

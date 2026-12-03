@@ -3,7 +3,7 @@
 import { useState, useMemo } from "react"
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
-import { HelpCircle, ChevronDown, ArrowRight, Shield } from "lucide-react"
+import { HelpCircle, ChevronDown, ArrowRight, MessageCircle } from "lucide-react"
 import { useLanguage } from "@/lib/language-context"
 import { ScrollReveal } from "@/components/ui/motion"
 
@@ -96,12 +96,12 @@ const FAQ_ITEMS: FaqItem[] = [
     question: "How can I get started with Boosting Agency BD?",
     questionBn: "বুস্টিং এজেন্সি বিডি-এর সাথে আমি কীভাবে কাজ শুরু করতে পারি?",
     answer:
-      "You can get started by messaging us directly on Signal at +880 1518 961899 or emailing turjoy144@gmail.com (or via the form on our Contact page). Share your business page or website, primary goals, and requested services—we reply within 24 hours; Signal is usually faster.",
+      "You can get started by messaging us directly on WhatsApp at +880 1518 961899 or emailing turjoy144@gmail.com (or via the form on our Contact page). Share your business page or website, primary goals, and requested services—we reply within 24 hours; WhatsApp is usually faster.",
     answerBn:
-      "সরাসরি +880 1518 961899 নম্বরে সিগন্যাল (Signal)-এ মেসেজ দিয়ে, turjoy144@gmail.com ঠিকানায় ইমেইল করে অথবা Contact পেজে ফর্ম পূরণ করে কাজ শুরু করতে পারেন। আমরা ২৪ ঘন্টার মধ্যে উত্তর দিই; সিগন্যালে সাধারণত আরও দ্রুত সাড়া পাওয়া যায়।",
+      "সরাসরি +880 1518 961899 নম্বরে হোয়াটসঅ্যাপে মেসেজ দিয়ে, turjoy144@gmail.com ঠিকানায় ইমেইল করে অথবা Contact পেজে ফর্ম পূরণ করে কাজ শুরু করতে পারেন। আমরা ২৪ ঘন্টার মধ্যে উত্তর দিই; হোয়াটসঅ্যাপে সাধারণত আরও দ্রুত সাড়া পাওয়া যায়।",
     linkHref: "/contact",
-    linkLabel: "Contact Us on Signal or Email",
-    linkLabelBn: "সিগন্যাল বা ইমেইলে যোগাযোগ করুন",
+    linkLabel: "Contact Us on WhatsApp or Email",
+    linkLabelBn: "হোয়াটসঅ্যাপ বা ইমেইলে যোগাযোগ করুন",
   },
 ]
 
@@ -210,8 +210,8 @@ export function HomeFaq() {
           })}
         </div>
 
-        {/* Post-FAQ Contact & Signal CTA */}
-        <ScrollReveal className="mt-10 rounded-3xl border border-cyan-500/30 bg-secondary/40 p-6 sm:p-8 text-center">
+        {/* Post-FAQ Contact & WhatsApp CTA */}
+        <ScrollReveal className="mt-10 rounded-3xl border border-emerald-500/30 bg-secondary/40 p-6 sm:p-8 text-center">
           <h3 className="text-lg sm:text-xl font-bold text-foreground">
             {isEnglish
               ? "Still have questions about your business campaign?"
@@ -219,18 +219,18 @@ export function HomeFaq() {
           </h3>
           <p className="mt-2 text-xs sm:text-sm text-muted-foreground max-w-xl mx-auto">
             {isEnglish
-              ? "Reach out directly on Signal (+880 1518 961899) or email turjoy144@gmail.com. Reply within 24 hours; Signal is usually faster."
-              : "সরাসরি সিগন্যাল (+880 1518 961899) বা ইমেইলে (turjoy144@gmail.com) যোগাযোগ করুন। ২৪ ঘণ্টার মধ্যে উত্তর পাবেন; সিগন্যাল সাধারণত দ্রুত।"}
+              ? "Reach out directly on WhatsApp (+880 1518 961899) or email turjoy144@gmail.com. Reply within 24 hours; WhatsApp is usually faster."
+              : "সরাসরি হোয়াটসঅ্যাপ (+880 1518 961899) বা ইমেইলে (turjoy144@gmail.com) যোগাযোগ করুন। ২৪ ঘণ্টার মধ্যে উত্তর পাবেন; হোয়াটসঅ্যাপ সাধারণত দ্রুত।"}
           </p>
           <div className="mt-5 flex flex-col sm:flex-row items-center justify-center gap-3.5">
-            <Button asChild size="lg" className="gradient-primary text-white rounded-2xl shadow-md shadow-cyan-500/20">
+            <Button asChild size="lg" className="bg-emerald-600 hover:bg-emerald-500 text-white rounded-2xl shadow-md shadow-emerald-500/20">
               <a
-                href="https://signal.me/#p/+8801518961899"
+                href="https://wa.me/8801518961899"
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                <Shield className="mr-2 h-4 w-4" />
-                <span>{isEnglish ? "Message on Signal (+880 1518 961899)" : "সিগন্যালে মেসেজ করুন"}</span>
+                <MessageCircle className="mr-2 h-4 w-4" />
+                <span>{isEnglish ? "Message on WhatsApp (+880 1518 961899)" : "হোয়াটসঅ্যাপে মেসেজ করুন"}</span>
               </a>
             </Button>
             <Button

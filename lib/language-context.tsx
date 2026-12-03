@@ -149,10 +149,10 @@ export const translations: Translations = {
   businessHours: { en: "Business Hours", bn: "ব্যবসায়িক সময়" },
   followUs: { en: "Follow Us", bn: "আমাদের ফলো করুন" },
   fastestResponse: { en: "Fastest Response", bn: "দ্রুততম প্রতিক্রিয়া" },
-  instantSupport: { en: "Message us directly on Signal", bn: "সিগন্যালে সরাসরি মেসেজ করুন" },
-  chatOnWhatsApp: { en: "Message on Signal", bn: "সিগন্যালে মেসেজ করুন" },
+  instantSupport: { en: "Message us directly on WhatsApp", bn: "হোয়াটসঅ্যাপে সরাসরি মেসেজ করুন" },
+  chatOnWhatsApp: { en: "Message on WhatsApp", bn: "হোয়াটসঅ্যাপে মেসেজ করুন" },
   sendUsMessage: { en: "Send Us a Message", bn: "আমাদের একটি বার্তা পাঠান" },
-  formDescription: { en: "Fill out the form below to open a prefilled email. Reply within 24 hours; Signal is usually faster.", bn: "নিচের ফর্মটি পূরণ করে ইমেইল পাঠান। ২৪ ঘন্টার মধ্যে উত্তর পাবেন; সিগন্যালে সাধারণত আরও দ্রুত উত্তর দেওয়া হয়।" },
+  formDescription: { en: "Fill out the form below to open a prefilled email. Reply within 24 hours; WhatsApp is usually faster.", bn: "নিচের ফর্মটি পূরণ করে ইমেইল পাঠান। ২৪ ঘন্টার মধ্যে উত্তর পাবেন; হোয়াটসঅ্যাপে সাধারণত আরও দ্রুত উত্তর দেওয়া হয়।" },
   firstName: { en: "First Name", bn: "প্রথম নাম" },
   lastName: { en: "Last Name", bn: "শেষ নাম" },
   emailAddress: { en: "Email Address", bn: "ইমেইল ঠিকানা" },
@@ -270,8 +270,8 @@ export const translations: Translations = {
   storyReelAds: { en: "Story and Reel ads", bn: "স্টোরি এবং রিল বিজ্ঞাপন" },
   
   // Contact Page Extended
-  typicallyReplies: { en: "Reply within 24 hours; Signal is usually faster", bn: "২৪ ঘন্টার মধ্যে উত্তর পাবেন; সিগন্যালে সাধারণত আরও দ্রুত উত্তর দেওয়া হয়" },
-  chatOnWhatsAppNow: { en: "Message on Signal", bn: "সিগন্যালে মেসেজ করুন" },
+  typicallyReplies: { en: "Reply within 24 hours; WhatsApp is usually faster", bn: "২৪ ঘন্টার মধ্যে উত্তর পাবেন; হোয়াটসঅ্যাপে সাধারণত আরও দ্রুত উত্তর দেওয়া হয়" },
+  chatOnWhatsAppNow: { en: "Message on WhatsApp", bn: "হোয়াটসঅ্যাপে মেসেজ করুন" },
   
   // Portfolio Page Extended
   allCategories: { en: "All", bn: "সব" },

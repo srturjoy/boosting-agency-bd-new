@@ -1572,24 +1572,15 @@ function BulkUploadCampaignSection({
                   </div>
                   <div className="flex flex-wrap items-center justify-stretch sm:justify-end gap-2 w-full sm:w-auto">
                     <a
-                      href="https://signal.me/#p/+8801518961899"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="flex-1 sm:flex-initial inline-flex items-center justify-center gap-1.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs px-4 py-2 shadow-sm transition-all"
-                    >
-                      <Shield className="h-4 w-4 shrink-0" />
-                      <span>Message on Signal</span>
-                    </a>
-                    <a
                       href={`https://wa.me/8801518961899?text=${encodeURIComponent(
                         `Hello Boosting Agency BD, I saw your "${selectedCampaign.title}" result (${selectedCampaign.results} at ${selectedCampaign.costPerResult}) and want to discuss running campaigns for my business.`
                       )}`}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="flex-1 sm:flex-initial inline-flex items-center justify-center gap-1.5 rounded-xl border border-border bg-secondary/70 hover:bg-secondary text-foreground font-semibold text-xs px-3 py-2 transition-all"
+                      className="flex-1 sm:flex-initial inline-flex items-center justify-center gap-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs px-4 py-2 shadow-sm transition-all"
                     >
-                      <MessageCircle className="h-3.5 w-3.5 text-emerald-500 shrink-0" />
-                      <span>WhatsApp</span>
+                      <MessageCircle className="h-4 w-4 shrink-0" />
+                      <span>Message on WhatsApp</span>
                     </a>
                     <Button
                       type="button"
@@ -2141,7 +2132,7 @@ export function PortfolioContent() {
                   </div>
                 </div>
 
-                {/* Signal & Secondary WhatsApp Consultation Action */}
+                {/* WhatsApp Consultation Action */}
                 <div className="pt-4 border-t border-border flex flex-col sm:flex-row items-center justify-between gap-4">
                   <p className="text-xs text-muted-foreground text-center sm:text-left">
                     {isEnglish
@@ -2150,24 +2141,15 @@ export function PortfolioContent() {
                   </p>
                   <div className="flex flex-wrap items-center gap-2 shrink-0">
                     <a
-                      href="https://signal.me/#p/+8801518961899"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs px-5 py-3 shadow-md shadow-blue-500/20 transition-all hover:scale-105"
-                    >
-                      <Shield className="h-4 w-4" />
-                      <span>{isEnglish ? "Message on Signal" : "সিগন্যালে মেসেজ করুন"}</span>
-                    </a>
-                    <a
                       href={`https://wa.me/8801518961899?text=${encodeURIComponent(
                         `Hello Boosting Agency BD, I saw your client project "${selectedClient.name}" and would like to discuss digital marketing services.`
                       )}`}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1.5 rounded-xl border border-border bg-secondary/70 hover:bg-secondary text-foreground font-semibold text-xs px-3 py-2.5 transition-all"
+                      className="inline-flex items-center gap-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs px-5 py-3 shadow-md shadow-emerald-500/20 transition-all hover:scale-105"
                     >
-                      <MessageCircle className="h-3.5 w-3.5 text-emerald-500" />
-                      <span>WhatsApp</span>
+                      <MessageCircle className="h-4 w-4" />
+                      <span>{isEnglish ? "Message on WhatsApp" : "হোয়াটসঅ্যাপে মেসেজ করুন"}</span>
                     </a>
                   </div>
                 </div>

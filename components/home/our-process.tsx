@@ -11,7 +11,7 @@ import {
   Sliders,
   BarChart3,
   ArrowRight,
-  Shield,
+  MessageCircle,
   Layers,
 } from "lucide-react"
 import { useLanguage } from "@/lib/language-context"
@@ -165,12 +165,12 @@ export function OurProcess() {
           </Button>
           <Button asChild size="lg" variant="outline" className="rounded-xl sm:rounded-2xl border-border hover:bg-secondary text-xs sm:text-sm h-10 sm:h-11">
             <a
-              href="https://signal.me/#p/+8801518961899"
+              href="https://wa.me/8801518961899"
               target="_blank"
               rel="noopener noreferrer"
             >
-              <Shield className="mr-2 h-4 w-4 text-cyan-500" />
-              <span>{isEnglish ? "Discuss on Signal" : "সিগন্যালে আলোচনা করুন"}</span>
+              <MessageCircle className="mr-2 h-4 w-4 text-emerald-500" />
+              <span>{isEnglish ? "Discuss on WhatsApp" : "হোয়াটসঅ্যাপে আলোচনা করুন"}</span>
             </a>
           </Button>
         </ScrollReveal>

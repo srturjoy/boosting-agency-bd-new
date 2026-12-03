@@ -31,10 +31,10 @@ export default function ContactPage() {
 
   const contactInfo = [
     {
-      icon: Shield,
-      title: isEnglish ? "Signal (Primary Chat)" : "সিগন্যাল (প্রাথমিক চ্যাট)",
+      icon: MessageSquare,
+      title: isEnglish ? "WhatsApp (Primary Chat)" : "হোয়াটসঅ্যাপ (প্রাথমিক চ্যাট)",
       details: "+880 1518 961899",
-      href: "https://signal.me/#p/+8801518961899",
+      href: "https://wa.me/8801518961899",
     },
     {
       icon: Mail,
@@ -49,10 +49,10 @@ export default function ContactPage() {
       href: "tel:+8801518961899",
     },
     {
-      icon: MessageSquare,
-      title: isEnglish ? "WhatsApp (Secondary)" : "হোয়াটসঅ্যাপ (বিকল্প)",
+      icon: Shield,
+      title: isEnglish ? "Signal" : "সিগন্যাল",
       details: "+880 1518 961899",
-      href: "https://wa.me/8801518961899",
+      href: "https://signal.me/#p/+8801518961899",
     },
     {
       icon: MapPin,
@@ -258,40 +258,40 @@ ${cleanMessage}
                 </div>
               </div>
 
-              {/* Signal Primary CTA */}
+              {/* WhatsApp Primary CTA */}
               <div className="mt-8">
-                <Card className="border-2 border-cyan-500/70 bg-cyan-500/10 shadow-lg shadow-cyan-500/15 relative overflow-hidden">
-                  <div className="absolute top-0 right-0 w-32 h-32 bg-cyan-500/15 rounded-full -translate-y-1/2 translate-x-1/2" />
-                  <div className="absolute bottom-0 left-0 w-24 h-24 bg-blue-500/10 rounded-full translate-y-1/2 -translate-x-1/2" />
+                <Card className="border-2 border-emerald-500/70 bg-emerald-500/10 shadow-lg shadow-emerald-500/15 relative overflow-hidden">
+                  <div className="absolute top-0 right-0 w-32 h-32 bg-emerald-500/15 rounded-full -translate-y-1/2 translate-x-1/2" />
+                  <div className="absolute bottom-0 left-0 w-24 h-24 bg-teal-500/10 rounded-full translate-y-1/2 -translate-x-1/2" />
                   <CardContent className="p-6 relative">
                     <div className="flex items-center gap-4">
-                      <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full gradient-primary text-white shadow-lg">
-                        <Shield className="h-7 w-7" />
+                      <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-emerald-600 text-white shadow-lg">
+                        <MessageSquare className="h-7 w-7" />
                       </div>
                       <div>
                         <h3 className="text-lg font-bold text-foreground">{t("fastestResponse")}</h3>
                         <p className="text-sm text-muted-foreground">{t("instantSupport")}</p>
-                        <p className="text-xs text-cyan-600 dark:text-cyan-400 font-medium mt-1">{t("typicallyReplies")}</p>
+                        <p className="text-xs text-emerald-600 dark:text-emerald-400 font-medium mt-1">{t("typicallyReplies")}</p>
                       </div>
                     </div>
                     <a
-                      href="https://signal.me/#p/+8801518961899"
+                      href="https://wa.me/8801518961899"
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="mt-4 flex items-center justify-center gap-2 w-full py-3.5 px-6 gradient-primary text-white font-semibold rounded-xl transition-all duration-300 hover:shadow-lg hover:shadow-cyan-500/30 hover:scale-[1.01]"
+                      className="mt-4 flex items-center justify-center gap-2 w-full py-3.5 px-6 bg-emerald-600 hover:bg-emerald-500 text-white font-semibold rounded-xl transition-all duration-300 hover:shadow-lg hover:shadow-emerald-500/30 hover:scale-[1.01]"
                     >
-                      <Shield className="h-5 w-5" />
-                      <span>{isEnglish ? "Message on Signal (+880 1518 961899)" : "সিগন্যালে মেসেজ করুন (+৮৮০ ১৫১৮ ৯৬১৮৯৯)"}</span>
+                      <MessageSquare className="h-5 w-5" />
+                      <span>{isEnglish ? "Chat on WhatsApp (+880 1518 961899)" : "হোয়াটসঅ্যাপে মেসেজ করুন (+৮৮০ ১৫১৮ ৯৬১৮৯৯)"}</span>
                     </a>
                     <div className="mt-3 text-center">
                       <a
-                        href="https://wa.me/8801518961899"
+                        href="https://signal.me/#p/+8801518961899"
                         target="_blank"
                         rel="noopener noreferrer"
                         className="inline-flex items-center gap-1.5 text-xs text-muted-foreground hover:text-foreground transition-colors"
                       >
-                        <MessageSquare className="h-3.5 w-3.5" />
-                        <span>{isEnglish ? "Secondary option: WhatsApp (+880 1518 961899)" : "বিকল্প মাধ্যম: হোয়াটসঅ্যাপ (+৮৮০ ১৫১৮ ৯৬১৮৯৯)"}</span>
+                        <Shield className="h-3.5 w-3.5" />
+                        <span>{isEnglish ? "Secondary option: Signal (+880 1518 961899)" : "বিকল্প মাধ্যম: সিগন্যাল (+৮৮০ ১৫১৮ ৯৬১৮৯৯)"}</span>
                       </a>
                     </div>
                   </CardContent>

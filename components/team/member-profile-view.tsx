@@ -226,24 +226,24 @@ export function MemberProfileView({ member }: MemberProfileViewProps) {
               )}
 
               <a
-                href="https://signal.me/#p/+8801518961899"
+                href={`https://wa.me/8801518961899?text=${encodeURIComponent(member.whatsappMessage)}`}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-full inline-flex items-center justify-center gap-2 rounded-2xl bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-bold text-xs sm:text-sm py-3 px-5 shadow-lg shadow-cyan-500/20 transition-all hover:scale-[1.02] cursor-pointer"
+                className="w-full inline-flex items-center justify-center gap-2 rounded-2xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs sm:text-sm py-3 px-5 shadow-lg shadow-emerald-500/20 transition-all hover:scale-[1.02] cursor-pointer"
               >
-                <Shield className="h-4 w-4" />
-                <span>{isEnglish ? "Message on Signal" : "সিগন্যালে মেসেজ পাঠান"}</span>
+                <MessageCircle className="h-4 w-4" />
+                <span>{isEnglish ? "Message on WhatsApp" : "হোয়াটসঅ্যাপে মেসেজ পাঠান"}</span>
               </a>
 
               <div className="flex items-center justify-between text-[11px] text-slate-400 pt-1">
                 <a
-                  href={`https://wa.me/8801518961899?text=${encodeURIComponent(member.whatsappMessage)}`}
+                  href="https://signal.me/#p/+8801518961899"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-1 hover:text-cyan-400 transition-colors underline underline-offset-2"
                 >
-                  <MessageCircle className="h-3 w-3" />
-                  <span>{isEnglish ? "Secondary: WhatsApp" : "বিকল্প: হোয়াটসঅ্যাপ"}</span>
+                  <Shield className="h-3 w-3" />
+                  <span>{isEnglish ? "Secondary: Signal" : "বিকল্প: সিগন্যাল"}</span>
                 </a>
                 <span>{isEnglish ? "Reply within 24 hours" : "২৪ ঘণ্টার মধ্যে রিপ্লাই"}</span>
               </div>
@@ -772,14 +772,14 @@ export function MemberProfileView({ member }: MemberProfileViewProps) {
                     <ArrowRight className="ml-1.5 h-3.5 w-3.5" />
                   </Link>
                 </Button>
-                <Button asChild variant="outline" className="rounded-xl border-cyan-500/40 text-cyan-600 dark:text-cyan-400 hover:bg-cyan-500/10 cursor-pointer">
+                <Button asChild variant="outline" className="rounded-xl border-emerald-500/40 text-emerald-600 dark:text-emerald-400 hover:bg-emerald-500/10 cursor-pointer">
                   <a
-                    href="https://signal.me/#p/+8801518961899"
+                    href={`https://wa.me/8801518961899?text=${encodeURIComponent(member.whatsappMessage)}`}
                     target="_blank"
                     rel="noopener noreferrer"
                   >
-                    <Shield className="h-4 w-4 mr-1" />
-                    <span>Signal</span>
+                    <MessageCircle className="h-4 w-4 mr-1" />
+                    <span>WhatsApp</span>
                   </a>
                 </Button>
               </div>

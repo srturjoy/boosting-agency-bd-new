@@ -13,7 +13,7 @@ import {
   ArrowRight, 
   ShieldCheck, 
   CheckCircle2, 
-  Shield,
+  MessageCircle,
   Mail,
   Sparkles,
   GraduationCap,
@@ -240,16 +240,16 @@ export function FounderCeoSpotlight() {
               <Button
                 asChild
                 variant="ghost"
-                className="rounded-xl text-cyan-600 dark:text-cyan-400 hover:bg-cyan-500/10 text-xs sm:text-sm font-semibold cursor-pointer h-11 px-4"
+                className="rounded-xl text-emerald-600 dark:text-emerald-400 hover:bg-emerald-500/10 text-xs sm:text-sm font-semibold cursor-pointer h-11 px-4"
               >
                 <a
-                  href="https://signal.me/#p/+8801518961899"
+                  href="https://wa.me/8801518961899"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2"
                 >
-                  <Shield className="h-4 w-4" />
-                  <span>{isEnglish ? "Signal Consultation" : "সিগন্যালে পরামর্শ"}</span>
+                  <MessageCircle className="h-4 w-4" />
+                  <span>{isEnglish ? "WhatsApp" : "হোয়াটসঅ্যাপ"}</span>
                 </a>
               </Button>
 

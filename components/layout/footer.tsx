@@ -109,9 +109,9 @@ export function Footer() {
                 </a>
               </li>
               <li>
-                <a href="https://signal.me/#p/+8801518961899" target="_blank" rel="noopener noreferrer" className="flex items-start gap-3 text-sm text-slate-200 hover:text-white transition-colors font-medium">
-                  <Shield className="h-4 w-4 mt-0.5 shrink-0 text-cyan-400" />
-                  <span>{isEnglish ? "Signal: +880 1518 961899" : "সিগন্যাল: +৮৮০ ১৫১৮ ৯৬১৮৯৯"}</span>
+                <a href="https://wa.me/8801518961899" target="_blank" rel="noopener noreferrer" className="flex items-start gap-3 text-sm text-slate-200 hover:text-white transition-colors font-medium">
+                  <MessageSquare className="h-4 w-4 mt-0.5 shrink-0 text-emerald-400" />
+                  <span>{isEnglish ? "WhatsApp: +880 1518 961899" : "হোয়াটসঅ্যাপ: +৮৮০ ১৫১৮ ৯৬১৮৯৯"}</span>
                 </a>
               </li>
               <li>
@@ -121,9 +121,9 @@ export function Footer() {
                 </a>
               </li>
               <li>
-                <a href="https://wa.me/8801518961899" target="_blank" rel="noopener noreferrer" className="flex items-start gap-3 text-xs text-slate-400 hover:text-slate-200 transition-colors">
-                  <MessageSquare className="h-4 w-4 mt-0.5 shrink-0 text-slate-400" />
-                  <span>{isEnglish ? "WhatsApp (Secondary): +880 1518 961899" : "হোয়াটসঅ্যাপ (বিকল্প): +৮৮০ ১৫১৮ ৯৬১৮৯৯"}</span>
+                <a href="https://signal.me/#p/+8801518961899" target="_blank" rel="noopener noreferrer" className="flex items-start gap-3 text-xs text-slate-400 hover:text-slate-200 transition-colors">
+                  <Shield className="h-4 w-4 mt-0.5 shrink-0 text-slate-400" />
+                  <span>{isEnglish ? "Signal: +880 1518 961899" : "সিগন্যাল: +৮৮০ ১৫১৮ ৯৬১৮৯৯"}</span>
                 </a>
               </li>
               <li>

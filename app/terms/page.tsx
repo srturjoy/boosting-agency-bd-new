@@ -17,6 +17,7 @@ import {
   Phone,
   Mail,
   Shield,
+  MessageCircle,
   MapPin,
   ChevronRight,
   ExternalLink,
@@ -337,19 +338,19 @@ export default function TermsAndConditionsPage() {
               </h3>
               <p className="mt-2 text-sm leading-relaxed text-slate-300">
                 {isEnglish
-                  ? "Reply within 24 hours; Signal is usually faster. Office hours: Sat – Thu, 9:00 AM – 6:00 PM | Friday: Closed (Asia/Dhaka, GMT+6). Reach out for unspent budget refunds, NDAs, or custom agreements."
-                  : "২৪ ঘণ্টার মধ্যে উত্তর পাবেন; সিগন্যালে সাধারণত আরও দ্রুত সাড়া পাওয়া যায়। অফিস সময়: শনি – বৃহস্পতি সকাল ৯:০০ – সন্ধ্যা ৬:০০ | শুক্রবার: বন্ধ (Asia/Dhaka, GMT+6)।"}
+                  ? "Reply within 24 hours; WhatsApp is usually faster. Office hours: Sat – Thu, 9:00 AM – 6:00 PM | Friday: Closed (Asia/Dhaka, GMT+6). Reach out for unspent budget refunds, NDAs, or custom agreements."
+                  : "২৪ ঘণ্টার মধ্যে উত্তর পাবেন; হোয়াটসঅ্যাপে সাধারণত আরও দ্রুত সাড়া পাওয়া যায়। অফিস সময়: শনি – বৃহস্পতি সকাল ৯:০০ – সন্ধ্যা ৬:০০ | শুক্রবার: বন্ধ (Asia/Dhaka, GMT+6)।"}
               </p>
 
               <div className="mt-6 flex flex-wrap gap-3">
                 <a
-                  href="https://signal.me/#p/+8801518961899"
+                  href="https://wa.me/8801518961899"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 rounded-xl bg-cyan-500 px-5 py-2.5 text-xs font-bold text-slate-950 transition-colors hover:bg-cyan-400"
+                  className="inline-flex items-center gap-2 rounded-xl bg-emerald-600 px-5 py-2.5 text-xs font-bold text-white transition-colors hover:bg-emerald-500"
                 >
-                  <Shield className="h-4 w-4" />
-                  <span>{isEnglish ? "Message on Signal" : "সিগন্যালে মেসেজ করুন"}</span>
+                  <MessageCircle className="h-4 w-4" />
+                  <span>{isEnglish ? "Message on WhatsApp" : "হোয়াটসঅ্যাপে মেসেজ করুন"}</span>
                 </a>
 
                 <a

@@ -25,15 +25,15 @@ export const faqList: FaqItem[] = faqJson as unknown as FaqItem[]
 export const policiesData = policiesJson as unknown as { policies: PolicyItem[] }
 export const contactData: ContactData = contactJson as unknown as ContactData
 
-const SIGNAL_URL = "https://signal.me/#p/+8801518961899"
+const WHATSAPP_URL = "https://wa.me/8801518961899"
 
-function buildWhatsAppAction(_messageEn: string, _messageBn: string): ActionLink {
+function buildWhatsAppAction(messageEn: string, _messageBn: string): ActionLink {
   return {
-    label_en: "Message on Signal (+880 1518 961899)",
-    label_bn: "সিগন্যালে মেসেজ করুন (+৮৮০ ১৫১৮ ৯৬১৮৯৯)",
-    url: SIGNAL_URL,
+    label_en: "Message on WhatsApp (+880 1518 961899)",
+    label_bn: "হোয়াটসঅ্যাপে মেসেজ করুন (+৮৮০ ১৫১৮ ৯৬১৮৯৯)",
+    url: `${WHATSAPP_URL}?text=${encodeURIComponent(messageEn)}`,
     isExternal: true,
-    type: "signal"
+    type: "whatsapp"
   }
 }
 
@@ -422,8 +422,8 @@ export function queryKnowledgeBase(query: string, currentLang: "en" | "bn" = "bn
   return {
     title_en: "How can Boosting Agency BD help you?",
     title_bn: "বুস্টিং এজেন্সি বিডি কীভাবে সাহায্য করতে পারে?",
-    text_en: `I couldn't find an exact match for your inquiry, but here is what our verified team can help you with:\n\n• **Meta Advertising:** Standard managed Meta ads at ৳145/USD, minimum $20 ($2/day) budget (~৳2,900).\n• **Dollar Top-up Only:** Dedicated account top-up at ৳135/USD.\n• **Analytics & Tracking:** Basic Pixel (৳500), Full CMS (৳3,000), Custom CAPI (৳5,000) - subject to verification.\n• **Creative & Branding:** Social media creative packages (15 static + 10 reels at ৳6,000).\n\nWould you like to connect directly with our team on Signal (+880 1518 961899) or email turjoy144@gmail.com? (Reply within 24 hours; Signal is usually faster.)`,
-    text_bn: `আপনার প্রশ্নের সরাসরি উত্তর খুঁজে পাইনি, তবে আমাদের টিম যেসব বিষয়ে আপনাকে সাহায্য করতে প্রস্তুত:\n\n• **মেটা বিজ্ঞাপন:** স্ট্যান্ডার্ড ম্যানেজড মেটা অ্যাডস ১৪৫ টাকা/USD, সর্বনিম্ন $২০ ($২/দিন) বাজেট (২,৯০০ টাকা)।\n• **ডলার টপ-আপ অনলি:** নির্ধারিত একাউন্ট টপ-আপ ১৩৫ টাকা/USD রেটে।\n• **ট্র্যাকিং ও পিক্সেল:** বেসিক পিক্সেল (৫০০ টাকা), ফুল সিএমএস (৩,০০০ টাকা), কাস্টম ট্র্যাকিং (৫,০০০ টাকা) — যাচাইসাপেক্ষ।\n• **ক্রিয়েটিভ প্যাকেজ:** ১৫টি স্ট্যাটিক + ১০টি রিলস ভিডিও প্যাকেজ (৬,০০০ টাকা)।\n\nআপনি এখনই আমাদের সিগন্যাল (+880 1518 961899) বা ইমেইল (turjoy144@gmail.com)-এ যোগাযোগ করতে পারেন। (২৪ ঘণ্টার মধ্যে উত্তর পাবেন; সিগন্যালে দ্রুত সাড়া পাওয়া যায়।)`,
+    text_en: `I couldn't find an exact match for your inquiry, but here is what our verified team can help you with:\n\n• **Meta Advertising:** Standard managed Meta ads at ৳145/USD, minimum $20 ($2/day) budget (~৳2,900).\n• **Dollar Top-up Only:** Dedicated account top-up at ৳135/USD.\n• **Analytics & Tracking:** Basic Pixel (৳500), Full CMS (৳3,000), Custom CAPI (৳5,000) - subject to verification.\n• **Creative & Branding:** Social media creative packages (15 static + 10 reels at ৳6,000).\n\nWould you like to connect directly with our team on WhatsApp (+880 1518 961899) or email turjoy144@gmail.com? (Reply within 24 hours; WhatsApp is usually faster.)`,
+    text_bn: `আপনার প্রশ্নের সরাসরি উত্তর খুঁজে পাইনি, তবে আমাদের টিম যেসব বিষয়ে আপনাকে সাহায্য করতে প্রস্তুত:\n\n• **মেটা বিজ্ঞাপন:** স্ট্যান্ডার্ড ম্যানেজড মেটা অ্যাডস ১৪৫ টাকা/USD, সর্বনিম্ন $২০ ($২/দিন) বাজেট (২,৯০০ টাকা)।\n• **ডলার টপ-আপ অনলি:** নির্ধারিত একাউন্ট টপ-আপ ১৩৫ টাকা/USD রেটে।\n• **ট্র্যাকিং ও পিক্সেল:** বেসিক পিক্সেল (৫০০ টাকা), ফুল সিএমএস (৩,০০০ টাকা), কাস্টম ট্র্যাকিং (৫,০০০ টাকা) — যাচাইসাপেক্ষ।\n• **ক্রিয়েটিভ প্যাকেজ:** ১৫টি স্ট্যাটিক + ১০টি রিলস ভিডিও প্যাকেজ (৬,০০০ টাকা)।\n\nআপনি এখনই আমাদের হোয়াটসঅ্যাপ (+880 1518 961899) বা ইমেইল (turjoy144@gmail.com)-এ যোগাযোগ করতে পারেন। (২৪ ঘণ্টার মধ্যে উত্তর পাবেন; হোয়াটসঅ্যাপে দ্রুত সাড়া পাওয়া যায়।)`,
     confidence: 40,
     matchedCategory: "General Help",
     actions: [

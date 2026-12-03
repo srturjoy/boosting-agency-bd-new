@@ -49,17 +49,17 @@ export function processUserQuery(
     const clarificationAnswer: SearchAnswer = {
       title_en: "Which service would you like to inquire about?",
       title_bn: "আপনি কোন সার্ভিস বা বাজেট সম্পর্কে জানতে চান?",
-      text_en: "Could you please specify which service or pricing details you are inquiring about?\n\n• **Meta Advertising:** Managed ads at ৳145/USD (Minimum $20 budget = ৳2,900).\n• **Dollar Top-up Only:** Account funding at ৳135/USD.\n• **Tracking & Pixel:** Setup starting from ৳500 to ৳5,000.\n• **Office & Contact:** Mirpur, Dhaka-1216, Bangladesh (Signal: +880 1518 961899 · Email: turjoy144@gmail.com).",
-      text_bn: "দয়া করে নির্দিষ্ট করে জানান আপনি কোন সার্ভিস বা খরচের বিবরণ জানতে চাচ্ছেন?\n\n• **মেটা বিজ্ঞাপন:** ম্যানেজড অ্যাডস প্রতি ডলার ১৪৫ টাকা (সর্বনিম্ন $২০ বা ২,৯০০ টাকা বাজেট)।\n• **ডলার টপ-আপ অনলি:** একাউন্ট ব্যালেন্স প্রতি ডলার ১৩৫ টাকা।\n• **পিক্সেল ও ট্র্যাকিং:** সেটআপ ৫০০ থেকে ৫,০০০ টাকা (যাচাইসাপেক্ষ)।\n• **অফিস ও যোগাযোগ:** মিরপুর, ঢাকা-১২১৬, বাংলাদেশ (সিগন্যাল: +880 1518 961899 · ইমেইল: turjoy144@gmail.com)।",
+      text_en: "Could you please specify which service or pricing details you are inquiring about?\n\n• **Meta Advertising:** Managed ads at ৳145/USD (Minimum $20 budget = ৳2,900).\n• **Dollar Top-up Only:** Account funding at ৳135/USD.\n• **Tracking & Pixel:** Setup starting from ৳500 to ৳5,000.\n• **Office & Contact:** Mirpur, Dhaka-1216, Bangladesh (WhatsApp: +880 1518 961899 · Email: turjoy144@gmail.com).",
+      text_bn: "দয়া করে নির্দিষ্ট করে জানান আপনি কোন সার্ভিস বা খরচের বিবরণ জানতে চাচ্ছেন?\n\n• **মেটা বিজ্ঞাপন:** ম্যানেজড অ্যাডস প্রতি ডলার ১৪৫ টাকা (সর্বনিম্ন $২০ বা ২,৯০০ টাকা বাজেট)।\n• **ডলার টপ-আপ অনলি:** একাউন্ট ব্যালেন্স প্রতি ডলার ১৩৫ টাকা।\n• **পিক্সেল ও ট্র্যাকিং:** সেটআপ ৫০০ থেকে ৫,০০০ টাকা (যাচাইসাপেক্ষ)।\n• **অফিস ও যোগাযোগ:** মিরপুর, ঢাকা-১২১৬, বাংলাদেশ (হোয়াটসঅ্যাপ: +880 1518 961899 · ইমেইল: turjoy144@gmail.com)।",
       confidence: 100,
       matchedCategory: "Clarification",
       actions: [
         {
-          label_en: "Signal Consultation",
-          label_bn: "সিগন্যালে পরামর্শ",
-          url: "https://signal.me/#p/+8801518961899",
+          label_en: "WhatsApp Consultation",
+          label_bn: "হোয়াটসঅ্যাপে পরামর্শ",
+          url: "https://wa.me/8801518961899",
           isExternal: true,
-          type: "signal"
+          type: "whatsapp"
         }
       ],
       suggestedQuestions: [

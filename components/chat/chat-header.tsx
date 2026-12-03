@@ -1,6 +1,6 @@
 "use client"
 
-import { Bot, X, Globe, Sparkles, RotateCcw, Shield } from "lucide-react"
+import { Bot, X, Globe, Sparkles, RotateCcw, MessageCircle } from "lucide-react"
 import { Button } from "@/components/ui/button"
 
 interface ChatHeaderProps {
@@ -56,17 +56,17 @@ export function ChatHeader({
             </Button>
           )}
 
-          {/* Direct Signal Action */}
+          {/* Direct WhatsApp Action */}
           <a
-            href="https://signal.me/#p/+8801518961899"
+            href="https://wa.me/8801518961899"
             target="_blank"
             rel="noopener noreferrer"
-            className="h-8 px-2 text-xs font-semibold bg-cyan-500/25 hover:bg-cyan-500/40 text-white rounded-lg flex items-center gap-1 transition-colors cursor-pointer border border-cyan-300/40 shadow-xs"
-            title={isEn ? "Chat on Signal (+880 1518 961899)" : "সিগন্যালে কথা বলুন"}
-            aria-label="Direct Signal Chat"
+            className="h-8 px-2 text-xs font-semibold bg-emerald-500/25 hover:bg-emerald-500/40 text-white rounded-lg flex items-center gap-1 transition-colors cursor-pointer border border-emerald-300/40 shadow-xs"
+            title={isEn ? "Chat on WhatsApp (+880 1518 961899)" : "হোয়াটসঅ্যাপে কথা বলুন"}
+            aria-label="Direct WhatsApp Chat"
           >
-            <Shield className="w-3.5 h-3.5 text-cyan-200" />
-            <span className="hidden sm:inline">Signal</span>
+            <MessageCircle className="w-3.5 h-3.5 text-emerald-200" />
+            <span className="hidden sm:inline">WhatsApp</span>
           </a>
 
           {/* Language Toggle */}
