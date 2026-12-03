@@ -525,8 +525,8 @@ export const existingBlogPosts: BlogPost[] = [
     readTime: "10 min read",
     readTimeBn: "১০ মিনিট পড়ুন",
     category: "Paid Advertising",
-    author: "Mohidul Islam Sojib",
-    authorRole: "Head of Performance Marketing & Strategy",
+    author: "Boosting Agency BD Strategy Team",
+    authorRole: "Paid Media & Performance Specialists",
     targetKeywords: ["Google Ads vs Meta Ads", "PPC Advertising Bangladesh", "Paid Media ROI"],
     externalLinks: ["Google Ads", "Meta Business"],
     internalLinks: [

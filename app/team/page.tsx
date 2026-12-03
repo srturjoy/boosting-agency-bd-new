@@ -10,13 +10,12 @@ import { LeadershipNetworkContainer } from "@/components/about/leadership-networ
 
 export const metadata = {
   title: "Meet Our Team & Growth Experts",
-  description: "Meet the executive leadership and performance marketing specialists driving scalable business growth at Boosting Agency BD: Siddiqur Rahman Turjoy, Joynal Abedin (Joy), Mohidul Islam Sojib, Abir Islam Joy, and Azom.",
+  description: "Meet the executive leadership and performance marketing specialists driving scalable business growth at Boosting Agency BD: Siddiqur Rahman Turjoy, Joynal Abedin (Joy), Abir Islam Joy, and Azom.",
   keywords: [
     "Boosting Agency BD team",
     "Siddiqur Rahman Turjoy",
     "Joynal Abedin Joy",
     "Joynal Abedin",
-    "Mohidul Islam Sojib",
     "Abir Islam Joy",
     "Azom Boosting Agency BD",
     "Digital Marketing Experts Bangladesh",
@@ -163,19 +162,19 @@ export default function TeamPage() {
         {/* Founder & CEO Spotlight on Top */}
         <FounderCeoSpotlight />
 
-        {/* Complete Team Roster Grid (All 5 Experts) */}
+        {/* Complete Team Roster Grid (All 4 Experts) */}
         <section className="pt-4 relative z-10">
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             <div className="mx-auto max-w-2xl text-center mb-10 px-6 py-4 rounded-2xl bg-background/85 backdrop-blur-md border border-cyan-500/20 shadow-sm">
               <h2 className="text-2xl sm:text-3xl font-bold text-foreground">
-                Leadership &amp; Growth Specialist Team (5 Experts)
+                Leadership &amp; Growth Specialist Team (4 Experts)
               </h2>
               <p className="mt-2 text-xs sm:text-sm text-muted-foreground">
-                All 5 leadership and growth specialists driving media buying, tracking, web apps, AI automation, and store scaling.
+                All 4 leadership and growth specialists driving media buying, tracking, web apps, AI automation, and store scaling.
               </p>
             </div>
 
-            <div className="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-5 gap-3.5 sm:gap-5">
+            <div className="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-4 gap-3.5 sm:gap-5">
               {TEAM_MEMBERS.map((member) => (
                 <Card
                   key={member.id}

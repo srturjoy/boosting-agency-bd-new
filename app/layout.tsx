@@ -195,9 +195,6 @@ const jsonLd = {
           "@id": "https://boostingagencyofficial.site/team/joynal-abedin-joy#person"
         },
         {
-          "@id": "https://boostingagencyofficial.site/team/mohidul-islam-sojib#person"
-        },
-        {
           "@id": "https://boostingagencyofficial.site/team/abir-islam-joy#person"
         },
         {
@@ -494,38 +491,6 @@ const jsonLd = {
       },
       "sameAs": [
         "https://boostingagencyofficial.site/team/joynal-abedin-joy"
-      ]
-    },
-    {
-      "@type": "Person",
-      "@id": "https://boostingagencyofficial.site/team/mohidul-islam-sojib#person",
-      "name": "Mohidul Islam Sojib",
-      "givenName": "Mohidul",
-      "familyName": "Islam",
-      "additionalName": "Sojib",
-      "alternateName": [
-        "Mohidul Islam (Sojib)",
-        "Mohidul Islam",
-        "মহিদুল ইসলাম সজীব"
-      ],
-      "url": "https://boostingagencyofficial.site/team/mohidul-islam-sojib",
-      "jobTitle": "Head of Performance Marketing & Strategy",
-      "worksFor": {
-        "@id": "https://boostingagencyofficial.site/#organization"
-      },
-      "image": {
-        "@type": "ImageObject",
-        "@id": "https://boostingagencyofficial.site/images/team/mohidul-islam-sojib.webp#primaryimage",
-        "url": "https://boostingagencyofficial.site/images/team/mohidul-islam-sojib.webp",
-        "contentUrl": "https://boostingagencyofficial.site/images/team/mohidul-islam-sojib.webp",
-        "name": "Mohidul Islam Sojib — Head of Performance Marketing & Strategy at Boosting Agency BD",
-        "caption": "Mohidul Islam Sojib, Head of Performance Marketing & Strategy at Boosting Agency BD",
-        "width": 800,
-        "height": 1000,
-        "encodingFormat": "image/webp"
-      },
-      "sameAs": [
-        "https://boostingagencyofficial.site/team/mohidul-islam-sojib"
       ]
     },
     {

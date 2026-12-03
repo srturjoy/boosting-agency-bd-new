@@ -23,7 +23,7 @@ import {
 import { useLanguage } from "@/lib/language-context"
 import { TEAM_MEMBERS, TeamMember } from "@/data/team"
 
-// Keep export for compatibility while displaying all 5 experts in the team roster
+// Keep export for compatibility while displaying all 4 experts in the team roster
 export const SPECIALIST_MEMBERS = TEAM_MEMBERS
 
 // Duplicate list for infinite smooth marquee
@@ -307,9 +307,9 @@ export function TeamCarousel() {
           ))}
         </div>
       ) : (
-        /* RENDER VIEW 2: RESPONSIVE GRID (ALL 5 EXPERTS) */
+        /* RENDER VIEW 2: RESPONSIVE GRID (ALL 4 EXPERTS) */
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 relative z-10">
-          <div className="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-5 gap-3.5 sm:gap-5">
+          <div className="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-4 gap-3.5 sm:gap-5">
             {TEAM_MEMBERS.map((member) => (
               <Card 
                 key={member.id} 
