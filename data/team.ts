@@ -536,7 +536,7 @@ Through Boosting Agency BD, my goal is to bring marketing, branding, analytics, 
     whatsappMessage: "Hello Boosting Agency BD, I would like to schedule a strategy consultation with Founder Siddiqur Rahman Turjoy.",
     email: "turjoy144@gmail.com",
     phone: "+8801518961899",
-    website: "https://turjoy.boostingagencyofficial.site/",
+    website: "https://turjoy.site/",
     defaultImages: [
       {
         url: "/images/team/siddiqur-rahman-turjoy.webp",

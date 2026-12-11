@@ -1,7 +1,7 @@
 # ==========================================================
 # Boosting Agency BD — Robots.txt
 # Primary Domain: https://boostingagencyofficial.site
-# Founder & CEO Portal: https://turjoy.boostingagencyofficial.site
+# Founder & CEO Portal: https://turjoy.site/
 # Service Catalog Portal: https://service.boostingagencyofficial.site
 # ==========================================================
 

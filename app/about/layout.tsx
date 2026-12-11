@@ -62,7 +62,7 @@ const aboutPageSchema = {
         const imageUrl = imgPath.startsWith("http") ? imgPath : `https://boostingagencyofficial.site${imgPath}`
         return {
           "@type": "Person",
-          "@id": member.id === "siddiqur-rahman-turjoy" ? "https://turjoy.boostingagencyofficial.site/#person" : `${profileUrl}#person`,
+          "@id": member.id === "siddiqur-rahman-turjoy" ? "https://turjoy.site/#person" : `${profileUrl}#person`,
           name: member.name,
           jobTitle: member.role,
           url: profileUrl,

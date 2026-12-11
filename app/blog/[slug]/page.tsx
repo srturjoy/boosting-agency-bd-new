@@ -89,7 +89,7 @@ export default async function BlogPostPage({ params }: Props) {
     "author": {
       "@type": post.author.includes("Team") ? "Organization" : "Person",
       "name": post.author,
-      "url": post.author.includes("Turjoy") ? "https://turjoy.boostingagencyofficial.site/" : "https://boostingagencyofficial.site",
+      "url": post.author.includes("Turjoy") ? "https://turjoy.site/" : "https://boostingagencyofficial.site",
     },
     "publisher": {
       "@type": "Organization",

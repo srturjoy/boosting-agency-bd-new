@@ -31,7 +31,7 @@ export function FounderCeoSpotlight() {
 
   const photoUrl = founder.defaultImages[0]?.url || "/images/team/siddiqur-rahman-turjoy.webp"
 
-  const websiteUrl = founder.website || "https://turjoy.boostingagencyofficial.site/"
+  const websiteUrl = founder.website || "https://turjoy.site/"
 
   const ambientParticles = [
     { top: "12%", left: "6%", size: 4, delay: "0s", color: "bg-cyan-400/70" },

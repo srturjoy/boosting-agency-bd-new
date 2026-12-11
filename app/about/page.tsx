@@ -57,7 +57,7 @@ export default function AboutPage() {
         "logo": "https://boostingagencyofficial.site/logo.webp",
         "founder": {
           "@type": "Person",
-          "@id": "https://turjoy.boostingagencyofficial.site/#person",
+          "@id": "https://turjoy.site/#person",
           "name": "Siddiqur Rahman",
           "givenName": "Siddiqur",
           "familyName": "Rahman",
@@ -77,7 +77,7 @@ export default function AboutPage() {
             "caption": "Siddiqur Rahman Turjoy, Founder & CEO of Boosting Agency BD"
           },
           "sameAs": [
-            "https://turjoy.boostingagencyofficial.site/",
+            "https://turjoy.site/",
             "https://boostingagencyofficial.site/team/siddiqur-rahman-turjoy"
           ]
         },
@@ -87,7 +87,7 @@ export default function AboutPage() {
           const imageUrl = imgPath.startsWith("http") ? imgPath : `https://boostingagencyofficial.site${imgPath}`
           return {
             "@type": "Person",
-            "@id": member.id === "siddiqur-rahman-turjoy" ? "https://turjoy.boostingagencyofficial.site/#person" : `${profileUrl}#person`,
+            "@id": member.id === "siddiqur-rahman-turjoy" ? "https://turjoy.site/#person" : `${profileUrl}#person`,
             "name": member.name,
             "alternateName": [
               member.name.replace(/[\(\)]/g, "").trim(),

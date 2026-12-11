@@ -73,7 +73,7 @@ const teamBreadcrumbSchema = {
           const imgPath = member.defaultImages[0]?.url || `/images/team/${member.id}.webp`
           const imageUrl = imgPath.startsWith("http") ? imgPath : `https://boostingagencyofficial.site${imgPath}`
           const personId = member.id === "siddiqur-rahman-turjoy"
-            ? "https://turjoy.boostingagencyofficial.site/#person"
+            ? "https://turjoy.site/#person"
             : `${profileUrl}#person`
 
           return {

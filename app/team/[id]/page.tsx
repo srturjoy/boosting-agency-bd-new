@@ -133,7 +133,7 @@ export default async function TeamMemberPage({ params }: { params: Promise<{ id:
   const givenName = nameParts[0] || member.name
   const familyName = nameParts.length > 1 ? nameParts[nameParts.length - 1] : undefined
   const personId = isFounder
-    ? "https://turjoy.boostingagencyofficial.site/#person"
+    ? "https://turjoy.site/#person"
     : `${canonicalUrl}#person`
   const imageId = `${imageUrl}#primaryimage`
 
@@ -298,7 +298,7 @@ export default async function TeamMemberPage({ params }: { params: Promise<{ id:
           "Computer Science & Engineering Fundamentals"
         ],
         "sameAs": [
-          "https://turjoy.boostingagencyofficial.site/",
+          "https://turjoy.site/",
           "https://boostingagencyofficial.site/team/siddiqur-rahman-turjoy",
           "https://boostingagencyofficial.site/about"
         ],

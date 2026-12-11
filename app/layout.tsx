@@ -70,7 +70,7 @@ export const metadata: Metadata = {
   ],
   authors: [
     { name: 'Boosting Agency BD', url: 'https://boostingagencyofficial.site' },
-    { name: 'Siddiqur Rahman (Turjoy)', url: 'https://turjoy.boostingagencyofficial.site' },
+    { name: 'Siddiqur Rahman (Turjoy)', url: 'https://turjoy.site/' },
   ],
   creator: 'Siddiqur Rahman (Turjoy)',
   publisher: 'Boosting Agency BD',
@@ -185,11 +185,11 @@ const jsonLd = {
       "termsOfService": "https://boostingagencyofficial.site/terms",
       "foundingDate": "2020",
       "founder": {
-        "@id": "https://turjoy.boostingagencyofficial.site/#person"
+        "@id": "https://turjoy.site/#person"
       },
       "employee": [
         {
-          "@id": "https://turjoy.boostingagencyofficial.site/#person"
+          "@id": "https://turjoy.site/#person"
         },
         {
           "@id": "https://boostingagencyofficial.site/team/joynal-abedin-joy#person"
@@ -230,7 +230,7 @@ const jsonLd = {
       ],
       "sameAs": [
         "https://www.facebook.com/boostingagencyofficial",
-        "https://turjoy.boostingagencyofficial.site/"
+        "https://turjoy.site/"
       ],
       "areaServed": [
         {
@@ -422,7 +422,7 @@ const jsonLd = {
     },
     {
       "@type": "Person",
-      "@id": "https://turjoy.boostingagencyofficial.site/#person",
+      "@id": "https://turjoy.site/#person",
       "name": "Siddiqur Rahman",
       "givenName": "Siddiqur",
       "familyName": "Rahman",
@@ -434,7 +434,7 @@ const jsonLd = {
         "সিদ্দিকুর রহমান (তুর্য)",
         "Turjoy — Founder & CEO of Boosting Agency BD"
       ],
-      "url": "https://turjoy.boostingagencyofficial.site/",
+      "url": "https://turjoy.site/",
       "jobTitle": "Founder & CEO",
       "worksFor": {
         "@id": "https://boostingagencyofficial.site/#organization"
@@ -456,7 +456,7 @@ const jsonLd = {
         "encodingFormat": "image/webp"
       },
       "sameAs": [
-        "https://turjoy.boostingagencyofficial.site/",
+        "https://turjoy.site/",
         "https://boostingagencyofficial.site/team/siddiqur-rahman-turjoy",
         "https://boostingagencyofficial.site/about"
       ]
@@ -570,7 +570,7 @@ export default function RootLayout({
     <html lang="en" className={`${inter.variable} dark`} data-scroll-behavior="smooth" suppressHydrationWarning>
       <head>
         <link rel="icon" href="/favicon.ico" />
-        <link rel="me" href="https://turjoy.boostingagencyofficial.site/" />
+        <link rel="me" href="https://turjoy.site/" />
         {/* Mobile Speed & Resource Hints */}
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
