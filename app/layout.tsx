@@ -230,8 +230,20 @@ const jsonLd = {
       ],
       "sameAs": [
         "https://www.facebook.com/boostingagencyofficial",
-        "https://turjoy.site/"
+        "https://turjoy.site/",
+        "https://mahaadigitalit.site/"
       ],
+      "subOrganization": {
+        "@type": "Organization",
+        "name": "Mahaa Digital IT",
+        "url": "https://mahaadigitalit.site/",
+        "foundingDate": "2026",
+        "description": "Sister Digital Marketing & IT Services unit of Boosting Agency BD offering Meta/Google/TikTok Ads, Websites (BDT 8,000–2,00,000+), Software & IT Solutions, AI Video Making, Real Estate Marketing, and Verified Meta Business Manager support.",
+        "telephone": "+8801518961899",
+        "founder": {
+          "@id": "https://turjoy.site/#person"
+        }
+      },
       "areaServed": [
         {
           "@type": "Country",
@@ -457,6 +469,7 @@ const jsonLd = {
       },
       "sameAs": [
         "https://turjoy.site/",
+        "https://mahaadigitalit.site/",
         "https://boostingagencyofficial.site/team/siddiqur-rahman-turjoy",
         "https://boostingagencyofficial.site/about"
       ]

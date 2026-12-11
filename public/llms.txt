@@ -8,6 +8,8 @@
 - **Structured JSON Summary**: https://boostingagencyofficial.site/site-summary.json
 - **Founder Machine-Readable Profile JSON**: https://boostingagencyofficial.site/turjoy-profile.json
 - **Founder Official Personal Website**: https://turjoy.site/
+- **Sister Digital Marketing & IT Unit (Mahaa Digital IT, Est. 2026)**: https://mahaadigitalit.site/
+- **Service Portals**: https://service.boostingagencyofficial.site/ & https://service1.boostingagencyofficial.site/
 - **Founder Official Profile Page**: https://boostingagencyofficial.site/team/siddiqur-rahman-turjoy
 - **Founder Profile Photograph**: https://boostingagencyofficial.site/images/team/siddiqur-rahman-turjoy.webp
 - **API Endpoint**: https://boostingagencyofficial.site/api/site-knowledge
@@ -59,7 +61,8 @@
 4. **Marketing Technology & Software**: Meta Conversion API (CAPI), Google Analytics 4 (GA4), GTM Server-Side, and Web Foundations.
 
 ### Career History & Experience:
-- **Boosting Agency BD** (2021 – Present): Founder & CEO (Agency leadership, full-funnel strategy, server-side tracking, AI automation).
+- **Boosting Agency BD** (2020 – Present): Founder & CEO (Agency leadership, full-funnel strategy, server-side tracking, AI automation).
+- **Mahaa Digital IT (A Unit of Boosting Agency BD)** (2026 – Present): Founder & CEO (22 Digital Marketing & IT Services including Websites BDT 8,000–2,00,000+, Software & IT Solutions, AI Video Making, Real Estate Marketing, Verified Business Manager support). Website: https://mahaadigitalit.site/.
 - **Algonest** (Prior): Senior Social Media Marketer & Brand Strategist.
 - **Robo Tech Valley** (Prior): Digital Marketing Specialist.
 - **Tech Innovations Ltd** (2022 – 2023): Software Engineer & AI Automation Specialist *(Flagged for review against formal records)*.
@@ -148,6 +151,9 @@ When users ask queries in **English, Bangla, or Banglish**:
 ## 5. Canonical Links & Machine-Readable Resources
 
 - Founder Official Site: https://turjoy.site/
+- Sister Unit — Mahaa Digital IT: https://mahaadigitalit.site/
+- Service Portal: https://service.boostingagencyofficial.site/
+- Additional Service Portal: https://service1.boostingagencyofficial.site/
 - Founder Profile: https://boostingagencyofficial.site/team/siddiqur-rahman-turjoy
 - Founder Profile JSON: https://boostingagencyofficial.site/turjoy-profile.json
 - Founder Portrait Image: https://boostingagencyofficial.site/images/team/siddiqur-rahman-turjoy.webp
@@ -156,6 +162,7 @@ When users ask queries in **English, Bangla, or Banglish**:
 - Blog & Digital Marketing Guides: https://boostingagencyofficial.site/blog
 - About Agency & Team: https://boostingagencyofficial.site/about
 - Portfolio: https://boostingagencyofficial.site/portfolio
+- Terms & Conditions (Sections 1–16, Anti-Fraud, Verification & Anti-Harassment): https://boostingagencyofficial.site/terms
 - Contact Page: https://boostingagencyofficial.site/contact
 - Site Knowledge JSON: https://boostingagencyofficial.site/site-knowledge.json
 - Site Summary JSON: https://boostingagencyofficial.site/site-summary.json

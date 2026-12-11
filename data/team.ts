@@ -89,6 +89,21 @@ export interface TeamMember {
     keyHighlight: string
     keyHighlightBn: string
   }[]
+  affiliatedVentures?: {
+    name: string
+    nameBn: string
+    role: string
+    roleBn: string
+    relation: string
+    relationBn: string
+    founded: string
+    foundedBn: string
+    url: string
+    summary: string
+    summaryBn: string
+    highlights: string[]
+    highlightsBn: string[]
+  }[]
 }
 
 export const TEAM_MEMBERS: TeamMember[] = [
@@ -108,24 +123,24 @@ export const TEAM_MEMBERS: TeamMember[] = [
     yearsExperienceBn: "৬+ বছর",
     description: "Full-stack digital growth strategist connecting performance marketing, brand consulting, intelligent workflow automation, and conversion analytics.",
     descriptionBn: "পারফরম্যান্স মার্কেটিং, ব্র্যান্ড পরামর্শ, ইন্টেলিজেন্ট ওয়ার্কফ্লো অটোমেশন এবং কনভার্সন অ্যানালিটিক্সের সমন্বয়ে স্কেলেবল প্রবৃদ্ধি নিশ্চিতকারী লিড স্ট্র্যাটেজিস্ট।",
-    bio: `Hello, I'm Siddiqur Rahman (Turjoy), Founder & CEO of Boosting Agency BD.
+    bio: `Hello, I'm Siddiqur Rahman (Turjoy), Founder & CEO of Boosting Agency BD and its sister IT & digital marketing unit Mahaa Digital IT (https://mahaadigitalit.site/).
 
-With a background in Computer Science & Engineering and over six years of stated professional experience, I work across digital marketing, brand strategy, business consulting, and AI-powered automation.
+With a background in Computer Science & Engineering and over six years of stated professional experience, I work across digital marketing, brand strategy, business consulting, IT solutions, and AI-powered automation.
 
-My approach connects business objectives with practical marketing strategies, performance advertising, conversion tracking, analytics, and technology-driven workflows.
+My approach connects business objectives with practical marketing strategies, performance advertising, conversion tracking, analytics, full-stack web engineering, and technology-driven workflows.
 
 I focus on helping businesses strengthen their digital presence, improve marketing operations, build more effective brand strategies, and make better-informed growth decisions.
 
-Through Boosting Agency BD, my goal is to bring marketing, branding, analytics, and automation together in practical solutions tailored to business needs.`,
-    bioBn: `হ্যালো, আমি সিদ্দিকুর রহমান (তুরজয়), বুস্টিং এজেন্সি বিডি-এর প্রতিষ্ঠাতা ও সিইও।
+Through Boosting Agency BD (founded 2020) and Mahaa Digital IT (launched in 2026 as a dedicated Digital Marketing & IT unit), my goal is to bring marketing, branding, web/software solutions, analytics, and automation together in practical solutions tailored to business needs.`,
+    bioBn: `হ্যালো, আমি সিদ্দিকুর রহমান (তুরজয়), বুস্টিং এজেন্সি বিডি এবং এর সিস্টার আইটি ও ডিজিটাল মার্কেটিং ইউনিট Mahaa Digital IT (https://mahaadigitalit.site/)-এর প্রতিষ্ঠাতা ও সিইও।
 
-কম্পিউটার সায়েন্স অ্যান্ড ইঞ্জিনিয়ারিং ব্যাকগ্রাউন্ড এবং ৬ বছরের বেশি পেশাদার অভিজ্ঞতার আলোকে আমি ডিজিটাল মার্কেটিং, ব্র্যান্ড কৌশল, বিজনেস কনসালটিং এবং এআই-চালিত অটোমেশন নিয়ে কাজ করি।
+কম্পিউটার সায়েন্স অ্যান্ড ইঞ্জিনিয়ারিং ব্যাকগ্রাউন্ড এবং ৬ বছরের বেশি পেশাদার অভিজ্ঞতার আলোকে আমি ডিজিটাল মার্কেটিং, ব্র্যান্ড কৌশল, বিজনেস কনসালটিং, আইটি সল্যুশন এবং এআই-চালিত অটোমেশন নিয়ে কাজ করি।
 
-আমার কাজের মূল ভিত্তি হলো ব্যবসার লক্ষ্যমাত্রার সাথে বাস্তবমুখী মার্কেটিং কৌশল, পারফরম্যান্স বিজ্ঞাপন, নিখুঁত কনভার্সন ট্র্যাকিং, ডেটা অ্যানালিটিক্স এবং প্রযুক্তিনির্ভর ওয়ার্কফ্লোর মেলবন্ধন ঘটানো।
+আমার কাজের মূল ভিত্তি হলো ব্যবসার লক্ষ্যমাত্রার সাথে বাস্তবমুখী মার্কেটিং কৌশল, পারফরম্যান্স বিজ্ঞাপন, নিখুঁত কনভার্সন ট্র্যাকিং, ডেটা অ্যানালিটিক্স, ওয়েব/সফটওয়্যার ইঞ্জিনিয়ারিং এবং প্রযুক্তিনির্ভর ওয়ার্কফ্লোর মেলবন্ধন ঘটানো।
 
 ব্যবসা প্রতিষ্ঠানগুলোর ডিজিটাল উপস্থিতি আরও শক্তিশালী করা, মার্কেটিং অপারেশন উন্নত করা, কার্যকরী ব্র্যান্ড কৌশল সাজানো এবং ডেটা-চালিত সিদ্ধান্ত গ্রহণে সহায়তা করাই আমার মূল লক্ষ্য।
 
-বুস্টিং এজেন্সি বিডি-এর মাধ্যমে আমার প্রয়াস হলো মার্কেটিং, ব্র্যান্ডিং, অ্যানালিটিক্স এবং অটোমেশনকে ব্যবসার বাস্তব প্রয়োজন অনুযায়ী একটি সমন্বিত সমাধানে রূপ দেওয়া।`,
+বুস্টিং এজেন্সি বিডি (প্রতিষ্ঠিত ২০২০) এবং Mahaa Digital IT (২০২৬ সালে চালু হওয়া ডেডিকেটেড ডিজিটাল মার্কেটিং ও আইটি ইউনিট)-এর মাধ্যমে আমার প্রয়াস হলো মার্কেটিং, ব্র্যান্ডিং, ওয়েব ও সফটওয়্যার ডেভেলপমেন্ট, অ্যানালিটিক্স এবং অটোমেশনকে ব্যবসার বাস্তব প্রয়োজন অনুযায়ী একটি সমন্বিত সমাধানে রূপ দেওয়া।`,
     expertise: [
       "Meta Ads (Facebook & Instagram)",
       "Google Ads & YouTube Campaigns",
@@ -240,6 +255,27 @@ Through Boosting Agency BD, my goal is to bring marketing, branding, analytics, 
           "এন্টারপ্রাইজ-গ্রেড কনভার্সন ট্র্যাকিং, মেটা কনভার্সন এপিআই (CAPI) এবং GA4 মেজারমেন্ট সিস্টেম আর্কিটেকচার।",
           "বুদ্ধিমান এআই কাস্টমার সার্ভিস এজেন্ট, ইনকোয়ারি রাউটিং এবং ব্যবসায়িক ওয়ার্কফ্লো অটোমেশন তৈরি।",
           "ব্র্যান্ড পজিশনিং, ক্রিয়েটিভ ভিজ্যুয়াল আইডেন্টিটি এবং টেকসই কাস্টমার অ্যাকুইজিশনে পরামর্শ প্রদান।",
+        ],
+      },
+      {
+        role: "Founder & CEO",
+        roleBn: "প্রতিষ্ঠাতা ও প্রধান নির্বাহী কর্মকর্তা (CEO)",
+        company: "Mahaa Digital IT (A Unit of Boosting Agency BD)",
+        companyBn: "Mahaa Digital IT (বুস্টিং এজেন্সি বিডি-র একটি ইউনিট)",
+        period: "2026 – Present",
+        periodBn: "২০২৬ – বর্তমান",
+        status: "current",
+        responsibilities: [
+          "Leading a dedicated 22-service Digital Marketing & IT unit serving businesses across Bangladesh from Mirpur, Dhaka-1216.",
+          "Delivering tiered Website Making (BDT 8,000 – 2,00,000+), E-commerce Store Builds, Custom Software & IT Solutions, and SEO.",
+          "Overseeing AI Video Making, AI-Based Video Editing, Model-Based Content Creation, and Real Estate Marketing campaigns.",
+          "Supporting businesses with Facebook Verified Business Manager & Ad Manager setups alongside Pixel and CAPI attribution.",
+        ],
+        responsibilitiesBn: [
+          "ঢাকার মিরপুর-১২১৬ থেকে ২২টি বিশেষায়িত ডিজিটাল মার্কেটিং ও আইটি সেবা নিয়ে গঠিত ইউনিটের নেতৃত্ব প্রদান।",
+          "সাশ্রয়ী থেকে প্রিমিয়াম (৮,০০০ – ২,০০,০০০+ টাকা) ওয়েবসাইট মেকিং, ই-কমার্স স্টোর, কাস্টম সফটওয়্যার ও আইটি সল্যুশন পরিচালনা।",
+          "এআই ভিডিও মেকিং, এআই-ভিত্তিক ভিডিও এডিটিং, মডেল-ভিত্তিক কনটেন্ট তৈরি এবং রিয়েল এস্টেট মার্কেটিং ক্যাম্পেইন তদারকি।",
+          "ফেসবুক ভেরিফায়েড বিজনেস ম্যানেজার ও অ্যাড ম্যানেজার সেটআপসহ পিক্সেল ও CAPI ট্র্যাকিং সহায়তা প্রদান।",
         ],
       },
       {
@@ -537,6 +573,58 @@ Through Boosting Agency BD, my goal is to bring marketing, branding, analytics, 
     email: "turjoy144@gmail.com",
     phone: "+8801518961899",
     website: "https://turjoy.site/",
+    affiliatedVentures: [
+      {
+        name: "Boosting Agency BD",
+        nameBn: "বুস্টিং এজেন্সি বিডি",
+        role: "Founder & CEO",
+        roleBn: "প্রতিষ্ঠাতা ও সিইও",
+        relation: "Parent Agency",
+        relationBn: "মূল এজেন্সি",
+        founded: "2020",
+        foundedBn: "২০২০",
+        url: "https://boostingagencyofficial.site/",
+        summary: "Full-service data-driven digital marketing and growth engineering agency in Mirpur, Dhaka-1216 with 5,000+ campaigns, 1,000+ happy clients, $5M+ ad spend managed, and 1B+ ad reach.",
+        summaryBn: "মিরপুর, ঢাকা-১২১৬ ভিত্তিক ডেটা-চালিত ফুল-সার্ভিস ডিজিটাল মার্কেটিং ও গ্রোথ ইঞ্জিনিয়ারিং এজেন্সি (৫,০০০+ ক্যাম্পেইন, ১,০০০+ ক্লায়েন্ট, $৫M+ অ্যাড স্পেন্ড ও ১B+ রিচ)।",
+        highlights: [
+          "Meta & Google Ads Management",
+          "Server-Side CAPI & GA4 Tracking",
+          "AI Agents & Workflow Automation",
+          "Web Apps & E-Commerce Scaling",
+        ],
+        highlightsBn: [
+          "মেটা ও গুগল অ্যাডস ম্যানেজমেন্ট",
+          "সার্ভার-সাইড CAPI ও GA4 ট্র্যাকিং",
+          "এআই এজেন্ট ও ওয়ার্কফ্লো অটোমেশন",
+          "ওয়েব অ্যাপ ও ই-কমার্স স্কেলিং",
+        ],
+      },
+      {
+        name: "Mahaa Digital IT",
+        nameBn: "মাহা ডিজিটাল আইটি (Mahaa Digital IT)",
+        role: "Founder & CEO",
+        roleBn: "প্রতিষ্ঠাতা ও সিইও",
+        relation: "Unit of Boosting Agency BD",
+        relationBn: "বুস্টিং এজেন্সি বিডি-র ইউনিট",
+        founded: "2026",
+        foundedBn: "২০২৬",
+        url: "https://mahaadigitalit.site/",
+        summary: "Dedicated Digital Marketing & IT Services wing launched in 2026 as a unit of Boosting Agency BD — offering 22 specialized services from Meta/Google/TikTok Ads & Real Estate Marketing to Websites (BDT 8,000–2,00,000+), Software & IT Solutions, AI Video Making, and Verified Business Manager support.",
+        summaryBn: "২০২৬ সালে বুস্টিং এজেন্সি বিডি-র একটি বিশেষায়িত ইউনিট হিসেবে প্রতিষ্ঠিত ডিজিটাল মার্কেটিং ও আইটি এজেন্সি — যেখানে ২২টি সেবা রয়েছে: মেটা/গুগল/টিকটক অ্যাডস, রিয়েল এস্টেট মার্কেটিং, ওয়েবসাইট মেকিং (৮,০০০ – ২,০০,০০০+ টাকা), সফটওয়্যার ও আইটি সল্যুশন, এআই ভিডিও মেকিং এবং ভেরিফায়েড বিজনেস ম্যানেজার সাপোর্ট।",
+        highlights: [
+          "22 Digital Marketing & IT Services",
+          "Websites (BDT 8,000 – 2,00,000+)",
+          "AI Video Making & Model Content",
+          "Real Estate Marketing & Verified BM",
+        ],
+        highlightsBn: [
+          "২২টি ডিজিটাল মার্কেটিং ও আইটি সেবা",
+          "ওয়েবসাইট মেকিং (৮,০০০ – ২,০০,০০০+ টাকা)",
+          "এআই ভিডিও মেকিং ও মডেল কনটেন্ট",
+          "রিয়েল এস্টেট মার্কেটিং ও ভেরিফায়েড BM",
+        ],
+      },
+    ],
     defaultImages: [
       {
         url: "/images/team/siddiqur-rahman-turjoy.webp",

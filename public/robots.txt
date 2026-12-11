@@ -2,7 +2,9 @@
 # Boosting Agency BD — Robots.txt
 # Primary Domain: https://boostingagencyofficial.site
 # Founder & CEO Portal: https://turjoy.site/
-# Service Catalog Portal: https://service.boostingagencyofficial.site
+# Service Catalog Portal: https://service.boostingagencyofficial.site/
+# Additional Service Portal: https://service1.boostingagencyofficial.site/
+# Sister IT & Digital Unit (Mahaa Digital IT): https://mahaadigitalit.site/
 # ==========================================================
 
 User-agent: *

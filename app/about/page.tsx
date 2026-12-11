@@ -4,7 +4,7 @@ import Image from "next/image"
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent } from "@/components/ui/card"
-import { ArrowRight, Target, Eye, Lightbulb, Users, Award } from "lucide-react"
+import { ArrowRight, Target, Eye, Lightbulb, Users, Award, Building2, ExternalLink, CheckCircle2, Globe } from "lucide-react"
 import { TeamCarousel } from "@/components/about/team-carousel"
 import { FounderCeoSpotlight } from "@/components/about/founder-ceo-spotlight"
 import { LeadershipNetworkContainer } from "@/components/about/leadership-network"
@@ -175,6 +175,104 @@ export default function AboutPage() {
                   decoding="async"
                   className="object-cover"
                 />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Sister Unit Showcase: Mahaa Digital IT */}
+      <section className="py-14 lg:py-20 border-y border-border bg-secondary/20">
+        <div className="mx-auto max-w-7xl px-6 lg:px-8">
+          <div className="rounded-3xl border border-cyan-500/30 bg-card p-6 sm:p-10 shadow-xl relative overflow-hidden">
+            <div className="absolute -top-24 -right-24 w-72 h-72 bg-cyan-500/10 rounded-full blur-3xl pointer-events-none" />
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center relative z-10">
+              <div className="lg:col-span-7 space-y-4">
+                <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-cyan-600 dark:text-cyan-400">
+                  <Building2 className="h-4 w-4" />
+                  <span>
+                    {isEnglish
+                      ? "Sister Digital Marketing & IT Unit · Est. 2026"
+                      : "সিস্টার ডিজিটাল মার্কেটিং ও আইটি ইউনিট · প্রতিষ্ঠিত ২০২৬"}
+                  </span>
+                </div>
+
+                <h2 className="text-2xl sm:text-4xl font-extrabold tracking-tight text-foreground">
+                  Mahaa Digital IT
+                </h2>
+
+                <p className="text-sm sm:text-base text-muted-foreground dark:text-slate-300 leading-relaxed">
+                  {isEnglish
+                    ? "Founded in 2026 as a dedicated unit of Boosting Agency BD under Siddiqur Rahman (Turjoy), Mahaa Digital IT expands our capabilities across 22 specialized Digital Marketing & IT services — combining Meta, Google & TikTok Ads with structured website packages (BDT 8,000 – 2,00,000+), custom software, AI video creation, and verified Meta infrastructure."
+                    : "২০২৬ সালে সিদ্দিকুর রহমান (তুরজয়)-এর নেতৃত্বে বুস্টিং এজেন্সি বিডি-র একটি বিশেষায়িত ইউনিট হিসেবে প্রতিষ্ঠিত Mahaa Digital IT। এখানে মেটা, গুগল ও টিকটক অ্যাডসের পাশাপাশি ওয়েবসাইট মেকিং (৳৮,০০০ – ৳২,০০,০০০+), কাস্টম সফটওয়্যার ও আইটি সল্যুশন, এআই ভিডিও তৈরি, রিয়েল এস্টেট মার্কেটিং এবং ভেরিফায়েড বিজনেস ম্যানেজার সাপোর্টসহ ২২টি পূর্ণাঙ্গ সেবা প্রদান করা হয়।"}
+                </p>
+
+                <div className="pt-2 flex flex-wrap items-center gap-3">
+                  <Button
+                    asChild
+                    className="rounded-xl bg-gradient-to-r from-blue-600 via-cyan-500 to-emerald-500 hover:opacity-95 text-white font-bold shadow-lg shadow-cyan-500/20"
+                  >
+                    <a
+                      href="https://mahaadigitalit.site/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-2"
+                    >
+                      <Globe className="h-4 w-4" />
+                      <span>{isEnglish ? "Visit Mahaa Digital IT" : "Mahaa Digital IT ভিজিট করুন"}</span>
+                      <ExternalLink className="h-3.5 w-3.5" />
+                    </a>
+                  </Button>
+                  <span className="text-xs text-muted-foreground font-medium">
+                    {isEnglish
+                      ? "Mirpur, Dhaka-1216 · +880 1518 961899 · Sat–Thu 9 AM–6 PM (GMT+6)"
+                      : "মিরপুর, ঢাকা-১২১৬ · +৮৮০ ১৫১৮ ৯৬১৮৯৯ · শনি–বৃহঃ সকাল ৯টা–সন্ধ্যা ৬টা"}
+                  </span>
+                </div>
+              </div>
+
+              <div className="lg:col-span-5 grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                {[
+                  {
+                    titleEn: "22 Specialized Services",
+                    titleBn: "২২টি বিশেষায়িত সেবা",
+                    descEn: "Meta Ads (A–Z), Instagram, Google, TikTok, Lead Gen, Retargeting & SEO.",
+                    descBn: "মেটা অ্যাডস (A–Z), ইনস্টাগ্রাম, গুগল, টিকটক, লিড জেনারেশন ও এসইও।",
+                  },
+                  {
+                    titleEn: "Websites BDT 8,000+",
+                    titleBn: "ওয়েবসাইট ৳৮,০০০ থেকে",
+                    descEn: "Starter to Custom Platforms (BDT 8,000 – 2,00,000+) & E-commerce Stores.",
+                    descBn: "স্টার্টার থেকে কাস্টম প্ল্যাটফর্ম (৳৮,০০০ – ৳২,০০,০০০+) ও ই-কমার্স স্টোর।",
+                  },
+                  {
+                    titleEn: "AI Video & Software IT",
+                    titleBn: "এআই ভিডিও ও সফটওয়্যার",
+                    descEn: "AI Video Making, AI Editing, Model Content, Automation & IT Support.",
+                    descBn: "এআই ভিডিও মেকিং, এআই এডিটিং, মডেল কনটেন্ট, অটোমেশন ও আইটি সাপোর্ট।",
+                  },
+                  {
+                    titleEn: "Real Estate & Verified BM",
+                    titleBn: "রিয়েল এস্টেট ও ভেরিফায়েড BM",
+                    descEn: "Property Lead Funnels, Virtual Tours, Verified Ad & Business Manager.",
+                    descBn: "প্রপার্টি লিড ফানেল, ভার্চুয়াল ট্যুর, ভেরিফায়েড অ্যাড ও বিজনেস ম্যানেজার।",
+                  },
+                ].map((item, i) => (
+                  <div
+                    key={i}
+                    className="rounded-2xl border border-border/80 bg-secondary/40 p-4 space-y-1.5"
+                  >
+                    <div className="flex items-center gap-2">
+                      <CheckCircle2 className="h-4 w-4 text-cyan-500 shrink-0" />
+                      <h3 className="text-sm font-bold text-foreground">
+                        {isEnglish ? item.titleEn : item.titleBn}
+                      </h3>
+                    </div>
+                    <p className="text-xs text-muted-foreground dark:text-slate-300 leading-relaxed">
+                      {isEnglish ? item.descEn : item.descBn}
+                    </p>
+                  </div>
+                ))}
               </div>
             </div>
           </div>

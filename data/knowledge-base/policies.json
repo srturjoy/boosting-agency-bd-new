@@ -34,6 +34,20 @@
       "title_bn": "ক্লায়েন্ট তথ্যের গোপনীয়তা",
       "details_en": "Boosting Agency BD maintains strict confidentiality regarding all customer data, customer contact lists, sales figures, and business records. We never share your metrics with competitors.",
       "details_bn": "বুস্টিং এজেন্সি বিডি গ্রাহকদের যাবতীয় সেলস ডাটা, লিড তালিকা ও ব্যবসায়িক তথ্যের সর্বোচ্চ গোপনীয়তা রক্ষা করে। আমরা কখনো কোনো তথ্য তৃতীয় পক্ষের সাথে শেয়ার করি না।"
+    },
+    {
+      "id": "anti-fraud-and-restricted-categories",
+      "title_en": "Anti-Fraud, Scam, Restricted Categories & Fund-Hold Policy",
+      "title_bn": "প্রতারণা-বিরোধী, সীমাবদ্ধ ক্যাটাগরি ও ফান্ড-হোল্ড নীতিমালা",
+      "details_en": "Boosting Agency BD enforces a strict zero-tolerance policy against fake investment/Ponzi schemes, fake job/visa scams, counterfeit e-commerce, phishing, and deceptive ads. High-risk categories (betting, unverified supplements/herbal, unlicensed finance/crypto, adult/prohibited items) require verification or are rejected. For suspicious transactions, the Agency may temporarily suspend campaigns and hold disputed funds pending verification, cooperating with law enforcement while protecting lawful client settlement rights.",
+      "details_bn": "বুস্টিং এজেন্সি বিডি ভুয়া বিনিয়োগ, চাকরি/ভিসা প্রতারণা, নকল ই-কমার্স ও ফিশিংয়ের বিরুদ্ধে জিরো টলারেন্স নীতি অনুসরণ করে। সন্দেহজনক লেনদেনের ক্ষেত্রে যাচাইকরণ শেষ না হওয়া পর্যন্ত ক্যাম্পেইন স্থগিত এবং সংশ্লিষ্ট ফান্ড সাময়িক হোল্ড রাখা হতে পারে এবং প্রয়োজনে আইনশৃঙ্খলা রক্ষাকারী বাহিনীর সাথে সহযোগিতা করা হয়।"
+    },
+    {
+      "id": "official-communication-and-anti-harassment",
+      "title_en": "Official Communication & Anti-Harassment Policy",
+      "title_bn": "অফিশিয়াল যোগাযোগ ও হয়রানি-বিরোধী নীতিমালা",
+      "details_en": "All clients must communicate professionally through designated official channels: https://boostingagencyofficial.site/, https://service.boostingagencyofficial.site/, https://service1.boostingagencyofficial.site/, https://mahaadigitalit.site/, and official WhatsApp/Hotline +880 1518 961899. Threats, repeated unwanted calls, harassment, or intimidation against employees will result in evidence preservation, channel restriction, service suspension, and legal remedies under Bangladesh law.",
+      "details_bn": "সকল ক্লায়েন্টকে নির্ধারিত অফিশিয়াল ওয়েবসাইট ও হটলাইন (+৮৮০ ১৫১৮ ৯৬১৮৯৯)-এর মাধ্যমে পেশাদারভাবে যোগাযোগ করতে হবে। কর্মীদের প্রতি হুমকি, হয়রানি বা অযাচিত আচরণে প্রমাণ সংরক্ষণ ও আইনি ব্যবস্থা গ্রহণ করা হবে।"
     }
   ]
 }

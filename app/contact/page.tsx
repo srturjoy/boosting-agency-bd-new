@@ -8,7 +8,7 @@ import { Input } from "@/components/ui/input"
 import { Textarea } from "@/components/ui/textarea"
 import { Label } from "@/components/ui/label"
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
-import { Phone, MessageSquare, Mail, Shield, MapPin, Clock, Facebook, ShieldCheck } from "lucide-react"
+import { Phone, MessageSquare, Mail, Shield, MapPin, Clock, Facebook, ShieldCheck, Globe } from "lucide-react"
 import { useLanguage } from "@/lib/language-context"
 import { sanitizeInput, isValidEmail, isValidPhone, checkRateLimit } from "@/lib/security"
 
@@ -241,19 +241,28 @@ ${cleanMessage}
                 ))}
               </div>
 
-              {/* Social Links */}
+              {/* Social & Sister Unit Links */}
               <div className="mt-8 pt-8 border-t border-border">
                 <h3 className="font-semibold text-foreground mb-4">{t("followUs")}</h3>
-                <div className="flex gap-4">
+                <div className="flex flex-wrap gap-3">
                   <a
                     href="https://www.facebook.com/boostingagencyofficial"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2.5 rounded-full bg-secondary px-4 py-2 text-sm font-medium text-foreground hover:bg-primary hover:text-primary-foreground transition-colors"
+                    className="inline-flex items-center gap-2.5 rounded-xl bg-secondary px-4 py-2 text-sm font-medium text-foreground hover:bg-primary hover:text-primary-foreground transition-colors"
                     aria-label="Facebook"
                   >
                     <Facebook className="h-4 w-4" />
                     <span>{isEnglish ? "Official Facebook Page" : "অফিশিয়াল ফেসবুক পেজ"}</span>
+                  </a>
+                  <a
+                    href="https://mahaadigitalit.site/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2.5 rounded-xl border border-cyan-500/40 bg-cyan-500/10 px-4 py-2 text-sm font-medium text-cyan-700 dark:text-cyan-300 hover:bg-cyan-500 hover:text-white transition-colors"
+                  >
+                    <Globe className="h-4 w-4" />
+                    <span>{isEnglish ? "Mahaa Digital IT (Sister Unit)" : "Mahaa Digital IT (সিস্টার ইউনিট)"}</span>
                   </a>
                 </div>
               </div>

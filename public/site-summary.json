@@ -1,8 +1,8 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "meta": {
-    "version": "2.0.0",
-    "updatedAt": "2026-10-10T15:25:00.000Z",
+    "version": "2.1.0",
+    "updatedAt": "2026-12-11T09:55:00.000Z",
     "canonicalUrl": "https://boostingagencyofficial.site",
     "sitemapUrl": "https://boostingagencyofficial.site/sitemap.xml",
     "llmsTxtUrl": "https://boostingagencyofficial.site/llms.txt",
@@ -36,6 +36,20 @@
       "profile": "Digital Marketing Strategist & Meta Certified Marketing Specialist in Bangladesh (6+ Years Experience)",
       "url": "https://turjoy.site/"
     },
+    "sisterUnit": {
+      "name": "Mahaa Digital IT",
+      "relation": "Digital Marketing & IT Services Unit of Boosting Agency BD",
+      "foundedYear": "2026",
+      "url": "https://mahaadigitalit.site/",
+      "servicesCount": 22,
+      "websitePackagesRange": "BDT 8,000 – BDT 2,00,000+",
+      "highlights": [
+        "Facebook Ads (A to Z), E-commerce, Instagram, Google, TikTok, Lead Gen & Retargeting Ads",
+        "Website Making (BDT 8,000 – 2,00,000+), E-commerce Store Build, SEO & Software IT Solutions",
+        "AI Automation, Video Editing, AI Video Making, Content & Model-Based Content Creation",
+        "Facebook Verified Ad Manager, Business Manager, Page Setup & Real Estate Marketing"
+      ]
+    },
     "headquarters": {
       "street": "Mirpur",
       "city": "Dhaka",
@@ -59,7 +73,10 @@
     },
     "socialLinks": {
       "facebook": "https://www.facebook.com/boostingagencyofficial",
-      "founderWebsite": "https://turjoy.site/"
+      "founderWebsite": "https://turjoy.site/",
+      "sisterUnitWebsite": "https://mahaadigitalit.site/",
+      "serviceWebsite": "https://service.boostingagencyofficial.site/",
+      "additionalServiceWebsite": "https://service1.boostingagencyofficial.site/"
     },
     "brandingAssets": {
       "logoUrl": "https://boostingagencyofficial.site/logo.png",
@@ -401,6 +418,16 @@
         "id": "confidentiality",
         "en": "Strict confidentiality and non-disclosure regarding client leads, sales data, and business strategies. Zero third-party sharing.",
         "bn": "ক্লায়েন্টের কাস্টমার লিস্ট, সেলস ডাটা ও ব্যবসায়িক তথ্যের সর্বোচ্চ গোপনীয়তা রক্ষা করা হয়। কোনো তথ্য তৃতীয় পক্ষের সাথে শেয়ার করা হয় না।"
+      },
+      {
+        "id": "anti-fraud-and-restricted-categories",
+        "en": "Strict zero-tolerance against fraud, scams, Ponzi/investment schemes, phishing, fake jobs/e-commerce, and deceptive claims. High-risk categories require verification or are rejected.",
+        "bn": "ভুয়া বিনিয়োগ, চাকরি/ভিসা প্রতারণা, নকল ই-কমার্স, ফিশিং ও প্রতারণামূলক বিজ্ঞাপনের বিরুদ্ধে জিরো-টলারেন্স নীতি এবং সীমাবদ্ধ ক্যাটাগরিতে বিশেষ যাচাইকরণ প্রযোজ্য।"
+      },
+      {
+        "id": "fund-hold-investigation-and-anti-harassment",
+        "en": "Suspicious transactions may trigger temporary campaign suspension and reasonable fund holds pending verification; the Agency cooperates with law enforcement and enforces anti-harassment & employee protection standards across official channels.",
+        "bn": "সন্দেহজনক লেনদেনে যাচাইকরণ চলাকালীন ক্যাম্পেইন স্থগিত ও সাময়িক ফান্ড হোল্ড হতে পারে, আইনশৃঙ্খলা বাহিনীর সাথে সহযোগিতা করা হয় এবং অফিশিয়াল চ্যানেলে কর্মী হয়রানি সম্পূর্ণ নিষিদ্ধ।"
       }
     ]
   }

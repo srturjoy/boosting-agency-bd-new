@@ -36,7 +36,8 @@ import {
   ChevronRight,
   Target,
   Workflow,
-  CheckCircle
+  CheckCircle,
+  Building2
 } from "lucide-react"
 import { useLanguage } from "@/lib/language-context"
 
@@ -225,6 +226,19 @@ export function MemberProfileView({ member }: MemberProfileViewProps) {
                 </a>
               )}
 
+              {isFounder && (
+                <a
+                  href="https://mahaadigitalit.site/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-full inline-flex items-center justify-center gap-2 rounded-2xl border border-cyan-500/40 bg-cyan-500/10 hover:bg-cyan-500/20 text-cyan-300 font-bold text-xs sm:text-sm py-3 px-5 transition-all hover:scale-[1.02] cursor-pointer"
+                >
+                  <Building2 className="h-4 w-4" />
+                  <span>{isEnglish ? "Visit Mahaa Digital IT (Sister Unit)" : "Mahaa Digital IT ভিজিট করুন"}</span>
+                  <ExternalLink className="h-3.5 w-3.5 opacity-80" />
+                </a>
+              )}
+
               <a
                 href={`https://wa.me/8801518961899?text=${encodeURIComponent(member.whatsappMessage)}`}
                 target="_blank"
@@ -371,6 +385,75 @@ export function MemberProfileView({ member }: MemberProfileViewProps) {
                 </p>
               </div>
             </div>
+
+            {/* 1.5 Official Ventures & Agency Ecosystem */}
+            {member.affiliatedVentures && member.affiliatedVentures.length > 0 && (
+              <div className="space-y-4 pt-4 border-t border-border/70">
+                <div>
+                  <div className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-cyan-600 dark:text-cyan-400">
+                    <Building2 className="h-3.5 w-3.5" />
+                    <span>{isEnglish ? "Agencies & Official Ventures" : "প্রতিষ্ঠিত এজেন্সি ও অফিশিয়াল ইউনিট"}</span>
+                  </div>
+                  <h3 className="text-xl font-extrabold text-foreground mt-1">
+                    {isEnglish ? "Companies & Digital Units Led by Turjoy" : "তুরজয়ের নেতৃত্বে পরিচালিত ডিজিটাল প্রতিষ্ঠানসমূহ"}
+                  </h3>
+                </div>
+
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  {member.affiliatedVentures.map((venture, vIdx) => (
+                    <Card
+                      key={vIdx}
+                      className="rounded-2xl border border-cyan-500/30 bg-card hover:border-cyan-400/70 transition-all duration-300 shadow-sm hover:shadow-md p-5 flex flex-col justify-between space-y-4"
+                    >
+                      <div className="space-y-2.5">
+                        <div className="flex items-center justify-between gap-2">
+                          <span className="text-[10px] font-bold px-2.5 py-0.5 rounded-md bg-cyan-500/10 text-cyan-600 dark:text-cyan-400 border border-cyan-500/20">
+                            {isEnglish ? venture.relation : venture.relationBn}
+                          </span>
+                          <span className="text-[11px] font-semibold text-muted-foreground">
+                            {isEnglish ? `Est. ${venture.founded}` : `প্রতিষ্ঠিত ${venture.foundedBn}`}
+                          </span>
+                        </div>
+
+                        <div>
+                          <h4 className="text-base font-extrabold text-foreground">
+                            {isEnglish ? venture.name : venture.nameBn}
+                          </h4>
+                          <p className="text-xs font-semibold text-cyan-600 dark:text-cyan-400">
+                            {isEnglish ? venture.role : venture.roleBn}
+                          </p>
+                        </div>
+
+                        <p className="text-xs text-muted-foreground dark:text-slate-300 leading-relaxed">
+                          {isEnglish ? venture.summary : venture.summaryBn}
+                        </p>
+
+                        <ul className="space-y-1.5 pt-1">
+                          {(isEnglish ? venture.highlights : venture.highlightsBn).map((h, hIdx) => (
+                            <li key={hIdx} className="flex items-center gap-2 text-xs text-foreground dark:text-slate-200 font-medium">
+                              <CheckCircle2 className="h-3.5 w-3.5 text-cyan-500 shrink-0" />
+                              <span>{h}</span>
+                            </li>
+                          ))}
+                        </ul>
+                      </div>
+
+                      <div className="pt-3 border-t border-border/50">
+                        <a
+                          href={venture.url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center justify-between w-full text-xs font-bold text-cyan-600 dark:text-cyan-400 hover:text-cyan-500 transition-colors"
+                        >
+                          <span>{venture.url.replace(/^https?:\/\//, "").replace(/\/$/, "")}</span>
+                          <ExternalLink className="h-3.5 w-3.5" />
+                        </a>
+                      </div>
+                    </Card>
+                  ))}
+                </div>
+              </div>
+            )}
 
             {/* 2. Four Connected Areas of Expertise (Pillars) */}
             {member.expertisePillars && member.expertisePillars.length > 0 && (

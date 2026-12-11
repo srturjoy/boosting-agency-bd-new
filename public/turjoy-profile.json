@@ -183,7 +183,7 @@
     {
       "role": "Founder & CEO",
       "company": "Boosting Agency BD",
-      "period": "2021 – Present",
+      "period": "2020 – Present",
       "status": "current",
       "responsibilities": [
         "Directing agency strategy, business growth, client consulting, and high-performance execution teams.",
@@ -191,6 +191,19 @@
         "Architecting enterprise-grade conversion tracking, Meta Conversion API (CAPI), and GA4 measurement systems.",
         "Designing intelligent AI customer service agents, automated inquiry routing, and business workflow integrations.",
         "Consulting brand owners on positioning, creative visual identity, and sustainable digital customer acquisition."
+      ]
+    },
+    {
+      "role": "Founder & CEO",
+      "company": "Mahaa Digital IT (A Unit of Boosting Agency BD)",
+      "url": "https://mahaadigitalit.site/",
+      "period": "2026 – Present",
+      "status": "current",
+      "responsibilities": [
+        "Leading a 22-service Digital Marketing & IT unit serving businesses across Bangladesh from Mirpur, Dhaka-1216.",
+        "Delivering tiered Website Making (BDT 8,000 – 2,00,000+), E-commerce Store Builds, Custom Software & IT Solutions, and SEO.",
+        "Overseeing AI Video Making, AI-Based Video Editing, Model-Based Content Creation, and Real Estate Marketing campaigns.",
+        "Supporting businesses with Facebook Verified Business Manager & Ad Manager setups alongside Pixel and CAPI attribution."
       ]
     },
     {
@@ -277,6 +290,7 @@
   ],
   "sameAs": [
     "https://turjoy.site/",
+    "https://mahaadigitalit.site/",
     "https://boostingagencyofficial.site/team/siddiqur-rahman-turjoy",
     "https://boostingagencyofficial.site/about"
   ],

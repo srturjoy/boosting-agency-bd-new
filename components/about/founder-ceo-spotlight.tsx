@@ -19,7 +19,8 @@ import {
   GraduationCap,
   Award,
   Briefcase,
-  ChevronRight
+  ChevronRight,
+  Building2
 } from "lucide-react"
 import { useLanguage } from "@/lib/language-context"
 
@@ -206,9 +207,35 @@ export function FounderCeoSpotlight() {
               <p className="text-xs sm:text-sm text-muted-foreground dark:text-slate-300 leading-relaxed whitespace-pre-line line-clamp-3">
                 {isEnglish ? founder.bio : (founder.bioBn || founder.bio)}
               </p>
+
+              {/* Official Agency & Sister Unit Showcase (Mahaa Digital IT) */}
+              {founder.affiliatedVentures && founder.affiliatedVentures.length > 0 && (
+                <div className="rounded-2xl border border-cyan-500/25 bg-secondary/50 p-4 space-y-2.5">
+                  <div className="flex flex-wrap items-center justify-between gap-2">
+                    <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-cyan-600 dark:text-cyan-400">
+                      <Building2 className="h-3.5 w-3.5" />
+                      <span>{isEnglish ? "Also Leading: Mahaa Digital IT (Est. 2026)" : "সহ-প্রতিষ্ঠান: Mahaa Digital IT (প্রতিষ্ঠিত ২০২৬)"}</span>
+                    </div>
+                    <a
+                      href="https://mahaadigitalit.site/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1 text-xs font-semibold text-cyan-600 dark:text-cyan-400 hover:underline"
+                    >
+                      <span>mahaadigitalit.site</span>
+                      <ExternalLink className="h-3 w-3" />
+                    </a>
+                  </div>
+                  <p className="text-xs text-muted-foreground dark:text-slate-300 leading-relaxed">
+                    {isEnglish
+                      ? "A unit of Boosting Agency BD offering 22 Digital Marketing & IT Services — Websites (BDT 8,000–2,00,000+), Custom Software & IT Solutions, AI Video Making, Real Estate Marketing, and Verified Meta Business Manager support."
+                      : "বুস্টিং এজেন্সি বিডি-র একটি ডেডিকেটেড ডিজিটাল মার্কেটিং ও আইটি ইউনিট — যেখানে রয়েছে ২২টি বিশেষায়িত সেবা: ওয়েবসাইট মেকিং (৳৮,০০০–৳২,০০,০০০+), কাস্টম সফটওয়্যার ও আইটি সল্যুশন, এআই ভিডিও মেকিং, রিয়েল এস্টেট মার্কেটিং এবং ভেরিফায়েড বিজনেস ম্যানেজার সাপোর্ট।"}
+                  </p>
+                </div>
+              )}
             </div>
 
-            {/* Action Buttons: View Profile + Personal Website + Signal */}
+            {/* Action Buttons: View Profile + Personal Website + Mahaa Digital IT + WhatsApp */}
             <div className="pt-6 border-t border-border/60 flex flex-wrap items-center gap-3">
               <Button
                 asChild
@@ -233,6 +260,23 @@ export function FounderCeoSpotlight() {
                 >
                   <Globe className="h-4 w-4" />
                   <span>{isEnglish ? "Founder Website" : "ফাউন্ডার ওয়েবসাইট"}</span>
+                  <ExternalLink className="h-3 w-3 opacity-80" />
+                </a>
+              </Button>
+
+              <Button
+                asChild
+                variant="outline"
+                className="rounded-xl border-cyan-500/40 text-cyan-600 dark:text-cyan-400 hover:bg-cyan-500/10 text-xs sm:text-sm font-semibold cursor-pointer h-11 px-4"
+              >
+                <a
+                  href="https://mahaadigitalit.site/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2"
+                >
+                  <Building2 className="h-4 w-4" />
+                  <span>Mahaa Digital IT</span>
                   <ExternalLink className="h-3 w-3 opacity-80" />
                 </a>
               </Button>

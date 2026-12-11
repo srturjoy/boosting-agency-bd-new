@@ -2,7 +2,7 @@
 
 import Link from "next/link"
 import Image from "next/image"
-import { Facebook, MessageSquare, Phone, MapPin, Mail, Shield, Clock } from "lucide-react"
+import { Facebook, MessageSquare, Phone, MapPin, Mail, Shield, Clock, ExternalLink } from "lucide-react"
 import { useLanguage } from "@/lib/language-context"
 
 export function Footer() {
@@ -25,6 +25,7 @@ export function Footer() {
       { name: isEnglish ? "Careers" : "ক্যারিয়ার", href: "/contact" },
       { name: t("contact"), href: "/contact" },
       { name: "T&C", href: "/terms" },
+      { name: "Mahaa Digital IT", href: "https://mahaadigitalit.site/", external: true },
     ],
     social: [
       { name: "Facebook", href: "https://www.facebook.com/boostingagencyofficial", icon: Facebook },
@@ -90,9 +91,21 @@ export function Footer() {
             <ul className="mt-4 space-y-3">
               {navigation.company.map((item) => (
                 <li key={item.name}>
-                  <Link href={item.href} className="text-sm text-slate-300 hover:text-white transition-colors">
-                    {item.name}
-                  </Link>
+                  {"external" in item && item.external ? (
+                    <a
+                      href={item.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1.5 text-sm text-cyan-300 hover:text-white transition-colors"
+                    >
+                      <span>{item.name}</span>
+                      <ExternalLink className="h-3 w-3 opacity-80" />
+                    </a>
+                  ) : (
+                    <Link href={item.href} className="text-sm text-slate-300 hover:text-white transition-colors">
+                      {item.name}
+                    </Link>
+                  )}
                 </li>
               ))}
             </ul>

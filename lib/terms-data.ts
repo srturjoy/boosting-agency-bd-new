@@ -198,5 +198,166 @@ export const termsAndConditionsData: TermSection[] = [
       "অফিশিয়াল যোগাযোগের ঠিকানা: পলিসি বা বিলিং সংক্রান্ত যে কোনো তথ্যের জন্য বুস্টিং এজেন্সি বিডি-র অফিশিয়াল সিগন্যাল (+৮৮০ ১৫১৮ ৯৬১৮৯৯), ইমেইল (turjoy144@gmail.com) বা ফোনে যোগাযোগ করুন।",
       "অফিসের ঠিকানা: মিরপুর, ঢাকা-১২১৬, বাংলাদেশ (শনি–বৃহস্পতি সকাল ৯:০০–সন্ধ্যা ৬:০০; শুক্রবার বন্ধ, Asia/Dhaka GMT+6)।"
     ]
+  },
+  {
+    id: "anti-fraud-and-deceptive-advertising-policy",
+    title_en: "10. Anti-Fraud, Scam & Deceptive Advertising Policy",
+    title_bn: "১০. প্রতারণা-বিরোধী, স্ক্যাম ও বিভ্রান্তিকর বিজ্ঞাপন নীতিমালা",
+    category: "compliance",
+    badge: { en: "Zero Tolerance Policy", bn: "জিরো টলারেন্স নীতি" },
+    summary_en: "Zero Tolerance for Fraudulent Activities: Boosting Agency BD maintains a strict zero-tolerance policy toward fraudulent, deceptive, misleading, or suspicious advertising activities. Clients must not use our advertising services, payment facilities, advertising accounts, or business infrastructure to promote, facilitate, or support any fraudulent activity.",
+    summary_bn: "প্রতারণামূলক কার্যক্রমের বিরুদ্ধে জিরো টলারেন্স: বুস্টিং এজেন্সি বিডি যেকোনো ধরনের প্রতারণামূলক, বিভ্রান্তিকর বা সন্দেহজনক বিজ্ঞাপন কার্যক্রমের বিরুদ্ধে কঠোর জিরো-টলারেন্স নীতি অনুসরণ করে। আমাদের সেবা, পেমেন্ট সুবিধা বা বিজ্ঞাপন অ্যাকাউন্ট ব্যবহার করে কোনো প্রতারণামূলক কাজ করা যাবে না।",
+    points_en: [
+      "Prohibited Financial Schemes: Fake investment schemes, Ponzi schemes, pyramid schemes, and fraudulent financial opportunities are strictly prohibited.",
+      "Prohibited Employment & Visa Scams: Fake job circulars, employment scams, visa fraud, and misleading recruitment advertisements are strictly prohibited.",
+      "Prohibited E-Commerce Fraud: Fake e-commerce stores, counterfeit products, fraudulent product offers, and deceptive sales campaigns are strictly prohibited.",
+      "Prohibited Cyber & Identity Fraud: Phishing websites, identity theft, impersonation, unauthorized fundraising, and financial scams are strictly prohibited.",
+      "Prohibited Deceptive Claims: Fake testimonials, fabricated reviews, misleading discounts, false product claims, and any advertising activity intended to deceive, exploit, or financially harm individuals or businesses are strictly prohibited.",
+      "Client Responsibility: Every client is responsible for ensuring that their business, products, services, landing pages, payment methods, and advertising claims are genuine, lawful, and verifiable."
+    ],
+    points_bn: [
+      "নিষিদ্ধ আর্থিক স্কিম: ভুয়া ইনভেস্টমেন্ট স্কিম, পনজি স্কিম, পিরামিড স্কিম এবং প্রতারণামূলক আর্থিক সুযোগের প্রচার সম্পূর্ণ নিষিদ্ধ।",
+      "নিষিদ্ধ চাকরি ও ভিসা প্রতারণা: ভুয়া চাকরির সার্কুলার, নিয়োগ স্ক্যাম, ভিসা জালিয়াতি এবং বিভ্রান্তিকর নিয়োগ বিজ্ঞাপন সম্পূর্ণ নিষিদ্ধ।",
+      "নিষিদ্ধ ই-কমার্স জালিয়াতি: ভুয়া ই-কমার্স স্টোর, নকল পণ্য, প্রতারণামূলক পণ্যের অফার এবং বিভ্রান্তিকর সেলস ক্যাম্পেইন সম্পূর্ণ নিষিদ্ধ।",
+      "নিষিদ্ধ সাইবার ও পরিচয় প্রতারণা: ফিশিং ওয়েবসাইট, পরিচয় চুরি, ছদ্মবেশ ধারণ, অনুমোদনহীন তহবিল সংগ্রহ এবং আর্থিক স্ক্যাম সম্পূর্ণ নিষিদ্ধ।",
+      "নিষিদ্ধ মিথ্যা দাবি: ভুয়া টেস্টিমোনিয়াল, বানোয়াট রিভিউ, বিভ্রান্তিকর ডিসকাউন্ট, মিথ্যা পণ্যের দাবি এবং ব্যক্তি বা প্রতিষ্ঠানের আর্থিক ক্ষতি বা প্রতারণার উদ্দেশ্যে পরিচালিত যেকোনো বিজ্ঞাপন সম্পূর্ণ নিষিদ্ধ।",
+      "ক্লায়েন্টের দায়িত্ব: প্রতিটি ক্লায়েন্ট নিশ্চিত করবেন যে তাদের ব্যবসা, পণ্য, সেবা, ল্যান্ডিং পেজ, পেমেন্ট মাধ্যম এবং বিজ্ঞাপনের দাবিগুলো প্রকৃত, বৈধ এবং যাচাইযোগ্য।"
+    ]
+  },
+  {
+    id: "restricted-advertising-categories-verification",
+    title_en: "11. Restricted Advertising Categories & Special Verification",
+    title_bn: "১১. সীমাবদ্ধ বিজ্ঞাপন ক্যাটাগরি ও বিশেষ যাচাইকরণ",
+    category: "compliance",
+    badge: { en: "High-Risk Verification", bn: "বিশেষ যাচাইকরণ" },
+    summary_en: "High-Risk and Regulated Advertising Categories: Boosting Agency BD reserves the right to reject, restrict, suspend, or request additional verification for advertising campaigns involving high-risk or regulated industries.",
+    summary_bn: "উচ্চ-ঝুঁকিপূর্ণ ও নিয়ন্ত্রিত বিজ্ঞাপন ক্যাটাগরি: বুস্টিং এজেন্সি বিডি উচ্চ-ঝুঁকিপূর্ণ বা নিয়ন্ত্রিত শিল্পের বিজ্ঞাপন ক্যাম্পেইন প্রত্যাখ্যান, সীমাবদ্ধ, স্থগিত অথবা অতিরিক্ত যাচাইকরণের অনুরোধ করার পূর্ণ অধিকার সংরক্ষণ করে।",
+    points_en: [
+      "Gambling & Betting: Online betting, gambling, casino, sports betting, and unauthorized gaming platforms.",
+      "Unverified Health & Herbal Products: Suspicious herbal medicines, unauthorized supplements, unverified healthcare products, and misleading medical claims.",
+      "Unlicensed Financial & Crypto Promotions: Unlicensed financial services, investment platforms, loan schemes, and cryptocurrency-related promotions where restricted by applicable law or platform policy.",
+      "Prohibited Goods & Adult Services: Adult services, prohibited products, illegal pharmaceuticals, and restricted substances, as well as any product, service, or business category prohibited by applicable laws or advertising platform policies.",
+      "Important Verification Requirement: No campaign in a restricted category will be accepted merely because a client requests advertising services. Relevant business registration, regulatory approvals, product authorization, and other supporting documents may be required.",
+      "Legal & Platform Compliance: All campaigns remain subject to applicable Bangladesh laws and Meta, Google, TikTok, and other relevant advertising platform policies."
+    ],
+    points_bn: [
+      "জুয়া ও বেটিং প্ল্যাটফর্ম: অনলাইন বেটিং, জুয়া, ক্যাসিনো, স্পোর্টস বেটিং এবং অননুমোদিত গেমিং প্ল্যাটফর্ম।",
+      "অননুমোদিত স্বাস্থ্য ও ভেষজ পণ্য: সন্দেহজনক ভেষজ ওষুধ, অননুমোদিত সাপ্লিমেন্ট, যাচাইবিহীন স্বাস্থ্যসেবা পণ্য এবং বিভ্রান্তিকর চিকিৎসা দাবি।",
+      "লাইসেন্সবিহীন আর্থিক ও ক্রিপ্টো প্রচার: প্রযোজ্য আইন বা প্ল্যাটফর্ম নীতিমালায় সীমাবদ্ধ লাইসেন্সবিহীন আর্থিক সেবা, বিনিয়োগ প্ল্যাটফর্ম, ঋণ প্রকল্প এবং ক্রিপ্টোকারেন্সি-সংক্রান্ত প্রচার।",
+      "নিষিদ্ধ পণ্য ও অ্যাডাল্ট সেবা: অ্যাডাল্ট সার্ভিস, নিষিদ্ধ পণ্য, অবৈধ ফার্মাসিউটিক্যালস, নিয়ন্ত্রিত দ্রব্য এবং প্রযোজ্য আইন বা বিজ্ঞাপন প্ল্যাটফর্মের নীতিমালায় নিষিদ্ধ যেকোনো পণ্য, সেবা বা ব্যবসা।",
+      "গুরুত্বপূর্ণ যাচাইকরণ শর্ত: কেবল ক্লায়েন্ট অনুরোধ করলেই কোনো সীমাবদ্ধ ক্যাটাগরির ক্যাম্পেইন গ্রহণ করা হবে না। প্রাসঙ্গিক ব্যবসায়িক নিবন্ধন, নিয়ন্ত্রক অনুমোদন, পণ্যের বৈধতা সনদ এবং সহায়ক নথিপত্র প্রয়োজন হতে পারে।",
+      "আইন ও প্ল্যাটফর্ম কমপ্লায়েন্স: সকল ক্যাম্পেইন বাংলাদেশের প্রচলিত আইন এবং মেটা, গুগল, টিকটক ও অন্যান্য প্রাসঙ্গিক বিজ্ঞাপন প্ল্যাটফর্মের নীতিমালার অধীন থাকবে।"
+    ]
+  },
+  {
+    id: "suspicious-transactions-and-fund-hold-policy",
+    title_en: "12. Suspicious Transactions, Financial Fraud & Fund-Hold Policy",
+    title_bn: "১২. সন্দেহজনক লেনদেন, আর্থিক প্রতারণা ও ফান্ড-হোল্ড নীতিমালা",
+    category: "payment",
+    badge: { en: "Verification & Settlement", bn: "যাচাই ও নিষ্পত্তি" },
+    summary_en: "Right to Suspend Services and Temporarily Hold Funds: If Boosting Agency BD identifies reasonable grounds to suspect fraudulent activity, suspicious payment transactions, unauthorized fund transfers, payment manipulation, or misuse of agency advertising facilities, the Agency reserves the right to take precautionary measures.",
+    summary_bn: "সেবা স্থগিত ও সাময়িক ফান্ড হোল্ড করার অধিকার: প্রতারণামূলক কার্যক্রম, সন্দেহজনক পেমেন্ট লেনদেন, অননুমোদিত ফান্ড ট্রান্সফার বা এজেন্সির বিজ্ঞাপন সুবিধার অপব্যবহারের যুক্তিসঙ্গত কারণ পাওয়া গেলে বুস্টিং এজেন্সি বিডি সতর্কতামূলক ব্যবস্থা গ্রহণের অধিকার সংরক্ষণ করে।",
+    points_en: [
+      "Precautionary Campaign & Access Controls: Temporarily suspending the relevant advertising campaign or service and restricting access to relevant agency services and payment facilities.",
+      "Temporary Fund Hold: Temporarily placing the disputed or reasonably related funds on hold while verification is conducted.",
+      "Verification Documentation & Evidence Preservation: Requesting valid identity documents, business registration, payment receipts, transaction records, product information, and other supporting evidence, while preserving relevant communications, transaction records, campaign information, and other available evidence.",
+      "Verification & Fund Settlement: Any temporary fund hold must be reasonably related to the suspected transaction or dispute and handled in accordance with applicable laws and contractual obligations. The Agency will review available evidence and, where appropriate, communicate with the client regarding verification and settlement.",
+      "Fair Settlement Guarantee: Funds will not be treated as automatically forfeited or transferred to the Agency merely because a suspicion has arisen. Refunds, releases, or other lawful settlements will be handled based on the verification outcome, applicable legal requirements, and any lawful instructions from competent authorities."
+    ],
+    points_bn: [
+      "সতর্কতামূলক ক্যাম্পেইন ও অ্যাক্সেস নিয়ন্ত্রণ: সংশ্লিষ্ট বিজ্ঞাপন ক্যাম্পেইন বা সেবা সাময়িকভাবে স্থগিত করা এবং প্রাসঙ্গিক এজেন্সি সেবা ও পেমেন্ট সুবিধায় অ্যাক্সেস সীমাবদ্ধ করা।",
+      "সাময়িক ফান্ড হোল্ড: যাচাইকরণ প্রক্রিয়া চলাকালীন বিতর্কিত বা যুক্তিসঙ্গতভাবে সংশ্লিষ্ট তহবিল সাময়িকভাবে হোল্ড বা স্থগিত রাখা।",
+      "নথিপত্র যাচাই ও প্রমাণ সংরক্ষণ: বৈধ পরিচয়পত্র, ব্যবসায়িক নিবন্ধন, পেমেন্ট রসিদ, লেনদেনের রেকর্ড ও পণ্যের তথ্য চাওয়া এবং সংশ্লিষ্ট যোগাযোগ, লেনদেন ও ক্যাম্পেইন তথ্য প্রমাণ হিসেবে সংরক্ষণ করা।",
+      "যাচাই ও ফান্ড নিষ্পত্তি: যেকোনো সাময়িক ফান্ড হোল্ড সন্দেহজনক লেনদেন বা বিরোধের সাথে যুক্তিসঙ্গতভাবে সম্পর্কিত হতে হবে এবং প্রচলিত আইন ও চুক্তি অনুযায়ী পরিচালিত হবে। এজেন্সি প্রাপ্ত প্রমাণ পর্যালোচনা করে প্রয়োজন অনুযায়ী ক্লায়েন্টের সাথে যোগাযোগ করবে।",
+      "ন্যায্য নিষ্পত্তি নিশ্চয়তা: কেবল সন্দেহ তৈরি হওয়ার কারণে কোনো অর্থ স্বয়ংক্রিয়ভাবে বাজেয়াপ্ত বা এজেন্সির নামে স্থানান্তরিত বলে গণ্য হবে না। যাচাইয়ের ফলাফল, আইনি বাধ্যবাধকতা এবং যথাযথ কর্তৃপক্ষের বৈধ নির্দেশনা অনুযায়ী রিফান্ড, রিলিজ বা আইনি নিষ্পত্তি সম্পন্ন হবে।"
+    ]
+  },
+  {
+    id: "investigation-cooperation-and-legal-action",
+    title_en: "13. Investigation Cooperation & Legal Action",
+    title_bn: "১৩. তদন্তে সহযোগিতা ও আইনি ব্যবস্থা",
+    category: "compliance",
+    badge: { en: "Law Enforcement Cooperation", bn: "আইনি সহযোগিতা" },
+    summary_en: "Cooperation with Law Enforcement Authorities: Where credible evidence or reasonable grounds indicate potential fraud, financial crime, cybercrime, or other unlawful activities, Boosting Agency BD reserves the right to preserve evidence, report to competent authorities, and seek appropriate legal remedies.",
+    summary_bn: "আইনশৃঙ্খলা রক্ষাকারী বাহিনীর সাথে সহযোগিতা: বিশ্বাসযোগ্য প্রমাণ বা যুক্তিসঙ্গত কারণে সম্ভাব্য প্রতারণা, আর্থিক অপরাধ, সাইবার অপরাধ বা বেআইনি কার্যক্রমের ইঙ্গিত পাওয়া গেলে বুস্টিং এজেন্সি বিডি প্রমাণ সংরক্ষণ, কর্তৃপক্ষের কাছে রিপোর্ট এবং আইনি ব্যবস্থা গ্রহণের অধিকার রাখে।",
+    points_en: [
+      "Evidence Preservation: Preserve relevant transaction records, payment information, screenshots, advertisements, URLs, communications, and other available evidence.",
+      "Reporting to Competent Authorities: Submit complaints or reports to the appropriate Cyber Crime Investigation Units, law enforcement agencies, financial institutions, and other competent authorities, and provide relevant information and supporting documents when lawfully requested or required.",
+      "Legal Remedies under Bangladesh Law: Seek appropriate legal remedies under the applicable laws of the People's Republic of Bangladesh.",
+      "Digital Asset Investigation & Non-Interference: Where necessary, the Agency may request an investigation into the relevant Facebook pages, websites, business identities, payment accounts, telephone numbers, and associated digital activities. The Agency will cooperate with lawful investigation procedures and will not interfere with any official investigation.",
+      "Client Acknowledgment: Clients acknowledge that suspected fraudulent or illegal activities may result in service suspension, payment verification, reporting to competent authorities, and appropriate legal proceedings."
+    ],
+    points_bn: [
+      "প্রমাণ সংরক্ষণ: প্রাসঙ্গিক লেনদেনের রেকর্ড, পেমেন্ট তথ্য, স্ক্রিনশট, বিজ্ঞাপন, ইউআরএল, যোগাযোগের তথ্য এবং অন্যান্য প্রাপ্ত প্রমাণ সংরক্ষণ করা।",
+      "যথাযথ কর্তৃপক্ষের কাছে রিপোর্ট: সাইবার ক্রাইম ইনভেস্টিগেশন ইউনিট, আইনশৃঙ্খলা রক্ষাকারী বাহিনী, আর্থিক প্রতিষ্ঠান এবং অন্যান্য যথাযথ কর্তৃপক্ষের কাছে অভিযোগ বা রিপোর্ট দাখিল করা এবং আইনসম্মত অনুরোধে প্রয়োজনীয় নথিপত্র সরবরাহ করা।",
+      "বাংলাদেশের আইনে প্রতিকার: গণপ্রজাতন্ত্রী বাংলাদেশের প্রচলিত আইনের অধীনে যথাযথ আইনি প্রতিকার গ্রহণ করা।",
+      "ডিজিটাল অ্যাসেট তদন্ত ও অ-হস্তক্ষেপ: প্রয়োজনে সংশ্লিষ্ট ফেসবুক পেজ, ওয়েবসাইট, ব্যবসায়িক পরিচয়, পেমেন্ট অ্যাকাউন্ট, টেলিফোন নম্বর এবং সংশ্লিষ্ট ডিজিটাল কার্যক্রমের তদন্তের অনুরোধ জানানো হতে পারে। এজেন্সি বৈধ তদন্ত প্রক্রিয়ায় পূর্ণ সহযোগিতা করবে এবং কোনো সরকারি তদন্তে হস্তক্ষেপ করবে না।",
+      "ক্লায়েন্টের স্বীকৃতি: ক্লায়েন্ট স্বীকার করেন যে সন্দেহজনক প্রতারণামূলক বা অবৈধ কার্যক্রমের ফলে সেবা স্থগিত, পেমেন্ট যাচাই, যথাযথ কর্তৃপক্ষের কাছে রিপোর্ট এবং প্রযোজ্য আইনি পদক্ষেপ গ্রহণ করা হতে পারে।"
+    ]
+  },
+  {
+    id: "official-communication-and-anti-harassment-policy",
+    title_en: "14. Official Communication, Anti-Harassment & Employee Protection Policy",
+    title_bn: "১৪. অফিশিয়াল যোগাযোগ, হয়রানি-বিরোধী ও কর্মী সুরক্ষা নীতিমালা",
+    category: "compliance",
+    badge: { en: "Official Channels Only", bn: "অফিশিয়াল চ্যানেল" },
+    summary_en: "IMPORTANT – OFFICIAL COMMUNICATION WARNING: Clients, advertisers, and associated individuals are strictly requested to refrain from repeated unwanted phone calls, unsolicited messages, threats, harassment, abusive language, intimidation, or any conduct that disrupts the Agency's normal business operations.",
+    summary_bn: "গুরুত্বপূর্ণ – অফিশিয়াল যোগাযোগ সতর্কতা: ক্লায়েন্ট, বিজ্ঞাপনদাতা ও সংশ্লিষ্ট সকলকে বারবার অপ্রয়োজনীয় ফোন কল, অনাকাঙ্ক্ষিত মেসেজ, হুমকি, হয়রানি, অশালীন ভাষা, ভয়ভীতি প্রদর্শন বা এজেন্সির স্বাভাবিক ব্যবসায়িক কার্যক্রমে বিঘ্ন সৃষ্টিকারী যেকোনো আচরণ থেকে বিরত থাকার জন্য কঠোরভাবে অনুরোধ করা হচ্ছে।",
+    points_en: [
+      "Anti-Harassment & Record Preservation: If any individual repeatedly contacts, threatens, harasses, or attempts to intimidate our employees or representatives, Boosting Agency BD reserves the right to preserve relevant phone numbers, call logs, call recordings where lawfully obtained, messages, screenshots, and other communication records, and submit relevant evidence to law enforcement agencies and competent authorities when necessary.",
+      "Channel & Service Protection: Restrict, block, or discontinue communication through the phone numbers or communication channels being misused; suspend non-essential communication or services where reasonably necessary to protect employees and business operations; and seek appropriate legal remedies under the applicable laws of Bangladesh.",
+      "Designated Official Communication Channels: Clients must use designated channels for inquiries, complaints, billing disputes, and refund requests — Official Website: https://boostingagencyofficial.site/ | Service Website: https://service.boostingagencyofficial.site/ | Additional Service Website: https://service1.boostingagencyofficial.site/ | Unit Website (Mahaa Digital IT): https://mahaadigitalit.site/ | Official WhatsApp & Hotline: +880 1518 961899.",
+      "Our Position: Boosting Agency BD is committed to resolving disputes professionally and lawfully. However, threats, harassment, intimidation, abusive communication, or deliberate interference with our employees and business operations will not be tolerated. We reserve the right to take reasonable protective measures and pursue appropriate legal remedies whenever necessary."
+    ],
+    points_bn: [
+      "হয়রানি-বিরোধী ও রেকর্ড সংরক্ষণ: কোনো ব্যক্তি বারবার অযাচিত যোগাযোগ, হুমকি, হয়রানি বা আমাদের কর্মী ও প্রতিনিধিদের ভয়ভীতি দেখানোর চেষ্টা করলে বুস্টিং এজেন্সি বিডি সংশ্লিষ্ট ফোন নম্বর, কল লগ, আইনসম্মতভাবে সংরক্ষিত কল রেকর্ডিং, মেসেজ, স্ক্রিনশট ও অন্যান্য প্রমাণ সংরক্ষণ এবং প্রয়োজনে আইনশৃঙ্খলা রক্ষাকারী বাহিনীর কাছে জমা দেওয়ার অধিকার রাখে।",
+      "চ্যানেল ও কর্মী সুরক্ষা ব্যবস্থা: অপব্যবহৃত ফোন নম্বর বা যোগাযোগ মাধ্যম সীমাবদ্ধ, ব্লক বা বিচ্ছিন্ন করা; কর্মী ও ব্যবসায়িক কার্যক্রম রক্ষায় অপ্রয়োজনীয় যোগাযোগ বা সেবা সাময়িক স্থগিত করা এবং বাংলাদেশের প্রচলিত আইনে যথাযথ আইনি ব্যবস্থা গ্রহণ করা।",
+      "নির্ধারিত অফিশিয়াল যোগাযোগ মাধ্যম: সেবা সংক্রান্ত জিজ্ঞাসা, অভিযোগ, বিলিং বিরোধ বা রিফান্ড অনুরোধের জন্য নির্ধারিত মাধ্যম ব্যবহার করুন — অফিশিয়াল ওয়েবসাইট: https://boostingagencyofficial.site/ | সার্ভিস ওয়েবসাইট: https://service.boostingagencyofficial.site/ | অতিরিক্ত সার্ভিস ওয়েবসাইট: https://service1.boostingagencyofficial.site/ | সিস্টার ইউনিট (Mahaa Digital IT): https://mahaadigitalit.site/ | অফিশিয়াল হোয়াটসঅ্যাপ ও হটলাইন: +880 1518 961899।",
+      "আমাদের অবস্থান: বুস্টিং এজেন্সি বিডি পেশাদার ও আইনানুগ উপায়ে বিরোধ নিষ্পত্তিতে প্রতিশ্রুতিবদ্ধ। তবে কর্মীদের প্রতি হুমকি, হয়রানি, ভয়ভীতি, অশালীন আচরণ বা ব্যবসায়িক কার্যক্রমে ইচ্ছাকৃত হস্তক্ষেপ কোনোভাবেই বরদাশত করা হবে না।"
+    ]
+  },
+  {
+    id: "policy-enforcement-suspension-and-termination",
+    title_en: "15. Policy Enforcement, Suspension & Termination",
+    title_bn: "১৫. নীতিমালা প্রয়োগ, সেবা স্থগিতকরণ ও চুক্তি বাতিল",
+    category: "compliance",
+    badge: { en: "Enforcement & Rights", bn: "নীতি প্রয়োগ ও অধিকার" },
+    summary_en: "Agency's Right to Enforce Policies: Any violation of these Terms & Conditions, fraudulent activity, provision of false information, misuse of agency services, or involvement in prohibited advertising may result in rejection, suspension, verification, reporting, or termination.",
+    summary_bn: "এজেন্সির নীতিমালা প্রয়োগের অধিকার: এই শর্তাবলীর কোনো লঙ্ঘন, প্রতারণামূলক কার্যক্রম, মিথ্যা তথ্য প্রদান, সেবার অপব্যবহার বা নিষিদ্ধ বিজ্ঞাপনে সম্পৃক্ততার ক্ষেত্রে এজেন্সি তাৎক্ষণিক ব্যবস্থা গ্রহণ ও চুক্তি বাতিল করতে পারবে।",
+    points_en: [
+      "Immediate Enforcement Measures: Immediate rejection of the advertising request, campaign suspension or termination, temporary restriction of agency services pending verification, and additional identity or transaction verification.",
+      "Reporting & Termination: Reporting to relevant advertising platforms or competent authorities where appropriate, and contract termination in accordance with applicable law and these Terms.",
+      "Settlement of Balances & Refunds: Any outstanding financial settlement, unspent advertising balance, disputed amount, or refund will be handled according to the applicable Refund Policy, this Agreement, and the laws of Bangladesh.",
+      "Client Rights Safeguard: Nothing in this section authorizes the Agency to confiscate client funds, impose unlawful penalties, or disregard any legal rights of the client."
+    ],
+    points_bn: [
+      "তাৎক্ষণিক ব্যবস্থা: বিজ্ঞাপন অনুরোধ তাৎক্ষণিক প্রত্যাখ্যান, ক্যাম্পেইন স্থগিত বা বন্ধ করা, যাচাইকরণ সম্পন্ন না হওয়া পর্যন্ত সেবা সীমাবদ্ধ করা এবং অতিরিক্ত পরিচয় বা লেনদেন যাচাইকরণ।",
+      "রিপোর্টিং ও চুক্তি সমাপ্তি: প্রযোজ্য ক্ষেত্রে সংশ্লিষ্ট বিজ্ঞাপন প্ল্যাটফর্ম বা যথাযথ কর্তৃপক্ষের কাছে রিপোর্ট করা এবং প্রচলিত আইন ও এই শর্তাবলী অনুযায়ী চুক্তি বাতিল করা।",
+      "আর্থিক নিষ্পত্তি ও রিফান্ড: যেকোনো বকেয়া হিসাব, অব্যবহৃত বিজ্ঞাপন ব্যালেন্স, বিতর্কিত অর্থ বা রিফান্ড প্রযোজ্য রিফান্ড নীতিমালা, এই চুক্তি এবং বাংলাদেশের আইন অনুযায়ী নিষ্পত্তি করা হবে।",
+      "ক্লায়েন্টের আইনি অধিকার সুরক্ষা: এই ধারার কোনো কিছুই এজেন্সিকে ক্লায়েন্টের অর্থ বেআইনিভাবে বাজেয়াপ্ত করা, অবৈধ জরিমানা আরোপ করা বা ক্লায়েন্টের কোনো বৈধ আইনি অধিকার উপেক্ষা করার ক্ষমতা দেয় না।"
+    ]
+  },
+  {
+    id: "client-declaration-and-acceptance",
+    title_en: "16. Client Declaration & Acceptance",
+    title_bn: "১৬. ক্লায়েন্টের ঘোষণা ও সম্মতি",
+    category: "terms",
+    badge: { en: "Client Declaration", bn: "ক্লায়েন্ট ঘোষণা" },
+    summary_en: "By purchasing, requesting, or continuing to use Boosting Agency BD's services, the client confirms that all submitted information is genuine, the client holds legal authority to advertise, and all terms and communication standards are accepted.",
+    summary_bn: "বুস্টিং এজেন্সি বিডি-র কোনো সেবা ক্রয়, অনুরোধ বা ব্যবহার অব্যাহত রাখার মাধ্যমে ক্লায়েন্ট নিশ্চিত করছেন যে প্রদত্ত সকল তথ্য সঠিক, বিজ্ঞাপনের বৈধ অধিকার ক্লায়েন্টের রয়েছে এবং এই সকল নীতিমালা তিনি মেনে চলছেন।",
+    points_en: [
+      "Accuracy of Information: All submitted business, identity, product, and payment information is accurate and genuine.",
+      "Legal Authority & Lawful Use: The client has the legal authority to advertise the relevant products or services and will not use the Agency's services for fraud, deception, illegal activities, or prohibited advertising.",
+      "Legal & Platform Compliance: The client agrees to comply with applicable Bangladesh laws and relevant advertising platform policies.",
+      "Understanding of Procedures & Professional Conduct: The client understands the Agency's verification, campaign suspension, temporary fund-hold, evidence-preservation, and lawful reporting procedures, and agrees to communicate professionally through designated official channels.",
+      "Integral Terms Agreement: These provisions form an integral part of the Boosting Agency BD Terms & Conditions and should be read together with all existing payment, refund, privacy, liability, and dispute-resolution provisions."
+    ],
+    points_bn: [
+      "তথ্যের সত্যতা: প্রদত্ত সকল ব্যবসায়িক, পরিচয়, পণ্য এবং পেমেন্ট সংক্রান্ত তথ্য সঠিক ও প্রকৃত।",
+      "আইনি অধিকার ও বৈধ ব্যবহার: সংশ্লিষ্ট পণ্য বা সেবা বিজ্ঞাপনের পূর্ণ আইনি অধিকার ক্লায়েন্টের রয়েছে এবং প্রতারণা, বিভ্রান্তি, অবৈধ কাজ বা নিষিদ্ধ বিজ্ঞাপনের জন্য এজেন্সির সেবা ব্যবহার করবেন না।",
+      "আইন ও প্ল্যাটফর্ম নীতিমালা অনুসরণ: ক্লায়েন্ট বাংলাদেশের প্রচলিত আইন এবং প্রাসঙ্গিক বিজ্ঞাপন প্ল্যাটফর্মের নীতিমালা মেনে চলতে সম্মত হচ্ছেন।",
+      "প্রক্রিয়া ও পেশাদার যোগাযোগ: ক্লায়েন্ট এজেন্সির যাচাইকরণ, ক্যাম্পেইন স্থগিতকরণ, সাময়িক ফান্ড-হোল্ড, প্রমাণ সংরক্ষণ ও আইনানুগ রিপোর্টিং প্রক্রিয়া সম্পর্কে অবগত এবং নির্ধারিত অফিশিয়াল চ্যানেলের মাধ্যমে পেশাদারভাবে যোগাযোগ করতে সম্মত।",
+      "সমন্বিত চুক্তির অংশ: এই ধারাগুলো বুস্টিং এজেন্সি বিডি-র শর্তাবলীর অবিচ্ছেদ্য অংশ হিসেবে বিদ্যমান পেমেন্ট, রিফান্ড, গোপনীয়তা, দায়বদ্ধতা ও বিরোধ নিষ্পত্তি বিধানের সাথে একত্রে প্রযোজ্য হবে।"
+    ]
   }
 ]

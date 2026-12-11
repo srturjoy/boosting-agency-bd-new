@@ -185,13 +185,20 @@ export default async function TeamMemberPage({ params }: { params: Promise<{ id:
         "url": canonicalUrl,
         "jobTitle": "Founder & CEO",
         "description": "Founder & CEO of Boosting Agency BD. Full-stack digital growth strategist, performance marketing consultant, branding advisor, and AI automation specialist.",
-        "worksFor": {
-          "@type": "Organization",
-          "@id": "https://boostingagencyofficial.site/#organization",
-          "name": "Boosting Agency BD",
-          "url": "https://boostingagencyofficial.site/",
-          "logo": "https://boostingagencyofficial.site/logo.webp"
-        },
+        "worksFor": [
+          {
+            "@type": "Organization",
+            "@id": "https://boostingagencyofficial.site/#organization",
+            "name": "Boosting Agency BD",
+            "url": "https://boostingagencyofficial.site/",
+            "logo": "https://boostingagencyofficial.site/logo.webp"
+          },
+          {
+            "@type": "Organization",
+            "name": "Mahaa Digital IT",
+            "url": "https://mahaadigitalit.site/"
+          }
+        ],
         "alumniOf": {
           "@type": "EducationalOrganization",
           "name": "Bangladesh University of Business and Technology (BUBT)",
@@ -299,6 +306,7 @@ export default async function TeamMemberPage({ params }: { params: Promise<{ id:
         ],
         "sameAs": [
           "https://turjoy.site/",
+          "https://mahaadigitalit.site/",
           "https://boostingagencyofficial.site/team/siddiqur-rahman-turjoy",
           "https://boostingagencyofficial.site/about"
         ],

@@ -176,7 +176,7 @@ export default function TermsAndConditionsPage() {
             </div>
 
             <div className="mt-6 flex flex-wrap items-center justify-center gap-4 text-xs text-slate-300">
-              <span>{isEnglish ? "Last Updated: October 10, 2026" : "সর্বশেষ হালনাগাদ: ১০ অক্টোবর, ২০২৬"}</span>
+              <span>{isEnglish ? "Last Updated: December 11, 2026" : "সর্বশেষ হালনাগাদ: ১১ ডিসেম্বর, ২০২৬"}</span>
               <span>•</span>
               <span>{isEnglish ? "Effective for: All Active Clients" : "প্রযোজ্য: সকল সক্রিয় ক্লায়েন্ট"}</span>
               <span>•</span>
@@ -289,7 +289,7 @@ export default function TermsAndConditionsPage() {
                   <div className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-800/80 pb-4">
                     <div className="flex items-center gap-3">
                       <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-cyan-500/10 text-xs font-bold text-cyan-400 border border-cyan-500/20">
-                        {idx + 1}
+                        {section.title_en.match(/^(\d+)\./)?.[1] || idx + 1}
                       </span>
                       <h2 className="text-lg font-bold text-white sm:text-xl">{title}</h2>
                     </div>
@@ -407,6 +407,39 @@ export default function TermsAndConditionsPage() {
                     className="hover:underline text-cyan-400"
                   >
                     boostingagencyofficial.site
+                  </a>
+                </div>
+                <div className="flex items-center gap-2">
+                  <ExternalLink className="h-3.5 w-3.5 shrink-0 text-cyan-400" />
+                  <a
+                    href="https://service.boostingagencyofficial.site"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="hover:underline text-slate-300 hover:text-cyan-400"
+                  >
+                    service.boostingagencyofficial.site
+                  </a>
+                </div>
+                <div className="flex items-center gap-2">
+                  <ExternalLink className="h-3.5 w-3.5 shrink-0 text-cyan-400" />
+                  <a
+                    href="https://service1.boostingagencyofficial.site"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="hover:underline text-slate-300 hover:text-cyan-400"
+                  >
+                    service1.boostingagencyofficial.site
+                  </a>
+                </div>
+                <div className="flex items-center gap-2">
+                  <ExternalLink className="h-3.5 w-3.5 shrink-0 text-cyan-400" />
+                  <a
+                    href="https://mahaadigitalit.site/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="hover:underline text-slate-300 hover:text-cyan-400"
+                  >
+                    mahaadigitalit.site (Mahaa Digital IT)
                   </a>
                 </div>
               </div>
