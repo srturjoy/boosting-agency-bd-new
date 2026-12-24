@@ -12,10 +12,6 @@ const teamImages = [
     url: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=800&auto=format&fit=crop'
   },
   {
-    filename: 'abir-islam-joy.webp',
-    url: 'https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?q=80&w=800&auto=format&fit=crop'
-  },
-  {
     filename: 'azom.webp',
     url: 'https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?q=80&w=800&auto=format&fit=crop'
   }

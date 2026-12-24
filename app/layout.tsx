@@ -197,9 +197,6 @@ const jsonLd = {
           "@id": "https://boostingagencyofficial.site/team/joynal-abedin-joy#person"
         },
         {
-          "@id": "https://boostingagencyofficial.site/team/abir-islam-joy#person"
-        },
-        {
           "@id": "https://boostingagencyofficial.site/team/azom#person"
         }
       ],
@@ -530,38 +527,6 @@ const jsonLd = {
       },
       "sameAs": [
         "https://boostingagencyofficial.site/team/joynal-abedin-joy"
-      ]
-    },
-    {
-      "@type": "Person",
-      "@id": "https://boostingagencyofficial.site/team/abir-islam-joy#person",
-      "name": "Abir Islam Joy",
-      "givenName": "Abir",
-      "familyName": "Islam",
-      "additionalName": "Joy",
-      "alternateName": [
-        "Abir Islam (Joy)",
-        "Abir Islam",
-        "আবির ইসলাম জয়"
-      ],
-      "url": "https://boostingagencyofficial.site/team/abir-islam-joy",
-      "jobTitle": "Creative Media Buyer & Growth Strategist",
-      "worksFor": {
-        "@id": "https://boostingagencyofficial.site/#organization"
-      },
-      "image": {
-        "@type": "ImageObject",
-        "@id": "https://boostingagencyofficial.site/images/team/abir-islam-joy.webp#primaryimage",
-        "url": "https://boostingagencyofficial.site/images/team/abir-islam-joy.webp",
-        "contentUrl": "https://boostingagencyofficial.site/images/team/abir-islam-joy.webp",
-        "name": "Abir Islam Joy — Creative Media Buyer & Growth Strategist at Boosting Agency BD",
-        "caption": "Abir Islam Joy, Creative Media Buyer & Growth Strategist at Boosting Agency BD",
-        "width": 800,
-        "height": 1000,
-        "encodingFormat": "image/webp"
-      },
-      "sameAs": [
-        "https://boostingagencyofficial.site/team/abir-islam-joy"
       ]
     },
     {

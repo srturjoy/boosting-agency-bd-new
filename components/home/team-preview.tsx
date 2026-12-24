@@ -51,11 +51,12 @@ export function TeamPreview() {
             whileInView="visible"
             viewport={{ once: true, amount: 0.05 }}
             variants={staggerContainer}
-            className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3.5 sm:gap-5"
+            className="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-3 gap-3.5 sm:gap-5"
           >
             {TEAM_MEMBERS.map((member, idx) => {
               const isCeo = member.id === "siddiqur-rahman-turjoy"
-              const isLastSpecialist = !isCeo && idx === TEAM_MEMBERS.length - 1
+              const specialistCount = TEAM_MEMBERS.filter((m) => m.id !== "siddiqur-rahman-turjoy").length
+              const isOddLastSpecialist = !isCeo && specialistCount % 2 === 1 && idx === TEAM_MEMBERS.length - 1
               const photoUrl = member.defaultImages[0]?.url || `/images/team/${member.id}.webp`
               const displayName = isEnglish
                 ? member.preferredName
@@ -71,8 +72,8 @@ export function TeamPreview() {
                   variants={fadeInUp}
                   className={
                     isCeo
-                      ? "col-span-2 sm:col-span-3 lg:col-span-1 max-w-xs sm:max-w-sm lg:max-w-none mx-auto w-full mb-5 lg:mb-0 h-full"
-                      : isLastSpecialist
+                      ? "col-span-2 lg:col-span-1 max-w-xs sm:max-w-sm lg:max-w-none mx-auto w-full mb-5 lg:mb-0 h-full"
+                      : isOddLastSpecialist
                         ? "col-span-2 max-w-[13rem] mx-auto w-full sm:col-span-1 sm:max-w-none h-full"
                         : "h-full"
                   }

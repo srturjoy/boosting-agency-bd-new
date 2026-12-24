@@ -23,7 +23,7 @@ import {
 import { useLanguage } from "@/lib/language-context"
 import { TEAM_MEMBERS, TeamMember } from "@/data/team"
 
-// Keep export for compatibility while displaying all 4 experts in the team roster
+// Keep export for compatibility while displaying all active experts in the team roster
 export const SPECIALIST_MEMBERS = TEAM_MEMBERS
 
 // Duplicate list for infinite smooth marquee
@@ -166,7 +166,9 @@ export function TeamCarousel() {
               title={isEnglish ? "Grid View" : "গ্রিড ভিউ"}
             >
               <LayoutGrid className="h-3.5 w-3.5" />
-              <span className="hidden sm:inline">{isEnglish ? `All ${TEAM_MEMBERS.length} Experts` : "সব ৫ জন"}</span>
+              <span className="hidden sm:inline">
+                {isEnglish ? `All ${TEAM_MEMBERS.length} Experts` : `সব ${TEAM_MEMBERS.length.toLocaleString("bn-BD")} জন`}
+              </span>
             </button>
           </div>
 
@@ -307,9 +309,9 @@ export function TeamCarousel() {
           ))}
         </div>
       ) : (
-        /* RENDER VIEW 2: RESPONSIVE GRID (ALL 4 EXPERTS) */
+        /* RENDER VIEW 2: RESPONSIVE GRID */
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 relative z-10">
-          <div className="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-4 gap-3.5 sm:gap-5">
+          <div className="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-3 gap-3.5 sm:gap-5">
             {TEAM_MEMBERS.map((member) => (
               <Card 
                 key={member.id} 

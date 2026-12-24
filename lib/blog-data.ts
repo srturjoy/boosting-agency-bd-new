@@ -595,8 +595,8 @@ export const existingBlogPosts: BlogPost[] = [
     readTime: "7 min read",
     readTimeBn: "৭ মিনিট পড়ুন",
     category: "Social Media",
-    author: "Abir Islam Joy",
-    authorRole: "Creative Media Buyer & Growth Strategist",
+    author: "Boosting Agency BD Strategy Team",
+    authorRole: "Social Media & Creative Specialists",
     targetKeywords: ["Instagram Marketing", "Instagram Reels Bangladesh", "Social Media Growth"],
     externalLinks: ["Instagram Creators", "Meta for Business"],
     internalLinks: [
