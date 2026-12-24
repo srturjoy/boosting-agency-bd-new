@@ -103,6 +103,30 @@ const FAQ_ITEMS: FaqItem[] = [
     linkLabel: "Contact Us on WhatsApp or Email",
     linkLabelBn: "হোয়াটসঅ্যাপ বা ইমেইলে যোগাযোগ করুন",
   },
+  {
+    id: "cod-courier-cro",
+    question: "How do you reduce fake orders, cancellations, and courier RTO losses for COD e-commerce?",
+    questionBn: "COD ই-কমার্সের ফেইক অর্ডার, অর্ডার ক্যান্সেলেশন এবং কুরিয়ার রিটার্ন (RTO) কীভাবে কমানো হয়?",
+    answer:
+      "We combine landing page Conversion Rate Optimization (CRO) with automated COD confirmation workflows (WhatsApp/SMS verification), risky order pattern detection, and courier performance comparison by delivery success rate and area—reducing wasted shipping fees and improving net delivered orders.",
+    answerBn:
+      "আমরা ল্যান্ডিং পেজ CRO-এর সাথে অটোমেটেড COD অর্ডার কনফার্মেশন (হোয়াটসঅ্যাপ/SMS ভেরিফিকেশন), সন্দেহজনক অর্ডার শনাক্তকরণ এবং এরিয়া-ভিত্তিক কুরিয়ার ডেলিভারি সাকসেস রেট বিশ্লেষণ সমন্বয় করি, যাতে রিটার্ন (RTO) খরচ কমে এবং প্রকৃত ডেলিভারি বাড়ে।",
+    linkHref: "/services#cod-courier-optimization",
+    linkLabel: "Explore COD & Courier Optimization",
+    linkLabelBn: "COD ও কুরিয়ার অপটিমাইজেশন দেখুন",
+  },
+  {
+    id: "creative-testing-and-profit-bi",
+    question: "Do you handle ad creative production, Meta Andromeda testing, and net profit reporting?",
+    questionBn: "আপনারা কি অ্যাড ক্রিয়েটিভ প্রোডাকশন, মেটা অ্যান্ড্রোমিডা টেস্টিং এবং নেট প্রফিট রিপোর্টিং করেন?",
+    answer:
+      "Yes. Our creative workflow builds static, video, and UGC-style ads structured around hook and angle testing for Meta Andromeda broad targeting. Alongside ad spend and ROAS, our Profit & BI tracking factors product COGS, courier charges, return costs, and customer LTV—and includes an interactive E-commerce Profit Calculator on our Services page.",
+    answerBn:
+      "হ্যাঁ। আমরা মেটা অ্যান্ড্রোমিডা ব্রড টার্গেটিংয়ের জন্য হুক ও অ্যাঙ্গেল টেস্টিং-ভিত্তিক স্ট্যাটিক, ভিডিও ও UGC ক্রিয়েটিভ তৈরি করি। অ্যাড স্পেন্ড ও ROAS-এর পাশাপাশি আমাদের প্রফিট BI সিস্টেমে প্রোডাক্ট খরচ, কুরিয়ার ফি, রিটার্ন কস্ট ও LTV বিশ্লেষণ করা হয়—এবং সার্ভিস পেজে ইন্টারঅ্যাক্টিভ প্রফিট ক্যালকুলেটর রয়েছে।",
+    linkHref: "/services#profit-bi",
+    linkLabel: "Open Profit BI & Calculator",
+    linkLabelBn: "প্রফিট BI ও ক্যালকুলেটর দেখুন",
+  },
 ]
 
 export function HomeFaq() {

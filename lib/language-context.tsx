@@ -23,13 +23,13 @@ export const translations: Translations = {
   getStarted: { en: "Get Started", bn: "শুরু করুন" },
   
   // Hero Section
-  heroTagline: { en: "Digital Marketing Agency in Bangladesh", bn: "বাংলাদেশের ডিজিটাল মার্কেটিং এজেন্সি" },
+  heroTagline: { en: "E-Commerce Growth & Performance Marketing Agency in Bangladesh", bn: "বাংলাদেশের ই-কমার্স গ্রোথ ও পারফরম্যান্স মার্কেটিং এজেন্সি" },
   heroTitle1: { en: "Boost Your Business with", bn: "আপনার ব্যবসা বৃদ্ধি করুন" },
   heroTitleHighlight: { en: "Data-Driven", bn: "ডেটা-চালিত" },
   heroTitle2: { en: "Marketing", bn: "মার্কেটিং দিয়ে" },
   heroDescription: { 
-    en: "We help businesses grow through strategic digital marketing, creative advertising, and cutting-edge AI automation. Transform your online presence and drive real results.",
-    bn: "আমরা কৌশলগত ডিজিটাল মার্কেটিং, সৃজনশীল বিজ্ঞাপন এবং অত্যাধুনিক AI অটোমেশনের মাধ্যমে ব্যবসা বৃদ্ধিতে সহায়তা করি। আপনার অনলাইন উপস্থিতি রূপান্তর করুন।"
+    en: "Your complete e-commerce growth partner—combining Meta Andromeda, Google & TikTok Ads, creative production, CRO, COD & courier optimization, AI automation, and net profit intelligence to scale sustainable revenue.",
+    bn: "আপনার সম্পূর্ণ ই-কমার্স গ্রোথ পার্টনার—মেটা অ্যাডস, গুগল ও টিকটক বিজ্ঞাপন, ক্রিয়েটিভ প্রোডাকশন, CRO, COD ও কুরিয়ার অপটিমাইজেশন, এআই অটোমেশন এবং নেট প্রফিট ইন্টেলিজেন্সের সমন্বয়ে টেকসই বিক্রি বৃদ্ধি।"
   },
   getFreeConsultation: { en: "Get Free Consultation", bn: "বিনামূল্যে পরামর্শ নিন" },
   viewOurWork: { en: "View Our Work", bn: "আমাদের কাজ দেখুন" },
@@ -41,17 +41,17 @@ export const translations: Translations = {
   
   // Dynamic Hero Text Options
   dataDrivenMarketing: { en: "Data-Driven Digital Marketing", bn: "ডেটা-চালিত ডিজিটাল মার্কেটিং" },
-  seoOptimization: { en: "SEO Optimization", bn: "এসইও অপটিমাইজেশন" },
-  paidAds: { en: "Paid Ads", bn: "পেইড বিজ্ঞাপন" },
-  socialMedia: { en: "Social Media", bn: "সোশ্যাল মিডিয়া" },
-  aiAutomation: { en: "AI Automation", bn: "এআই অটোমেশন" },
+  seoOptimization: { en: "E-Commerce Growth Systems", bn: "ই-কমার্স গ্রোথ সিস্টেম" },
+  paidAds: { en: "Performance Advertising", bn: "পারফরম্যান্স বিজ্ঞাপন" },
+  socialMedia: { en: "CRO & COD Optimization", bn: "CRO ও COD অপটিমাইজেশন" },
+  aiAutomation: { en: "AI Marketing Automation", bn: "এআই মার্কেটিং অটোমেশন" },
   
   // Services Section
   ourServices: { en: "Our Services", bn: "আমাদের সেবাসমূহ" },
-  servicesTitle: { en: "Everything You Need to Grow Online", bn: "অনলাইনে বৃদ্ধির জন্য যা কিছু প্রয়োজন" },
+  servicesTitle: { en: "Complete E-Commerce Growth & Performance Systems", bn: "ই-কমার্স গ্রোথ ও পারফরম্যান্স মার্কেটিংয়ের পূর্ণাঙ্গ সমাধান" },
   servicesDescription: { 
-    en: "From paid advertising to organic growth, we offer comprehensive digital marketing solutions tailored to your business needs.",
-    bn: "পেইড বিজ্ঞাপন থেকে অর্গানিক গ্রোথ পর্যন্ত, আমরা আপনার ব্যবসার প্রয়োজন অনুযায়ী সম্পূর্ণ ডিজিটাল মার্কেটিং সমাধান প্রদান করি।"
+    en: "From Meta Andromeda & TikTok Ads to creative testing, CRO, COD verification, courier analytics, AI automation, and profit BI—built for measurable revenue.",
+    bn: "মেটা অ্যান্ড্রোমিডা ও টিকটক অ্যাডস থেকে শুরু করে ক্রিয়েটিভ টেস্টিং, CRO, COD যাচাইকরণ, কুরিয়ার অ্যানালিটিক্স, এআই অটোমেশন এবং প্রফিট BI—সবই এক ছাদের নিচে।"
   },
   learnMore: { en: "Learn more", bn: "আরও জানুন" },
   viewAllServices: { en: "View All Services", bn: "সব সেবা দেখুন" },
@@ -71,13 +71,16 @@ export const translations: Translations = {
   leadGenerationCampaigns: { en: "Lead Generation Campaigns", bn: "লিড জেনারেশন ক্যাম্পেইন" },
   ecommerceAdvertising: { en: "E-commerce Ads Scaling", bn: "ই-কমার্স অ্যাডস স্কেলিং" },
   analyticsConversionTracking: { en: "Marketing Analytics & Tracking", bn: "মার্কেটিং অ্যানালিটিক্স ও ট্র্যাকিং" },
+  creativeProductionOptimization: { en: "Creative Production & Optimization", bn: "ক্রিয়েটিভ প্রোডাকশন ও অপটিমাইজেশন" },
+  codCourierCroOptimization: { en: "COD, Courier & CRO Optimization", bn: "COD, কুরিয়ার ও CRO অপটিমাইজেশন" },
+  profitBusinessIntelligence: { en: "Profit & Business Intelligence", bn: "প্রফিট ও বিজনেস ইন্টেলিজেন্স" },
   
   // Why Choose Us
   whyChooseUs: { en: "Why Choose Us", bn: "কেন আমাদের বেছে নেবেন" },
-  whyChooseUsTitle: { en: "We Are Different from Other Agencies", bn: "আমরা অন্যান্য এজেন্সি থেকে আলাদা" },
+  whyChooseUsTitle: { en: "Built as a Complete E-Commerce Growth Partner", bn: "সম্পূর্ণ ই-কমার্স গ্রোথ পার্টনার হিসেবে আমাদের স্বতন্ত্রতা" },
   whyChooseUsDescription: { 
-    en: "At Boosting Agency BD, we combine creativity with data to deliver marketing campaigns that actually work. Our focus is always on your growth and success.",
-    bn: "বুস্টিং এজেন্সি বিডিতে, আমরা সৃজনশীলতার সাথে ডেটা মিলিয়ে কার্যকর মার্কেটিং ক্যাম্পেইন প্রদান করি। আমাদের ফোকাস সবসময় আপনার বৃদ্ধি ও সাফল্যের উপর।"
+    en: "We look beyond clicks and vanity impressions—uniting creative testing, server-side attribution, conversion rate optimization, COD & courier delivery control, AI automation, and real net-profit tracking.",
+    bn: "আমরা শুধু ক্লিক বা ইম্প্রেশনের বাইরে গিয়ে ক্রিয়েটিভ টেস্টিং, সার্ভার-সাইড ট্র্যাকিং, CRO, COD ও কুরিয়ার ডেলিভারি নিয়ন্ত্রণ, এআই অটোমেশন এবং প্রকৃত নেট প্রফিটের ওপর গুরুত্ব দিই।"
   },
   dataDrivenApproach: { en: "Data-Driven Approach", bn: "ডেটা-চালিত পদ্ধতি" },
   experiencedTeam: { en: "Experienced Team", bn: "অভিজ্ঞ টিম" },
@@ -194,12 +197,12 @@ export const translations: Translations = {
   
   // Services Page
   ourServicesPage: { en: "Our Services", bn: "আমাদের সেবাসমূহ" },
-  comprehensiveDigital: { en: "Comprehensive", bn: "ব্যাপক" },
-  digitalMarketing: { en: "Digital Marketing", bn: "ডিজিটাল মার্কেটিং" },
-  solutions: { en: "Solutions", bn: "সমাধান" },
+  comprehensiveDigital: { en: "Complete E-Commerce", bn: "সম্পূর্ণ ই-কমার্স" },
+  digitalMarketing: { en: "Growth & Performance", bn: "গ্রোথ ও পারফরম্যান্স" },
+  solutions: { en: "Marketing Systems", bn: "মার্কেটিং সলিউশন" },
   servicesPageDescription: { 
-    en: "From paid advertising to organic growth, we offer a full suite of digital marketing services to help your business thrive in the digital landscape.",
-    bn: "পেইড বিজ্ঞাপন থেকে অর্গানিক গ্রোথ পর্যন্ত, ডিজিটাল ল্যান্ডস্কেপে আপনার ব্যবসা সমৃদ্ধ করতে আমরা পূর্ণাঙ্গ ডিজিটাল মার্কেটিং সেবা প্রদান করি।"
+    en: "End-to-end e-commerce growth management combining Meta Andromeda, Google & TikTok Ads, creative production & testing, CRO, COD & courier optimization, AI marketing automation, server-side tracking, and profit BI.",
+    bn: "মেটা অ্যান্ড্রোমিডা, গুগল ও টিকটক অ্যাডস, ক্রিয়েটিভ প্রোডাকশন, CRO, COD ও কুরিয়ার অপটিমাইজেশন, এআই অটোমেশন, সার্ভার-সাইড ট্র্যাকিং এবং প্রফিট BI-এর সমন্বয়ে সম্পূর্ণ ই-কমার্স গ্রোথ সেবা।"
   },
   
   // Portfolio Page

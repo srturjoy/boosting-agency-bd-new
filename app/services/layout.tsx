@@ -2,25 +2,25 @@ import type { Metadata } from "next"
 import React from "react"
 
 export const metadata: Metadata = {
-  title: "Digital Marketing, Web App, Automation & AI Services",
+  title: "E-Commerce Growth, Performance Marketing, CRO, COD & AI Automation Services",
   description:
-    "Explore Boosting Agency BD's 14 digital marketing and technology services in Bangladesh: Meta Ads, Google Ads, SEO, Web Design, Web App & Software Development, Business Process Automation, AI Agent Build, Lead Generation Campaigns, E-commerce Ads Scaling, and Marketing Analytics & Tracking.",
+    "Explore Boosting Agency BD's 17 e-commerce growth & digital marketing services in Bangladesh: Meta Andromeda Ads, Google & TikTok Ads, Creative Production & UGC Testing, CRO, COD & Courier Optimization, AI & WhatsApp Automation, Server-Side CAPI/sGTM, and Profit BI.",
   keywords: [
+    "E-commerce Growth Agency Bangladesh",
+    "Meta Andromeda Ads Management Dhaka",
     "Digital Marketing Services Bangladesh",
     "Facebook Boosting Service BD",
-    "Meta Ads Management Dhaka",
-    "Instagram Ads Agency Bangladesh",
-    "Google Ads Management Bangladesh",
+    "Google & TikTok Ads Agency Bangladesh",
+    "Creative Production & UGC Ads Bangladesh",
+    "COD Order Verification & Courier Optimization BD",
+    "Conversion Rate Optimization CRO Bangladesh",
+    "E-commerce Profit BI & Server-Side CAPI sGTM",
+    "WhatsApp Business Automation & AI Agent Build Bangladesh",
     "SEO Services Bangladesh",
     "Web App and Software Development Dhaka",
-    "Business Process Automation and AI Agent Build Bangladesh",
-    "Lead Generation and E-commerce Ads Scaling BD",
-    "Marketing Analytics and Meta CAPI Tracking Bangladesh",
-    "Branding Agency Dhaka",
     "Boosting Agency BD Services",
     "ডিজিটাল মার্কেটিং সার্ভিস বাংলাদেশ",
-    "ফেসবুক বুস্টিং সার্ভিস",
-    "গুগল অ্যাডস এজেন্সি বাংলাদেশ",
+    "ই-কমার্স গ্রোথ এজেন্সি ঢাকা",
   ],
   robots: {
     index: true,
@@ -113,8 +113,8 @@ const servicesPageSchema = {
     {
       "@type": "ItemList",
       "@id": "https://boostingagencyofficial.site/services#servicelist",
-      name: "Boosting Agency BD Digital Marketing & Technology Services",
-      numberOfItems: 14,
+      name: "Boosting Agency BD E-Commerce Growth & Performance Marketing Services",
+      numberOfItems: 17,
       itemListElement: [
         {
           "@type": "ListItem",
@@ -122,14 +122,14 @@ const servicesPageSchema = {
           item: {
             "@type": "Service",
             "@id": "https://boostingagencyofficial.site/services#social-ads",
-            name: "Facebook & Instagram Ads Management",
-            serviceType: "Social Media Advertising & Meta Boosting",
+            name: "Facebook & Instagram Ads (Meta Andromeda)",
+            serviceType: "Social Media Advertising & Meta Andromeda AI Media Buying",
             url: "https://boostingagencyofficial.site/services#social-ads",
             image: "https://boostingagencyofficial.site/images/services/social-ads.webp",
             provider: { "@id": "https://boostingagencyofficial.site/#organization" },
             areaServed: ["BD", "Worldwide"],
             description:
-              "Precision-targeted Facebook and Instagram ad campaigns, Meta Pixel & Conversions API (CAPI) setup, dynamic catalog ads, and retargeting funnels.",
+              "Meta Andromeda & AI-driven full-funnel advertising combining broad targeting, creative variation, retargeting funnels, and Meta Pixel & CAPI setup.",
           },
         },
         {
@@ -138,14 +138,14 @@ const servicesPageSchema = {
           item: {
             "@type": "Service",
             "@id": "https://boostingagencyofficial.site/services#google-ads",
-            name: "Google Ads Management",
-            serviceType: "Search, Display, Shopping & YouTube Advertising",
+            name: "Google & TikTok Ads Management",
+            serviceType: "Search, Display, Shopping, YouTube & TikTok Advertising",
             url: "https://boostingagencyofficial.site/services#google-ads",
             image: "https://boostingagencyofficial.site/images/services/google-ads.webp",
             provider: { "@id": "https://boostingagencyofficial.site/#organization" },
             areaServed: ["BD", "Worldwide"],
             description:
-              "Search, Display, Shopping, Performance Max, and YouTube video advertising campaigns with Google Tag Manager conversion tracking.",
+              "Google Search, Shopping, Display, Performance Max, YouTube, and TikTok conversion advertising with GTM & pixel attribution.",
           },
         },
         {
@@ -330,14 +330,62 @@ const servicesPageSchema = {
           item: {
             "@type": "Service",
             "@id": "https://boostingagencyofficial.site/services#analytics",
-            name: "Marketing Analytics & Tracking",
-            serviceType: "Server-Side Meta CAPI, GA4 & GTM Attribution",
+            name: "Marketing Analytics & Server-Side Tracking",
+            serviceType: "Server-Side Meta CAPI, sGTM, GA4 & Attribution",
             url: "https://boostingagencyofficial.site/services#analytics",
             image: "https://boostingagencyofficial.site/images/services/analytics.webp",
             provider: { "@id": "https://boostingagencyofficial.site/#organization" },
             areaServed: ["BD", "Worldwide"],
             description:
-              "Server-Side Meta CAPI, Google Analytics 4 (GA4), Google Tag Manager, event deduplication, and Looker Studio KPI dashboards.",
+              "Server-Side Meta CAPI, server-side GTM (sGTM), Google Analytics 4 (GA4), event deduplication, and Looker Studio KPI dashboards.",
+          },
+        },
+        {
+          "@type": "ListItem",
+          position: 15,
+          item: {
+            "@type": "Service",
+            "@id": "https://boostingagencyofficial.site/services#creative-production",
+            name: "Creative Production & Ad Optimization",
+            serviceType: "Static Ads, Video Ads, UGC Strategy, Hooks & Creative Testing",
+            url: "https://boostingagencyofficial.site/services#creative-production",
+            image: "https://boostingagencyofficial.site/images/services/content.webp",
+            provider: { "@id": "https://boostingagencyofficial.site/#organization" },
+            areaServed: ["BD", "Worldwide"],
+            description:
+              "Static ad creatives, video ads, UGC-style ad strategy, hook & angle development, ad copywriting, and creative testing frameworks.",
+          },
+        },
+        {
+          "@type": "ListItem",
+          position: 16,
+          item: {
+            "@type": "Service",
+            "@id": "https://boostingagencyofficial.site/services#cod-courier-optimization",
+            name: "COD, Courier & CRO Optimization",
+            serviceType: "Conversion Rate Optimization, COD Verification & Courier Analytics",
+            url: "https://boostingagencyofficial.site/services#cod-courier-optimization",
+            image: "https://boostingagencyofficial.site/images/services/ecom-ads.webp",
+            provider: { "@id": "https://boostingagencyofficial.site/#organization" },
+            areaServed: ["BD", "Worldwide"],
+            description:
+              "Landing page CRO, COD order confirmation, fake order detection, courier performance analytics, delivery rate tuning, and RTO reduction.",
+          },
+        },
+        {
+          "@type": "ListItem",
+          position: 17,
+          item: {
+            "@type": "Service",
+            "@id": "https://boostingagencyofficial.site/services#profit-bi",
+            name: "Profit & Business Intelligence",
+            serviceType: "E-Commerce Net Profit Tracking, Courier/RTO Cost & LTV BI",
+            url: "https://boostingagencyofficial.site/services#profit-bi",
+            image: "https://boostingagencyofficial.site/images/services/analytics.webp",
+            provider: { "@id": "https://boostingagencyofficial.site/#organization" },
+            areaServed: ["BD", "Worldwide"],
+            description:
+              "Product-level profit analysis, net profit tracking, courier & return cost analysis, LTV, interactive profit calculator, and unified ROAS/CPA dashboards.",
           },
         },
       ],

@@ -432,8 +432,20 @@ export function HeroSection() {
                 <TypewriterText 
                   words={
                     isEnglish 
-                      ? ["Data-Driven Digital Marketing", "SEO Optimization", "Paid Ads", "Social Media", "AI Automation"]
-                      : ["ডেটা-চালিত ডিজিটাল মার্কেটিং", "এসইও অপটিমাইজেশন", "পেইড বিজ্ঞাপন", "সোশ্যাল মিডিয়া", "এআই অটোমেশন"]
+                      ? [
+                          "Data-Driven Digital Marketing",
+                          "E-Commerce Growth Systems",
+                          "Performance Advertising",
+                          "CRO & COD Optimization",
+                          "AI Marketing Automation",
+                        ]
+                      : [
+                          "ডেটা-চালিত ডিজিটাল মার্কেটিং",
+                          "ই-কমার্স গ্রোথ সিস্টেম",
+                          "পারফরম্যান্স বিজ্ঞাপন",
+                          "CRO ও COD অপটিমাইজেশন",
+                          "এআই মার্কেটিং অটোমেশন",
+                        ]
                   } 
                 />
                 <span 

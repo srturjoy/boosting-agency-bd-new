@@ -25,9 +25,9 @@
       "banglish": "Dhaka, Bangladesh-er data-driven ebong trusted digital marketing agency"
     },
     "description": {
-      "en": "Boosting Agency BD is a full-service digital marketing and growth engineering agency based in Mirpur, Dhaka-1216, Bangladesh (founded 2020). Backed by 6+ years of experience, 5,000+ campaigns delivered, 1,000+ happy clients, 1B+ total reach, and $5M+ in managed ad spend, we deliver Facebook & Instagram Ads, Google Ads, SEO, Web Design, Branding, AI Automation, Web App & Software Development, Business Process Automation, AI Agent Build, Lead Generation Campaigns, E-commerce Ads Scaling, and Marketing Analytics & Tracking.",
-      "bn": "বুস্টিং এজেন্সি বিডি (Boosting Agency BD) ঢাকা, বাংলাদেশের মিরপুর-১২১৬ ভিত্তিক একটি পূর্ণাঙ্গ ডিজিটাল মার্কেটিং ও গ্রোথ এজেন্সি (প্রতিষ্ঠিত ২০২০)। ৬+ বছরের অভিজ্ঞতা, ৫,০০০+ ক্যাম্পেইন, ১,০০০+ ক্লায়েন্ট, ১ বিলিয়ন+ রিচ এবং $৫M+ অ্যাড স্পেন্ড ম্যানেজমেন্টসহ আমরা ফেসবুক ও ইনস্টাগ্রাম অ্যাডস, গুগল অ্যাডস, এসইও, ওয়েব ডিজাইন, ওয়েব অ্যাপ ও সফটওয়্যার ডেভেলপমেন্ট, বিজনেস প্রসেস অটোমেশন, এআই এজেন্ট বিল্ড, লিড জেনারেশন ক্যাম্পেইন, ই-কমার্স অ্যাডস স্কেলিং এবং মার্কেটিং অ্যানালিটিক্স ও ট্র্যাকিং সেবা প্রদান করি।",
-      "banglish": "Boosting Agency BD holo Dhaka, Bangladesh-er full-service digital marketing agency (founded 2020). 6+ years experience, 5,000+ campaigns, 1,000+ happy clients, 1B+ reach ebong $5M+ ad spend management shoho Facebook & Instagram Ads, Google Ads, SEO, Web Design, Web App & Software Development, Business Process Automation, AI Agent Build, Lead Generation Campaigns, E-commerce Ads Scaling ebong Marketing Analytics & Tracking services provide kori."
+      "en": "Boosting Agency BD is a complete E-commerce Growth Partner and performance marketing agency based in Mirpur, Dhaka-1216, Bangladesh (founded 2020). Backed by 6+ years of experience, 5,000+ campaigns delivered, 1,000+ happy clients, 1B+ total reach, and $5M+ in managed ad spend, we deliver Meta Andromeda, Google & TikTok Ads, Creative Production & UGC Testing, CRO, COD Verification & Courier RTO Optimization, AI & WhatsApp Marketing Automation, Server-Side CAPI/sGTM/GA4 Tracking, and Net Profit Business Intelligence.",
+      "bn": "বুস্টিং এজেন্সি বিডি (Boosting Agency BD) ঢাকা, বাংলাদেশের মিরপুর-১২১৬ ভিত্তিক একটি সম্পূর্ণ ই-কমার্স গ্রোথ পার্টনার ও পারফরম্যান্স মার্কেটিং এজেন্সি (প্রতিষ্ঠিত ২০২০)। ৬+ বছরের অভিজ্ঞতা, ৫,০০০+ ক্যাম্পেইন, ১,০০০+ ক্লায়েন্ট, ১ বিলিয়ন+ রিচ এবং $৫M+ অ্যাড স্পেন্ড ম্যানেজমেন্টসহ আমরা মেটা অ্যান্ড্রোমিডা, গুগল ও টিকটক অ্যাডস, ক্রিয়েটিভ ও UGC প্রোডাকশন, CRO, COD যাচাই ও কুরিয়ার RTO অপটিমাইজেশন, AI ও হোয়াটসঅ্যাপ অটোমেশন, সার্ভার-সাইড ট্র্যাকিং এবং নেট প্রফিট BI সেবা প্রদান করি।",
+      "banglish": "Boosting Agency BD holo Dhaka, Bangladesh-er complete E-commerce Growth Partner & performance marketing agency (founded 2020). Meta Andromeda, Google & TikTok Ads, Creative/UGC Production, CRO, COD & courier RTO optimization, AI/WhatsApp automation, CAPI/sGTM tracking ebong Net Profit BI services provide kori."
     },
     "foundedYear": "2020",
     "founderAndCeo": {
@@ -296,14 +296,56 @@
       "id": "marketing-analytics-tracking",
       "slug": "marketing-analytics-tracking",
       "title": {
-        "en": "Marketing Analytics & Tracking",
-        "bn": "মার্কেটিং অ্যানালিটিক্স ও ট্র্যাকিং",
-        "banglish": "Meta CAPI, GA4 & Server-Side Tracking"
+        "en": "Marketing Analytics & Server-Side Tracking",
+        "bn": "মার্কেটিং অ্যানালিটিক্স ও সার্ভার-সাইড ট্র্যাকিং",
+        "banglish": "Meta CAPI, sGTM, GA4 & Server-Side Tracking"
       },
       "summary": {
-        "en": "Server-Side Meta CAPI, GA4, GTM, and conversion attribution dashboards.",
-        "bn": "সার্ভার-সাইড মেটা CAPI, GA4, GTM ও কনভার্সন অ্যাট্রিবিউশন সেটআপ।",
-        "banglish": "Server-side Meta CAPI, GA4 & GTM attribution tracking."
+        "en": "Server-Side Meta CAPI, server-side GTM (sGTM), GA4, and marketing attribution dashboards.",
+        "bn": "সার্ভার-সাইড মেটা CAPI, sGTM, GA4 ও মার্কেটিং অ্যাট্রিবিউশন ড্যাশবোর্ড।",
+        "banglish": "Server-side Meta CAPI, sGTM, GA4 & attribution tracking."
+      }
+    },
+    {
+      "id": "creative-production-optimization",
+      "slug": "creative-production-optimization",
+      "title": {
+        "en": "Creative Production & Ad Optimization",
+        "bn": "ক্রিয়েটিভ প্রোডাকশন ও অ্যাড অপটিমাইজেশন",
+        "banglish": "Static, Video & UGC Ad Creative Testing"
+      },
+      "summary": {
+        "en": "Static ads, video ads, UGC-style ad strategy, hook & angle testing, and creative performance analytics.",
+        "bn": "স্ট্যাটিক, ভিডিও ও UGC অ্যাড স্ট্র্যাটেজি, হুক ও অ্যাঙ্গেল টেস্টিং এবং ক্রিয়েটিভ পারফরম্যান্স বিশ্লেষণ।",
+        "banglish": "Static, Video & UGC ads with hook and angle creative testing framework."
+      }
+    },
+    {
+      "id": "cod-courier-cro-optimization",
+      "slug": "cod-courier-cro-optimization",
+      "title": {
+        "en": "COD, Courier & CRO Optimization",
+        "bn": "COD যাচাই, কুরিয়ার ও CRO অপটিমাইজেশন",
+        "banglish": "Landing Page CRO, COD Confirmation & RTO Control"
+      },
+      "summary": {
+        "en": "Landing page CRO, COD order confirmation, fake order detection, courier comparison, delivery rate analysis, and RTO reduction.",
+        "bn": "ল্যান্ডিং পেজ CRO, COD অর্ডার যাচাই, ফেইক অর্ডার প্রতিরোধ, কুরিয়ার পারফরম্যান্স বিশ্লেষণ ও রিটার্ন (RTO) কমানো।",
+        "banglish": "CRO, COD confirmation, fake order detection, courier analytics & RTO reduction."
+      }
+    },
+    {
+      "id": "profit-business-intelligence",
+      "slug": "profit-business-intelligence",
+      "title": {
+        "en": "Profit & Business Intelligence",
+        "bn": "প্রফিট ও বিজনেস ইন্টেলিজেন্স",
+        "banglish": "Net Profit Tracking, LTV & E-Commerce Profit Calculator"
+      },
+      "summary": {
+        "en": "Product-level margins, net profit tracking, courier & return cost analysis, customer LTV, unified ROAS/CPA dashboards, and interactive Profit Calculator.",
+        "bn": "প্রোডাক্ট-ভিত্তিক লাভ, নেট প্রফিট, কুরিয়ার ও রিটার্ন কস্ট বিশ্লেষণ, কাস্টমার LTV এবং ইন্টারঅ্যাক্টিভ প্রফিট ক্যালকুলেটর।",
+        "banglish": "Product profit, net margin, courier/RTO cost, LTV & interactive BDT profit calculator."
       }
     }
   ],

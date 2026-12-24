@@ -358,5 +358,62 @@
     "keywords": ["ecom ads", "ecommerce ads scaling", "ecommerce advertising", "advantage plus", "catalog ads", "roas", "ই-কমার্স বিজ্ঞাপন"],
     "banglish_aliases": ["ecommerce boost", "online store ads", "website purchase ads", "sales ads"],
     "official_url": "https://boostingagencyofficial.site/services#ecom-ads"
+  },
+  {
+    "id": "creative-production-optimization",
+    "name_en": "Creative Production & Ad Optimization",
+    "name_bn": "ক্রিয়েটিভ প্রোডাকশন ও অ্যাড অপটিমাইজেশন",
+    "category": "Creative Strategy & UGC",
+    "description_en": "Static ad creatives, video ads, UGC-style ad strategy, product-focused visuals, hook & angle development, ad copywriting, and creative testing frameworks.",
+    "description_bn": "স্ট্যাটিক অ্যাড, ভিডিও ক্রিয়েটিভ, UGC-স্টাইল অ্যাড স্ট্র্যাটেজি, হুক ও অ্যাঙ্গেল ডেভেলপমেন্ট এবং ক্রিয়েটিভ পারফরম্যান্স টেস্টিং।",
+    "starting_price": "Custom quote or creative sprint package",
+    "currency": "BDT",
+    "deliverables": [
+      "Static & video ad creatives with 3-second visual hooks",
+      "UGC-style ad briefs & copywriting angles",
+      "Creative testing matrix & thumbstop/hold rate analysis"
+    ],
+    "prerequisites": "Product media, brand identity & offer details",
+    "keywords": ["creative production", "ugc ads", "video ad creative", "hook angle testing", "ad copywriting", "ক্রিয়েটিভ প্রোডাকশন"],
+    "banglish_aliases": ["ad creative banano", "ugc video ads", "hook testing", "reels ad creative"],
+    "official_url": "https://boostingagencyofficial.site/services#creative-production"
+  },
+  {
+    "id": "cod-courier-cro-optimization",
+    "name_en": "COD, Courier & CRO Optimization",
+    "name_bn": "COD যাচাই, কুরিয়ার ও CRO অপটিমাইজেশন",
+    "category": "CRO & COD Operations",
+    "description_en": "Conversion Rate Optimization (CRO), landing page optimization, COD order confirmation, fake order detection, courier performance comparison, delivery rate analysis, and RTO reduction.",
+    "description_bn": "ল্যান্ডিং পেজ CRO, COD অর্ডার যাচাইকরণ, ফেইক অর্ডার ডিটেকশন, কুরিয়ার ডেলিভারি রেট বিশ্লেষণ ও রিটার্ন (RTO) হ্রাস।",
+    "starting_price": "Custom quote based on store volume",
+    "currency": "BDT",
+    "deliverables": [
+      "High-converting COD & checkout landing page optimization",
+      "Automated WhatsApp/SMS COD order verification & fake order screening",
+      "Zone-level courier delivery success & RTO loss analytics"
+    ],
+    "prerequisites": "Online store checkout & courier history access",
+    "keywords": ["cod verification", "fake order prevention", "courier analytics", "rto reduction", "cro", "landing page optimization", "কুরিয়ার অপটিমাইজেশন"],
+    "banglish_aliases": ["fake order bondho", "return rate komano", "cod confirm", "rto analysis"],
+    "official_url": "https://boostingagencyofficial.site/services#cod-courier-optimization"
+  },
+  {
+    "id": "profit-business-intelligence",
+    "name_en": "Profit & Business Intelligence",
+    "name_bn": "প্রফিট ও বিজনেস ইন্টেলিজেন্স",
+    "category": "Profit Analytics & Unit Economics",
+    "description_en": "Product-level profit analysis, ad spend & revenue reporting, net profit tracking, courier & return cost analysis, customer LTV, unified ROAS/CPA dashboards, and interactive E-commerce Profit Calculator.",
+    "description_bn": "প্রোডাক্ট-ভিত্তিক প্রফিট অ্যানালাইসিস, নেট প্রফিট ট্র্যাকিং, কুরিয়ার ও রিটার্ন কস্ট বিশ্লেষণ, কাস্টমার LTV ও ই-কমার্স প্রফিট ক্যালকুলেটর।",
+    "starting_price": "Custom BI setup or included in growth retainers",
+    "currency": "BDT",
+    "deliverables": [
+      "Product COGS, ad spend, courier fee & RTO return net-profit reporting",
+      "Break-even ROAS, Real CPA & Customer Lifetime Value (LTV) tracking",
+      "Interactive BDT E-commerce Profit Calculator on website"
+    ],
+    "prerequisites": "SKU cost sheet, ad accounts & order/courier logs",
+    "keywords": ["profit bi", "ecommerce profit calculator", "net profit tracking", "roas dashboard", "ltv", "break even roas", "প্রফিট ক্যালকুলেটর"],
+    "banglish_aliases": ["profit hisab", "net profit dashboard", "roas calculator", "business intelligence"],
+    "official_url": "https://boostingagencyofficial.site/services#profit-bi"
   }
 ]

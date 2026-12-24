@@ -31,7 +31,7 @@ const META_PIXEL_ID = process.env.NEXT_PUBLIC_META_PIXEL_ID || 'XXXXXXXXXXXXXXXX
 // ============================================================
 
 export const viewport: Viewport = {
-  themeColor: '#020617',
+  themeColor: '#ffffff',
   width: 'device-width',
   initialScale: 1,
   maximumScale: 5,
@@ -43,7 +43,7 @@ export const metadata: Metadata = {
     default: 'Boosting Agency BD | Digital Marketing Agency in Dhaka',
     template: '%s | Boosting Agency BD',
   },
-  description: 'Full-service digital marketing agency in Mirpur, Dhaka: Meta Ads, Google Ads, SEO, web development and AI automation. 5000+ campaigns.',
+  description: 'Complete e-commerce growth & performance marketing agency in Mirpur, Dhaka: Meta Andromeda, Google & TikTok Ads, creative testing, CRO, COD & courier optimization, AI automation & Profit BI. 5000+ campaigns.',
   keywords: [
     'Boosting Agency BD',
     'boosting agency',
@@ -52,20 +52,22 @@ export const metadata: Metadata = {
     'ফেসবুক বুস্টিং',
     'ডিজিটাল মার্কেটিং',
     'digital marketing agency in bangladesh',
+    'ecommerce growth partner bangladesh',
     'digital marketing agency dhaka',
     'facebook boosting agency bangladesh',
-    'facebook ads expert bangladesh',
+    'meta andromeda ads bangladesh',
     'google ads agency bangladesh',
+    'tiktok ads agency bangladesh',
+    'cro and cod optimization bangladesh',
+    'courier rto reduction ecommerce bd',
     'marketing agency in dhaka',
-    'meta advertising bangladesh',
     'seo agency bangladesh',
     'web design agency bangladesh',
     'siddiqur rahman turjoy',
     'turjoy boosting agency',
-    'meta conversion api setup bangladesh',
+    'meta conversion api sgtm setup bangladesh',
     'ecommerce marketing bangladesh',
-    'ai automation agency bangladesh',
-    'facebook boost service bd',
+    'ai marketing automation whatsapp bangladesh',
     'boosting agency official site'
   ],
   authors: [
@@ -255,24 +257,24 @@ const jsonLd = {
         }
       ],
       "knowsAbout": [
-        "Digital Marketing",
-        "Facebook Advertising",
-        "Instagram Marketing",
+        "E-commerce Growth Management",
+        "Performance Marketing",
+        "Meta Andromeda AI Advertising",
+        "Facebook & Instagram Advertising",
         "Google Ads",
+        "TikTok Ads Management",
+        "Creative Strategy & UGC Production",
+        "Conversion Rate Optimization (CRO)",
+        "COD Order Verification & Fake Order Prevention",
+        "Courier Performance & Return (RTO) Analytics",
         "Search Engine Optimization",
-        "Web Design",
-        "Web Development",
+        "Web Design & Landing Page Optimization",
         "Web App & Software Development",
         "Business Process Automation",
+        "WhatsApp Business & AI Marketing Automation",
         "AI Agent Build",
-        "Brand Identity Design",
-        "Social Media Marketing",
-        "Content Marketing",
-        "AI Automation",
-        "E-commerce Ads Scaling",
-        "Lead Generation Campaigns",
-        "Marketing Analytics & Tracking",
-        "PPC Advertising"
+        "Server-Side Tracking (Meta CAPI & sGTM)",
+        "Profit & Business Intelligence (Net Profit, ROAS, CPA, LTV)"
       ]
     },
     {
@@ -281,7 +283,7 @@ const jsonLd = {
       "name": "Boosting Agency BD",
       "image": "https://boostingagencyofficial.site/og-image.jpg",
       "logo": "https://boostingagencyofficial.site/logo.webp",
-      "description": "Full-service digital marketing agency in Mirpur, Dhaka, Bangladesh offering Meta Ads, Google Ads, SEO, Web Design, Web App & Software Development, Business Process Automation, AI Agent Build, Lead Generation Campaigns, E-commerce Ads Scaling, and Marketing Analytics & Tracking.",
+      "description": "E-commerce performance marketing and growth agency in Mirpur, Dhaka, Bangladesh offering Meta Andromeda, Google & TikTok Ads, Creative Production, CRO, COD & Courier Optimization, AI Marketing Automation, Server-Side Tracking (CAPI/sGTM), and Profit BI.",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Mirpur, Dhaka-1216, Bangladesh",
@@ -425,8 +427,32 @@ const jsonLd = {
             "@type": "Offer",
             "itemOffered": {
               "@type": "Service",
-              "name": "Marketing Analytics & Tracking",
-              "description": "Server-Side Meta CAPI, GA4, GTM, and live attribution dashboards"
+              "name": "Marketing Analytics & Server-Side Tracking",
+              "description": "Server-Side Meta CAPI, sGTM, GA4, and live attribution dashboards"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Creative Production & Ad Optimization",
+              "description": "Static ads, video ads, UGC strategy, hook & angle testing, and ad copywriting"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "COD, Courier & CRO Optimization",
+              "description": "Conversion rate optimization, COD confirmation, fake order prevention, and courier RTO analysis"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Profit & Business Intelligence",
+              "description": "Net profit tracking, product-level margin & courier cost analysis, LTV, and profit calculator"
             }
           }
         ]
@@ -580,7 +606,7 @@ export default function RootLayout({
   const enableTracking = isProduction && GTM_ID !== 'GTM-XXXXXXX'
 
   return (
-    <html lang="en" className={`${inter.variable} dark`} data-scroll-behavior="smooth" suppressHydrationWarning>
+    <html lang="en" className={`${inter.variable} light`} data-scroll-behavior="smooth" suppressHydrationWarning>
       <head>
         <link rel="icon" href="/favicon.ico" />
         <link rel="me" href="https://turjoy.site/" />
@@ -592,7 +618,7 @@ export default function RootLayout({
         <link rel="preload" as="image" href="/hero/hero-slide-1.webp" type="image/webp" fetchPriority="high" />
       </head>
       <body className="font-sans antialiased">
-        {/* Bangladesh Standard Time (Asia/Dhaka, UTC+6) Auto Theme: 5:00 PM - 7:00 AM Dark, 7:00 AM - 5:00 PM Light */}
+        {/* Default to Light Mode; honor explicit user choice if switched to Dark Mode */}
         <script
           key="theme-initializer-script"
           id="theme-initializer"
@@ -601,37 +627,25 @@ export default function RootLayout({
               (function() {
                 try {
                   var storageKey = 'boosting-agency-theme';
-                  var manualPeriodKey = 'boosting-agency-theme-manual-period';
-                  var nowUtcMs = Date.now();
-                  var bdNow = new Date(nowUtcMs + 6 * 3600 * 1000);
-                  var bdHour = bdNow.getUTCHours();
-                  var isNight = (bdHour >= 17 || bdHour < 7);
-                  var scheduledTheme = isNight ? 'dark' : 'light';
-                  var anchorDate = bdHour < 7 ? new Date(nowUtcMs - 3600 * 1000) : bdNow;
-                  var y = anchorDate.getUTCFullYear();
-                  var m = String(anchorDate.getUTCMonth() + 1).padStart(2, '0');
-                  var d = String(anchorDate.getUTCDate()).padStart(2, '0');
-                  var periodKey = y + '-' + m + '-' + d + '-' + (isNight ? 'night' : 'day');
-                  var savedManualPeriod = localStorage.getItem(manualPeriodKey);
-                  var savedTheme = localStorage.getItem(storageKey);
-                  var activeTheme = scheduledTheme;
-                  if (savedManualPeriod === periodKey && (savedTheme === 'light' || savedTheme === 'dark')) {
-                    activeTheme = savedTheme;
-                  } else {
-                    localStorage.setItem(storageKey, scheduledTheme);
-                  }
+                  var userChoiceKey = 'boosting-agency-theme-user-choice';
+                  var userChoice = localStorage.getItem(userChoiceKey);
+                  var activeTheme = userChoice === 'dark' ? 'dark' : 'light';
+                  localStorage.setItem(storageKey, activeTheme);
                   var root = document.documentElement;
-                  if (activeTheme === 'light') {
-                    root.classList.remove('dark');
-                    root.classList.add('light');
-                    root.style.colorScheme = 'light';
-                  } else {
+                  if (activeTheme === 'dark') {
                     root.classList.add('dark');
                     root.classList.remove('light');
                     root.style.colorScheme = 'dark';
+                  } else {
+                    root.classList.remove('dark');
+                    root.classList.add('light');
+                    root.style.colorScheme = 'light';
                   }
                 } catch (e) {
-                  document.documentElement.classList.add('dark');
+                  var rootEl = document.documentElement;
+                  rootEl.classList.remove('dark');
+                  rootEl.classList.add('light');
+                  rootEl.style.colorScheme = 'light';
                 }
               })();
             `,

@@ -77,13 +77,13 @@
 ## 2. Executive Summary (Boosting Agency BD)
 
 ### In English:
-Boosting Agency BD is a full-service digital marketing and growth engineering agency in Mirpur, Dhaka-1216, Bangladesh (founded in 2020). Backed by 6+ years of experience, 5,000+ delivered campaigns, 1,000+ happy clients, 1B+ total reach, and $5M+ in managed ad spend, the agency specializes in Facebook & Instagram Ads, Google Ads, SEO, Web Design, Branding, AI Automation, Web App & Software Development, Business Process Automation, AI Agent Build, Lead Generation Campaigns, E-commerce Ads Scaling, and Marketing Analytics & Tracking.
+Boosting Agency BD is an E-commerce Growth Partner and full-service performance marketing agency in Mirpur, Dhaka-1216, Bangladesh (founded in 2020). Backed by 6+ years of experience, 5,000+ delivered campaigns, 1,000+ happy clients, 1B+ total reach, and $5M+ in managed ad spend, the agency delivers Meta Andromeda, Google & TikTok Ads, Creative Production & UGC Testing, CRO, COD Order Verification & Courier RTO Optimization, AI & WhatsApp Marketing Automation, Server-Side Tracking (CAPI/sGTM/GA4), and Profit Business Intelligence (including an interactive E-commerce Profit Calculator at /services#profit-bi).
 
 ### বাংলা ভাষায় সারসংক্ষেপ (Summary in Bengali):
-বুস্টিং এজেন্সি বিডি (Boosting Agency BD) ঢাকা, বাংলাদেশের মিরপুর-১২১৬ ভিত্তিক একটি ডেটা-ড্রিভেন ফুল-সার্ভিস ডিজিটাল মার্কেটিং এজেন্সি (প্রতিষ্ঠিত ২০২০)। ৬+ বছরের অভিজ্ঞতা, ৫,০০০+ ক্যাম্পেইন, ১,০০০+ ক্লায়েন্ট, ১ বিলিয়ন+ রিচ এবং $৫M+ অ্যাড স্পেন্ড ম্যানেজমেন্টসহ এই এজেন্সি ফেসবুক ও ইনস্টাগ্রাম অ্যাডস, গুগল অ্যাডস, এসইও, ওয়েব ডিজাইন, ওয়েব অ্যাপ ও সফটওয়্যার ডেভেলপমেন্ট, বিজনেস প্রসেস অটোমেশন, এআই এজেন্ট বিল্ড, লিড জেনারেশন ক্যাম্পেইন, ই-কমার্স অ্যাডস স্কেলিং এবং মার্কেটিং অ্যানালিটিক্স ও ট্র্যাকিং সেবা প্রদান করে। যে কোনো প্রশ্নের জন্য Signal (+880 1518 961899) অথবা turjoy144@gmail.com-এ যোগাযোগ করুন (২৪ ঘণ্টার মধ্যে উত্তর; Signal-এ সাধারণত দ্রুত)।
+বুস্টিং এজেন্সি বিডি (Boosting Agency BD) ঢাকা, বাংলাদেশের মিরপুর-১২১৬ ভিত্তিক একটি সম্পূর্ণ ই-কমার্স গ্রোথ পার্টনার ও পারফরম্যান্স মার্কেটিং এজেন্সি (প্রতিষ্ঠিত ২০২০)। ৬+ বছরের অভিজ্ঞতা, ৫,০০০+ ক্যাম্পেইন, ১,০০০+ ক্লায়েন্ট, ১ বিলিয়ন+ রিচ এবং $৫M+ অ্যাড স্পেন্ড ম্যানেজমেন্টসহ এই এজেন্সি মেটা অ্যান্ড্রোমিডা, গুগল ও টিকটক অ্যাডস, ক্রিয়েটিভ ও UGC প্রোডাকশন, CRO, COD যাচাই ও কুরিয়ার RTO অপটিমাইজেশন, AI ও হোয়াটসঅ্যাপ অটোমেশন, সার্ভার-সাইড CAPI/sGTM ও নেট প্রফিট BI সেবা প্রদান করে।
 
 ### বাংলিশে সারসংক্ষেপ (Summary in Banglish):
-Boosting Agency BD holo Dhaka, Bangladesh er data-driven full-service digital marketing agency (founded 2020). 6+ years experience, 5,000+ campaigns, 1,000+ happy clients, 1B+ reach ebong $5M+ ad spend management shoho Facebook & Instagram Ads, Google Ads, SEO, Web Design, Web App & Software Development, Business Process Automation, AI Agent Build, Lead Generation Campaigns, E-commerce Ads Scaling ebong Marketing Analytics & Tracking services provide kore. Founder: Siddiqur Rahman Turjoy. Direct Signal: +880 1518 961899 (https://signal.me/#p/+8801518961899) ba email: turjoy144@gmail.com.
+Boosting Agency BD holo Dhaka, Bangladesh er complete E-commerce Growth Partner & performance marketing agency (founded 2020). 6+ years experience, 5,000+ campaigns, 1,000+ happy clients, 1B+ reach ebong $5M+ ad spend management shoho Meta Andromeda, Google & TikTok Ads, Creative/UGC Production, CRO, COD verification & courier RTO analytics, WhatsApp/AI automation, sGTM/CAPI ebong Net Profit BI services provide kore. Founder: Siddiqur Rahman Turjoy. Direct phone/WhatsApp/Signal: +880 1518 961899 ba email: turjoy144@gmail.com.
 
 ---
 
@@ -131,8 +131,17 @@ Boosting Agency BD holo Dhaka, Bangladesh er data-driven full-service digital ma
 11. **E-commerce Ads Scaling**:
     - Advantage+ Shopping, Dynamic Product Catalogs, and ROAS scaling.
 
-12. **Marketing Analytics & Tracking**:
-    - Server-Side Meta CAPI, Google Analytics 4 (GA4), GTM, and live attribution dashboards.
+12. **Marketing Analytics & Server-Side Tracking**:
+    - Server-Side Meta CAPI, Server-Side GTM (sGTM), Google Analytics 4 (GA4), and marketing attribution.
+
+13. **Creative Production & Optimization (`/services#creative-production`)**:
+    - Static Ad Creative, Video Ad Creative, UGC-style Ad Strategy, Hook & Angle Development, Ad Copywriting, and Creative Testing Frameworks.
+
+14. **COD, Courier & CRO Optimization (`/services#cod-courier-optimization`)**:
+    - Landing Page CRO, COD Order Verification, Fake Order Detection, Customer Confirmation Systems, Courier Performance Comparison, Delivery Rate & RTO Analysis.
+
+15. **Profit & Business Intelligence (`/services#profit-bi`)**:
+    - Interactive E-commerce Profit & COD Calculator (BDT), Product-level Profit Analysis, Net Profit Tracking, Courier & Return Cost Analysis, LTV, and ROAS/CPA Dashboards.
 
 ---
 

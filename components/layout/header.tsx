@@ -20,7 +20,7 @@ export function Header() {
     setMounted(true)
   }, [])
 
-  const isDark = mounted ? (resolvedTheme || theme) === "dark" : true
+  const isDark = mounted ? (resolvedTheme || theme) === "dark" : false
 
   const navigation = [
     { name: t("home"), href: "/" },
@@ -80,7 +80,7 @@ export function Header() {
   }
 
   const toggleTheme = () => {
-    const current = resolvedTheme || theme || "dark"
+    const current = resolvedTheme || theme || "light"
     const next = current === "dark" ? "light" : "dark"
     if (setManualTheme) {
       setManualTheme(next)
